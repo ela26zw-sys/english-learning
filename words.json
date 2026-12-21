@@ -1504,6 +1504,41 @@
       "example": "This card gives you 2% cashback on groceries.",
       "example_cn": "这张卡买菜可以返现 2%。",
       "tip": "英国银行、信用卡广告里天天听到"
+    },
+    {
+      "word": "bug",
+      "meaning": "烦；让人不爽",
+      "example": "It really bugs me when people talk in the cinema.",
+      "example_cn": "电影院里有人说话真让我烦。",
+      "tip": "Does it bug you? = 你介意吗"
+    },
+    {
+      "word": "find someone out",
+      "meaning": "识破；揭穿某人",
+      "example": "I was sure my mum would find me out.",
+      "example_cn": "我确信我妈会识破我。",
+      "tip": ""
+    },
+    {
+      "word": "it's not what it looks like",
+      "meaning": "不是你看到的那样",
+      "example": "Wait — it's not what it looks like!",
+      "example_cn": "等等，不是你看到的那样！",
+      "tip": "美剧经典台词，常用来搞笑"
+    },
+    {
+      "word": "and that'll be that",
+      "meaning": "就这样了，到此为止",
+      "example": "Sign here, and that'll be that.",
+      "example_cn": "在这儿签个字，就搞定了。",
+      "tip": ""
+    },
+    {
+      "word": "sweater vest",
+      "meaning": "毛背心（无袖毛衣）",
+      "example": "He wore a sweater vest over his shirt.",
+      "example_cn": "他在衬衫外面套了件毛背心。",
+      "tip": "英式也叫 tank top 或 slipover"
     }
   ],
   "口语高分词": [
@@ -2773,6 +2808,48 @@
       "example": "You won't make friends unless you put yourself out there.",
       "example_cn": "你不主动走出去，就交不到朋友。",
       "tip": "Part 2/3 谈尝试新事物、社交很好用"
+    },
+    {
+      "word": "opt for",
+      "meaning": "选择",
+      "example": "I opted for the train instead of flying.",
+      "example_cn": "我选了坐火车，没坐飞机。",
+      "tip": "比 choose 更地道"
+    },
+    {
+      "word": "stubborn",
+      "meaning": "固执的",
+      "example": "My dad can be really stubborn.",
+      "example_cn": "我爸有时特别固执。",
+      "tip": "Part 2 描述人物常用"
+    },
+    {
+      "word": "reconsider",
+      "meaning": "重新考虑",
+      "example": "You should reconsider your decision.",
+      "example_cn": "你应该重新考虑一下你的决定。",
+      "tip": ""
+    },
+    {
+      "word": "physique",
+      "meaning": "体格；身材",
+      "example": "He has an athletic physique.",
+      "example_cn": "他身材很健美。",
+      "tip": "读 /fɪˈziːk/"
+    },
+    {
+      "word": "shoulder-length",
+      "meaning": "齐肩的",
+      "example": "She has shoulder-length brown hair.",
+      "example_cn": "她留着齐肩的棕色头发。",
+      "tip": "描述外貌必备"
+    },
+    {
+      "word": "the truth comes out",
+      "meaning": "真相大白",
+      "example": "Sooner or later, the truth comes out.",
+      "example_cn": "真相迟早会大白。",
+      "tip": ""
     }
   ],
   "写作高分词": [
