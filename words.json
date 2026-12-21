@@ -1595,6 +1595,41 @@
       "example": "This just in: the shop is closing early today.",
       "example_cn": "最新消息：商店今天提前关门。",
       "tip": "模仿新闻播报，常用来开玩笑"
+    },
+    {
+      "word": "sell someone short",
+      "meaning": "小看某人；低估",
+      "example": "Don't sell yourself short — you're a great speaker.",
+      "example_cn": "别小看自己，你口才很好。",
+      "tip": ""
+    },
+    {
+      "word": "watch your tongue",
+      "meaning": "说话注意点",
+      "example": "Watch your tongue, young man!",
+      "example_cn": "小子，说话注意点！",
+      "tip": "= watch your mouth"
+    },
+    {
+      "word": "… it is",
+      "meaning": "那就……吧（做决定）",
+      "example": "Pizza or pasta? Fine, pizza it is.",
+      "example_cn": "披萨还是意面？行，那就披萨吧。",
+      "tip": "X it is = 就定 X 了"
+    },
+    {
+      "word": "I can't believe my ears",
+      "meaning": "我简直不敢相信",
+      "example": "You passed with a 7.5? I can't believe my ears!",
+      "example_cn": "你考了 7.5？我简直不敢相信！",
+      "tip": ""
+    },
+    {
+      "word": "no promises",
+      "meaning": "不敢保证",
+      "example": "I'll try to come, but no promises.",
+      "example_cn": "我尽量来，但不敢保证。",
+      "tip": ""
     }
   ],
   "口语高分词": [
@@ -3011,6 +3046,34 @@
       "example": "If only I had more time!",
       "example_cn": "要是我有更多时间就好了！",
       "tip": "虚拟语气，表达遗憾或愿望"
+    },
+    {
+      "word": "tremendous",
+      "meaning": "巨大的；极好的",
+      "example": "Moving abroad was a tremendous change.",
+      "example_cn": "出国是一个巨大的变化。",
+      "tip": "替代 huge / great"
+    },
+    {
+      "word": "be ashamed to",
+      "meaning": "不好意思；因……感到羞愧",
+      "example": "I was ashamed to admit I'd forgotten.",
+      "example_cn": "我不好意思承认自己忘了。",
+      "tip": "be ashamed of sth"
+    },
+    {
+      "word": "I'd rather … than …",
+      "meaning": "我宁愿……也不……",
+      "example": "I'd rather walk than take a crowded bus.",
+      "example_cn": "我宁愿走路也不坐挤的公交。",
+      "tip": "Part 1 表达偏好必备"
+    },
+    {
+      "word": "when you put it like that",
+      "meaning": "你这么一说",
+      "example": "When you put it like that, it does sound reasonable.",
+      "example_cn": "你这么一说，确实挺有道理。",
+      "tip": ""
     }
   ],
   "写作高分词": [
