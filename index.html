@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日英语</title>
+<meta name="claude:search" content="一个中文界面的进阶英语学习网站，面向雅思 6.5 冲 7.5 的学习者：美剧口语短语、雅思口语和写作高分词汇的单词卡，选择题测验，单词和整句听写，把平淡说法换成地道说法的表达升级，场景口语句式，以及可以粘贴台词逐句朗读、跟读并收藏表达的台词本。美式发音，可调语速，进度保存在本机浏览器。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10141f);--ink:light-dark(#141821,#eef1f7);--mute:light-dark(#5b6272,#a3abbd);--main:light-dark(#c8102e,#ff4d5e);--deep:light-dark(#0f2a5c,#1b2c55);--soft:light-dark(#f2f4f8,#1a2030);--line:light-dark(#dde1ea,#2a3245);--ok:light-dark(#137a3e,#4fd28a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.en{font-family:Outfit,"Noto Sans SC",sans-serif;line-height:1.15;margin:0}
+button,input,select{font:inherit;font-size:16px}
+button{cursor:pointer;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 16px}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--main);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--deep);color:#fff}
+header .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-block:14px}
+.logo{font-family:Outfit;font-weight:700;font-size:22px;display:flex;gap:10px;align-items:center}
+.logo b{background:var(--main);color:#fff;border-radius:8px;padding:2px 9px}
+.logo small{font:500 13px "Noto Sans SC";color:#c9d3ea}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav button{background:transparent;color:#dfe6f5;border-color:transparent;padding:0 12px}
+nav button[aria-current=true]{background:#fff;color:#0f2a5c;border-color:#fff;font-weight:700}
+.rate{display:flex;gap:8px;align-items:center;font-size:14px;color:#c9d3ea}
+.rate select{min-height:36px;border-radius:8px;border:0;padding:0 8px;background:#fff;color:#0f2a5c}
+</style>
+<header><div class="wrap">
+  <div class="logo"><b>EN</b> 每日英语 <small>目标：雅思 7.5</small></div>
+  <nav id="nav">
+    <button data-v="cards">单词卡</button><button data-v="up">表达升级</button><button data-v="quiz">测验</button><button data-v="dict">听写</button><button data-v="phr">口语句式</button><button data-v="sc">台词本</button><button data-v="prog">我的进度</button>
+  </nav>
+  <label class="rate">语速 <select id="rate"><option value=".75">慢</option><option value="1" selected>正常</option><option value="1.15">美剧语速</option></select></label>
+</div></header>
+
+<style>
+.hero{background:linear-gradient(var(--deep) 0 140px,var(--bg) 140px)}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 14px 40px -20px #0f2a5c66}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{border-radius:999px;min-height:40px}
+.chips button[aria-pressed=true]{background:var(--main);border-color:var(--main);color:#fff}
+.mute{color:var(--mute);font-size:14px}
+.card{min-height:320px;border-radius:16px;background:var(--soft);display:grid;place-items:center;text-align:center;padding:28px;cursor:pointer;border:2px solid transparent}
+.card:hover{border-color:var(--line)}
+.word{font-size:clamp(36px,7vw,58px);font-weight:700}
+.tag{display:inline-block;margin-top:12px;font-size:13px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--mute)}
+.cn{font-size:24px;font-weight:700;color:var(--main)}
+.ex{margin-top:14px;max-width:620px}
+.ex i{display:block;color:var(--mute);font-style:normal;font-size:15px}
+.note{margin-top:12px;font-size:14px;background:var(--bg);border-radius:10px;padding:8px 12px;max-width:620px}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+.primary{background:var(--main);border-color:var(--main);color:#fff;font-weight:700}
+.good{background:var(--ok);border-color:var(--ok);color:#fff;font-weight:700}
+.speak{border-radius:999px}
+.prog{height:8px;background:var(--soft);border-radius:9px;overflow:hidden;margin-top:18px}
+.prog i{display:block;height:100%;background:var(--main);width:0}
+[hidden]{display:none!important}
+</style>
+<main class="hero"><div class="wrap" style="padding-top:24px;padding-bottom:48px">
+
+<section id="v-cards" class="panel">
+  <div class="bar">
+    <div><h2>单词卡</h2><div class="mute">点卡片翻面看释义、例句和用法提示；翻面时自动朗读例句</div></div>
+    <div class="chips" id="cats"></div>
+  </div>
+  <div class="card" id="card" tabindex="0" role="button" aria-label="翻转卡片"></div>
+  <div class="row">
+    <button id="prev">← 上一个</button>
+    <button class="speak" id="say">🔊 单词</button>
+    <button class="speak" id="sayex">🔊 例句</button>
+    <button id="no">不熟</button>
+    <button class="good" id="yes">掌握了</button>
+    <button id="next">下一个 →</button>
+  </div>
+  <div class="prog"><i id="cbar"></i></div>
+  <div class="mute" id="cinfo" style="margin-top:8px;text-align:center"></div>
+</section>
+
+<style>
+.ups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
+.up{border:1px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;background:var(--bg);text-align:start;min-height:0;display:block;width:100%}
+.up .plain{color:var(--mute);text-decoration:line-through;text-decoration-color:var(--main)}
+.up .nat{font-family:Outfit;font-size:20px;font-weight:700;margin-top:6px;color:var(--ink)}
+.up .why{font-size:14px;margin-top:6px;color:var(--mute)}
+.up[aria-expanded=false] .nat,.up[aria-expanded=false] .why{display:none}
+.up[aria-expanded=false]::after{content:"先自己想想怎么说更地道，再点开看";display:block;font-size:13px;color:var(--main);margin-top:6px}
+</style>
+<section id="v-up" class="panel" hidden>
+  <div class="bar"><div><h2>表达升级</h2><div class="mute">口语 6 分常见的「平淡说法」，换成美剧里和 7 分考生会用的说法</div></div><button id="upall">全部展开</button></div>
+  <div class="ups" id="ups"></div>
+</section>
+
+<style>
+.q{font-size:clamp(26px,5vw,42px);font-weight:700;text-align:center;margin:18px 0 8px}
+.qsub{text-align:center;margin-bottom:22px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.opts button{min-height:60px;font-size:17px;text-align:start;padding:10px 16px}
+.opts .right{background:var(--ok);border-color:var(--ok);color:#fff}
+.opts .wrong{background:var(--main);border-color:var(--main);color:#fff}
+.big{font-size:56px;font-weight:700;color:var(--main);text-align:center}
+</style>
+<section id="v-quiz" class="panel" hidden>
+  <div class="bar">
+    <div><h2>测验</h2><div class="mute">每轮 10 题，从全部词库随机出题</div></div>
+    <div class="chips" id="qmode">
+      <button data-m="en" aria-pressed="true">看英文选中文</button><button data-m="cn">看中文选英文</button><button data-m="gap">例句填空</button>
+    </div>
+  </div>
+  <div id="qbox"></div>
+</section>
+
+<style>
+.dict{display:grid;gap:16px;max-width:680px;margin:0 auto;text-align:center}
+.dict input{width:100%;min-height:56px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:0 16px;font-size:20px;text-align:center}
+.playbig{width:110px;height:110px;border-radius:50%;margin:0 auto;font-size:40px;background:var(--main);border:0;color:#fff}
+#dres{min-height:60px;line-height:1.9}
+.w-ok{color:var(--ok);font-weight:700}.w-bad{color:var(--main);font-weight:700;text-decoration:underline}
+</style>
+<section id="v-dict" class="panel" hidden>
+  <div class="bar">
+    <div><h2>听写</h2><div class="mute">整句听写专练连读和弱读，是听美剧最该补的</div></div>
+    <div class="chips" id="dmode"><button data-m="s" aria-pressed="true">整句</button><button data-m="w">单词</button></div>
+  </div>
+  <div class="mute" id="dscore" style="text-align:center;margin-bottom:10px"></div>
+  <div class="dict">
+    <button class="playbig" id="dplay" aria-label="播放">🔊</button>
+    <div class="row" style="margin:0"><button id="dslow">慢速再听</button><button id="dhint">看中文提示</button></div>
+    <input id="din" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="输入你听到的内容，回车提交">
+    <div class="row" style="margin:0"><button class="primary" id="dcheck">检查</button><button id="dnext">下一个</button></div>
+    <div id="dres"></div>
+  </div>
+</section>
+
+<style>
+.scene{margin-top:22px}
+.scene h3{margin:0 0 4px;font-size:19px}
+.scene p{margin:0 0 10px}
+.pl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:8px}
+.ph{display:flex;gap:14px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:12px}
+.ph div{flex:1}
+.ph .en{font-size:18px;font-weight:500}
+.ph button{flex:none;border-radius:999px;width:44px;padding:0}
+</style>
+<section id="v-phr" class="panel" hidden>
+  <div class="bar"><div><h2>口语句式</h2><div class="mute">雅思口语三个部分的万能开头，加上美剧里最常听到的日常反应</div></div></div>
+  <div id="plist"></div>
+</section>
+
+<style>
+.scl{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:760px){.scl{grid-template-columns:minmax(0,1fr)}}
+#sclist{display:grid;gap:8px}
+.scitem{text-align:start;padding:10px 14px;display:block;width:100%}
+.scitem[aria-current=true]{border-color:var(--main);box-shadow:inset 4px 0 0 var(--main)}
+.scitem small{display:block;color:var(--mute);font-size:13px}
+#scedit{display:grid;gap:10px;margin-bottom:18px;background:var(--soft);padding:16px;border-radius:14px}
+#scedit input,#scedit textarea,#colform input{width:100%;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);padding:10px 12px;font-size:16px}
+#scedit textarea{min-height:200px;resize:vertical;font-family:Outfit,"Noto Sans SC",sans-serif}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.tools label{display:flex;gap:6px;align-items:center;font-size:14px;min-height:44px}
+.sl{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:10px}
+.sl:hover{background:var(--soft)}
+.sl.on{background:var(--soft);box-shadow:inset 4px 0 0 var(--main)}
+.sl button{flex:none;width:40px;min-height:40px;padding:0;border-radius:999px}
+.st{font-size:18px;line-height:1.5;padding-top:6px;user-select:text}
+#colform{display:grid;gap:8px;background:var(--soft);padding:14px;border-radius:12px;margin-bottom:10px}
+#scmsg{min-height:22px;font-size:14px;color:var(--main)}
+.mine{display:flex;flex-wrap:wrap;gap:8px}
+.mine span{display:flex;gap:6px;align-items:center;background:var(--soft);border-radius:999px;padding:2px 4px 2px 12px}
+.mine button{min-height:32px;width:32px;padding:0;border:0;background:transparent;color:var(--mute)}
+</style>
+<section id="v-sc" class="panel" hidden>
+  <div class="bar"><div><h2>我的台词本</h2><div class="mute">粘贴美剧台词，逐句听美式发音、跟读；选中句子里的表达就能收藏到单词卡。内容只保存在这个浏览器里。</div></div><button class="primary" id="scnew">+ 新建台词</button></div>
+  <div id="scedit" hidden>
+    <input id="sctitle" placeholder="标题，比如：某剧 第 3 集">
+    <textarea id="sctext" placeholder="把英文台词粘贴到这里"></textarea>
+    <div class="tools"><button class="primary" id="scsave">保存</button><button id="sccancel">取消</button></div>
+  </div>
+  <div class="scl">
+    <div id="sclist"></div>
+    <div id="scview"></div>
+  </div>
+  <h3 style="margin-top:28px">我的收藏 <span class="mute" id="minen"></span></h3>
+  <div class="mute" style="margin-bottom:8px">收藏的表达会出现在单词卡的「我的收藏」里，填了中文释义的还会进入测验。</div>
+  <div class="mine" id="mine"></div>
+</section>
+
+<style>
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.stat{background:var(--soft);border-radius:14px;padding:18px}
+.stat b{display:block;font-family:Outfit;font-size:40px;color:var(--main);line-height:1.1}
+.catrow{display:grid;grid-template-columns:8em minmax(0,1fr) 4em;gap:10px;align-items:center;margin-top:10px}
+.catrow .prog{margin:0}
+.chiplist{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chiplist span{background:var(--soft);border-radius:999px;padding:4px 12px}
+</style>
+<section id="v-prog" class="panel" hidden>
+  <div class="bar"><div><h2>我的进度</h2><div class="mute">数据只保存在这台设备的浏览器里</div></div><button id="reset">清空进度</button></div>
+  <div class="stats" id="stats"></div>
+  <h3 style="margin-top:26px">各词库掌握情况</h3>
+  <div id="catprog"></div>
+  <h3 style="margin-top:26px">需要复习的表达</h3>
+  <div class="chiplist" id="weak"></div>
+</section>
+
+</div></main>
+
+<style>
+footer{background:var(--deep);color:#c9d3ea;font-size:14px}
+footer .wrap{padding-block:22px}
+</style>
+<footer><div class="wrap">发音使用浏览器自带的美式英语语音，音色因设备而异；听不到声音时请检查音量或换个浏览器。例句均为原创练习句。</div></footer>
+
+<script>
+{
+/* [词, 释义, 例句, 例句中文, 用法提示] */
+const W={
+"美剧口语":[
+["figure out","弄明白；想出办法","Don't worry, we'll figure it out.","别担心，我们会想出办法的。","美剧出现频率极高，比 understand / solve 口语得多"],
+["freak out","吓坏了；抓狂","Don't freak out, but I lost your keys.","别抓狂啊，但我把你钥匙弄丢了。","也可作形容词：I'm freaking out."],
+["get over","从……中走出来","It took me months to get over the breakup.","我花了好几个月才走出分手的阴影。","get over it = 别纠结了"],
+["bail on","放鸽子；临时撤","You can't bail on me again tonight.","你今晚可不能再放我鸽子了。","比 cancel 随意得多"],
+["hang in there","坚持住","I know it's tough. Just hang in there.","我知道很难，坚持住。","安慰人的万能句"],
+["call it a day","今天就到这儿","We've done enough. Let's call it a day.","做得够多了，今天就到这吧。","晚上可以说 call it a night"],
+["pull it off","搞定（难事）","Nobody thought she could pull it off.","没人觉得她能搞定这事。","强调「出乎意料地成功」"],
+["out of the blue","突然；毫无征兆","He called me out of the blue last week.","他上周突然给我打电话。","雅思口语讲故事时很好用"],
+["on the same page","想法一致","Let's make sure we're on the same page.","我们先确认一下想法一致。","职场剧高频"],
+["cut someone some slack","别对某人太苛刻","Cut him some slack. It's his first day.","别对他太苛刻，今天是他第一天上班。",""],
+["no big deal","没什么大不了","Relax, it's no big deal.","放松，没什么大不了的。","反义讽刺：Big deal. = 那又怎样"],
+["sketchy","可疑的；不靠谱的","That website looks a little sketchy.","那个网站看着有点不靠谱。","近义：shady"],
+["legit","真的；靠谱的","Wait, is this guy legit?","等等，这人靠谱吗？","也常用作「真的」：It was legit amazing."],
+["bummer","真扫兴","You missed the concert? What a bummer.","你错过演唱会了？真扫兴。",""],
+["I'm in","算我一个","Pizza tonight? I'm in.","今晚吃披萨？算我一个。","反过来：I'm out."],
+["make it","赶到；能来","Sorry, I can't make it tonight.","抱歉，我今晚来不了。","可以替代 can't come，更地道"],
+["what's the catch","有什么猫腻","A free trip? What's the catch?","免费旅行？有什么猫腻？",""],
+["for real","真的假的；认真的","You got the job? For real?","你拿到那份工作了？真的假的？",""],
+["that makes two of us","我也是；咱俩一样","I can't stand Mondays. — That makes two of us.","我受不了周一。——我也是。","比 Me too 地道，接对方的抱怨或感受"],
+["make or break","成败的关键","The first five minutes can make or break an interview.","面试的头五分钟可能决定成败。","Part 3 讨论问题时很加分；也可作形容词 a make-or-break moment"],
+["go off on a tangent","说着说着跑题","Sorry, I tend to go off on a tangent.","抱歉，我老是说着说着就跑题了。","口语考试自己跑题时可以自然地拉回来"],
+["on it","马上办；交给我","Can someone grab the sign? — On it.","谁去把牌子拿进来？——我来。","完整说法 I'm on it，职场和日常都常用"],
+["I'm sold","我被说服了（就它了）","Free delivery too? Okay, I'm sold.","还包邮？行，就它了。","买东西、被推荐时的口头禅"],
+["stop by","顺路去一下","I'll stop by your place after work.","我下班后顺路去你那儿一趟。","近义 drop by，比 visit 随意"],
+["thanks a million","万分感谢","Thanks a million for the lift!","太感谢你送我一程了！","比 thank you very much 口语、热情"],
+["the other way around","恰恰相反","I thought he was ignoring me, but it was the other way around.","我以为是他不理我，其实正好反过来。","雅思口语纠正误解时很好用"],
+["believe it or not","信不信由你","Believe it or not, I used to hate English.","信不信由你，我以前很讨厌英语。","Part 2 开头抓人的好用句"],
+["good times","那时候真好","We used to camp there every summer. Good times.","我们以前每年夏天都在那儿露营，那时真好。","回忆往事时单独说一句，很美剧"],
+["stress out","让人压力很大","Exams really stress me out.","考试真的让我压力很大。","stress sb out；形容词 stressed out"],
+["nippy","冷飕飕的","It's getting a bit nippy in the evenings.","晚上开始有点冷飕飕的了。","比 cold 更口语，聊天气很自然"],
+["think again","你想得美；别做梦了","If you think I'll lend you money again, think again.","你要是以为我还会借你钱，那就想多了。","放在句尾，语气很冲"],
+["touchy-feely","爱有肢体亲昵的","My family isn't very touchy-feely.","我家人之间不太有拥抱之类的亲昵举动。","不一定是贬义"],
+["have a cow","大惊小怪；炸毛","Don't have a cow, it's just a scratch.","别大惊小怪，就划了一道。","美式俚语，意思接近 freak out"],
+["hit up","去（某地）；联系（某人）","Let's hit up that new café on Saturday.","周六去那家新咖啡馆吧。","hit me up = 有事找我"],
+["on the DL","偷偷地；先别声张","Keep it on the DL, okay?","这事先别声张，好吗？","DL = down-low"],
+["figures","意料之中","He's late again? Figures.","他又迟到了？不出所料。","单独一个词作回应"],
+["out of my league","我高攀不起","She's way out of my league.","她我根本高攀不起。","也可指买不起、够不着的东西"],
+["consider it done","包在我身上","Can you book the table? — Consider it done.","你能订个位子吗？——包在我身上。",""],
+["catch on","察觉；反应过来","It took him ages to catch on.","他过了好久才反应过来。","也可指流行起来：The trend caught on fast."],
+["fall for","上当；爱上","Don't fall for that trick again.","别再上那种当了。","fall for sb = 爱上某人"],
+["come back to Earth","回过神来","Hello? Come back to Earth!","喂？回神了！","对发呆的人说"],
+["throw a tantrum","（像小孩一样）发脾气","Don't throw a tantrum over a game.","别为一场游戏发脾气。","名词 tantrum 本身就带「幼稚」的意思"],
+["go out on a limb","大胆说一句；冒险猜","I'll go out on a limb and say it'll rain.","我大胆猜一句：会下雨。","提示对方接下来的话不一定对"],
+["beyond me","我实在理解不了","Why people queue for hours is beyond me.","为什么有人排几个小时队，我实在搞不懂。","句型：Why … is beyond me."],
+["set on","一心想要","She's set on studying in the UK.","她一心想去英国读书。","have your heart set on sth"],
+["that blows","太糟了；真坑","The concert got cancelled? That blows.","演唱会取消了？太坑了。","美式俚语，考试别用"],
+["get it off my chest","说出来心里就痛快了","I just needed to get it off my chest.","我只是需要把话说出来。","get sth off one's chest"],
+["set someone straight","纠正某人的误会","I had to set him straight about the rumour.","我得跟他把那个谣言说清楚。",""],
+["play along","配合（演戏）","Just play along and don't say anything.","你就配合一下，什么都别说。",""],
+["buy into","相信（说法、观念）","I don't buy into those diet trends.","我不信那些减肥潮流。","口语里 I don't buy it = 我不信"],
+["in the same boat","处境相同","Don't worry, we're all in the same boat.","别担心，我们处境都一样。",""],
+["freeze your butt off","冻死了","You'll freeze your butt off out there.","你出去会冻死的。","随意的说法，熟人之间用"],
+["don't get me started on","别让我提……（一提就停不下来）","Don't get me started on the traffic here.","别跟我提这儿的交通。","Part 1 吐槽时很生动"],
+["about time","早该如此","You finally called! About time.","你终于打电话了！早该打了。","完整说法 It's about time"],
+["like, duh","废话；这还用说","Is it cold? Like, duh.","冷不冷？废话。","很随意，熟人之间用"],
+["that's all she wrote","就这样结束了；没戏了","He missed the last train, and that's all she wrote.","他错过了末班车，那就彻底没戏了。","美式口语，表示事情到此为止"],
+["call the shots","做主；说了算","You don't get to call the shots here.","这儿轮不到你说了算。",""],
+["let me get this straight","我捋一捋（你是说……）","Let me get this straight: you quit your job yesterday?","我捋一捋：你昨天辞职了？","表示惊讶或确认"],
+["spiel","一大套说辞","The salesman gave me his whole spiel.","推销员对我说了一大通。","发音 /ʃpiːl/"],
+["whose bright idea was it","这是谁出的（馊）主意","Whose bright idea was it to go camping in December?","十二月去露营是谁出的主意？","bright idea 常带讽刺"],
+["pep in your step","走路带风；精神焕发","You've got some pep in your step today!","你今天走路都带风啊！",""],
+["straight up","简直；真的（加强语气）","That movie was straight up terrible.","那部电影简直烂透了。",""],
+["roger that","收到","Meet at six? — Roger that.","六点见？——收到。","来自无线电用语"],
+["eat my weight in","狂吃（某样东西）","I could eat my weight in sushi.","我能吃下跟我体重一样多的寿司。","夸张说法"],
+["psych","骗你的！","I'm moving to Mars. Psych!","我要搬去火星了。骗你的！","发音 /saɪk/"],
+["mess with","逗；捉弄","Stop messing with your little brother.","别再逗你弟弟了。","Don't mess with me = 别惹我"],
+["catch you later","回头见","Gotta run. Catch you later!","我得走了，回头见！",""],
+["not exactly rocket science","又不是什么难事","Making toast isn't exactly rocket science.","烤个吐司又不是什么高难度的事。",""],
+["you learn something new every day","真是每天都能学到新东西","Penguins have knees? You learn something new every day.","企鹅有膝盖？真是长知识了。",""],
+["knock it off","别闹了；住手","Knock it off, you two!","你们俩别闹了！",""],
+["didn't get the memo","没人通知我；我不知道这回事","Everyone's in black? I didn't get the memo.","大家都穿黑的？没人通知我啊。","常用来自嘲"],
+["hate someone's guts","恨透了某人","I used to hate his guts, but now we're friends.","我以前恨透他了，现在我们是朋友。",""],
+["you couldn't pay me to","给我钱我都不干","You couldn't pay me to go bungee jumping.","给我钱我都不去蹦极。",""],
+["not in a million years","绝不可能","Would I go back? Not in a million years.","我会回去吗？绝不可能。",""],
+["brothers from another mother","异父异母的亲兄弟","Me and Tom? Brothers from another mother.","我和 Tom？异父异母的亲兄弟。","形容关系极好的男生朋友"],
+["that's my cue","该我出场了；我该走了","Dessert's here? That's my cue!","甜点上来了？该我出场了！",""],
+["out with it","快说吧","Come on, out with it. What happened?","快说吧，到底怎么了？",""],
+["it couldn't hurt","试试也无妨","Ask her for help. It couldn't hurt.","问问她吧，又没什么损失。",""],
+["get a load of this","你快看这个","Get a load of this — the tickets are half price!","你快看，票半价！",""],
+["eating out of my hand","对我言听计从","Give him a snack and he'll be eating out of my hand.","给他点零食，他就对我言听计从了。",""],
+["no dice","不行；没戏","I asked for a refund, but no dice.","我要求退款，但没戏。",""],
+["screw up","搞砸","Sorry, I screwed up.","抱歉，我搞砸了。","名词 screw-up"],
+["speak up","大点声；勇敢说出来","Could you speak up a bit?","你能大点声吗？",""],
+["by your lonesome","独自一人","What are you doing here by your lonesome?","你一个人在这儿干嘛？","by my lonesome = 我一个人"],
+["in the clear","没事了；脱离麻烦","The test came back fine, so you're in the clear.","检查结果没问题，你没事了。",""],
+["stinking","超级（加强语气，多带不满）","This bag is stinking heavy.","这包重死了。","stinking rich = 有钱得要命"],
+["have the nerve to","竟敢；还好意思","How can you have the nerve to blame me?","你怎么还好意思怪我？",""],
+["punch someone's lights out","把某人揍扁","Say that again and I'll punch your lights out.","你再说一遍我就揍扁你。","夸张的气话"],
+["fill someone in","给某人讲讲情况","Can you fill me in on what I missed?","能跟我讲讲我错过了什么吗？","fill sb in on sth"],
+["rock","（穿戴）很好看；驾驭得了","You totally rock that jacket.","那件夹克你穿着超好看。","也可指很棒：You rock!"],
+["jeez","天哪（不耐烦或惊讶）","Jeez, calm down!","天哪，冷静点！","发音 /dʒiːz/"],
+["force it down","硬咽下去","It tastes awful, but I'll force it down.","难吃死了，但我还是硬吃下去吧。",""],
+["tardy","迟到的","Don't be tardy for class.","上课别迟到。","美式校园用语，等于 late"],
+["make yourself at home","别客气，就当自己家","Come in and make yourself at home.","进来吧，别客气。",""],
+["girl talk","女生之间的悄悄话","We stayed up late having some girl talk.","我们熬夜聊女生的悄悄话。",""],
+["on call","随叫随到；值班","I'm on call if you need help.","需要帮忙随时叫我。","医生值班也叫 on call"],
+["dang","天哪；可恶（damn 的委婉说法）","Dang, I forgot my keys.","可恶，我忘带钥匙了。",""],
+["lame","逊；没劲","Staying in on a Friday night is so lame.","周五晚上宅在家太没劲了。",""],
+["fancy","喜欢（某人）；想要","Do you fancy him or not?","你到底喜不喜欢他？","英式口语，在英国天天听到；Fancy a coffee? = 想喝咖啡吗"],
+["bubbly","香槟（口语）","Let's open a bottle of bubbly!","我们开瓶香槟吧！","也可形容人活泼"],
+["hang out","一起玩；待着","We usually hang out at the park.","我们一般在公园玩。","名词 hangout = 常去的地方"],
+["skip out","不去；溜号","It's fine if you want to skip out on the party.","你不想来聚会也没关系。","skip out on sth"],
+["stat","立刻、马上","I need coffee, stat!","我需要咖啡，马上！","原是医疗用语，美剧里常用来开玩笑"],
+["head count","人数","What's the head count for dinner?","晚饭一共几个人？",""],
+["take a rain check","改天吧（婉拒邀请）","Can I take a rain check on dinner?","晚饭能改天吗？","rain check 原指雨天比赛改期票"],
+["fine by me","我没意见","Pizza again? Fine by me.","又吃披萨？我没意见。",""],
+["you're a real one","你真够意思","You saved me a seat? You're a real one.","你给我占了座？真够意思。","网络流行口语"],
+["hop to it","赶紧动手","The dishes won't wash themselves, so hop to it.","碗不会自己洗，快去吧。",""],
+["barge in","闯进来","Don't just barge in without knocking!","别不敲门就闯进来！",""],
+["holler","喊一声","Holler if you need anything.","有事喊我一声。",""],
+["keep your hands to yourself","手老实点；别乱碰","Keep your hands to yourself, please.","请手老实点。",""],
+["pull something","搞小动作；耍花招","Don't even think about pulling something.","别想耍什么花招。",""],
+["jumpy","一惊一乍的；紧张的","Why are you so jumpy today?","你今天怎么一惊一乍的？",""],
+["let it all out","全都发泄出来","Go on, cry. Let it all out.","哭吧，都发泄出来。",""],
+["this calls for","这得……一下","You passed? This calls for a celebration!","你通过了？这得庆祝一下！",""],
+["here goes","豁出去了；开始了","Okay, here goes nothing.","好吧，豁出去了。","here goes nothing = 死马当活马医"],
+["smarty pants","聪明鬼（调侃）","All right, smarty pants, what's the answer?","好吧聪明鬼，答案是什么？",""],
+["brainiac","学霸","My sister's a total brainiac.","我妹妹是个超级学霸。",""],
+["old man","老爸（口语）","I borrowed my old man's car.","我借了我老爸的车。","也可指老公或老头，看语境"],
+["you don't say","是吗；真的假的（常带讽刺）","I got a new phone. — Oh, you don't say.","我换新手机了。——哦，是吗。","语气可真诚可讽刺"],
+["goof off","偷懒；瞎玩","Stop goofing off and do your homework.","别瞎玩了，去写作业。",""],
+["you make a better door than a window","你挡着我了","Move! You make a better door than a window.","让开！你挡着我看了。","幽默说法：你又不透明"],
+["creepy crawlies","小虫子（口语）","I can't stand creepy crawlies.","我受不了那些小虫子。",""],
+["now we're talking","这还差不多","Free pizza? Now we're talking!","免费披萨？这还差不多！",""],
+["bummed","沮丧的；失望的","I'm bummed I missed the party.","没赶上派对我好失望。","bummed out 同义"],
+["you're on your own","你自己看着办","If you skip the lesson, you're on your own.","你要是逃课，后果自己负责。",""],
+["fix you something","给你弄点（吃的喝的）","Sit down, I'll fix you something to eat.","坐吧，我给你弄点吃的。","美式口语，fix = 准备"],
+["down it","一口气喝完","She downed her coffee and ran out.","她一口喝完咖啡就跑了。",""],
+["I would if I could","我也想啊（可惜不行）","Join us! — I would if I could.","一起来吧！——我也想啊。",""],
+["we've been through this","这事我们说过了","We've been through this — no more snacks.","这事说过了，不许再吃零食。",""],
+["who am I to argue","我还能说什么呢","You say it's delicious? Who am I to argue?","你说好吃？那我还能说什么。",""],
+["book it","赶紧跑；飞奔","I'm late — I've got to book it.","我迟到了，得赶紧跑。","美式俚语"],
+["give you a hand","帮你一把","Need help? I'll give you a hand.","需要帮忙吗？我来帮你。","give sb a hand"],
+["bestie","闺蜜；最好的朋友","She's been my bestie since primary school.","她从小学起就是我的闺蜜。",""],
+["newsflash","告诉你个新闻（常带讽刺）","Newsflash: the world doesn't revolve around you.","告诉你个新闻：世界不是围着你转的。",""],
+["look who's talking","你还好意思说我","You're always late! — Look who's talking.","你老迟到！——你还好意思说我。",""],
+["late in the game","到这么晚才（做）","It's a bit late in the game to change plans.","现在才改计划有点晚了。",""],
+["if you say so","你说是就是吧","This tastes great. — If you say so.","这很好吃。——你说是就是吧。","表示不太认同"],
+["holy crap","我靠；天哪","Holy crap, that's expensive!","我靠，这也太贵了！","粗口，只跟熟人说"],
+["hold your horses","别急；等一下","Hold your horses — we haven't decided yet.","别急，我们还没决定呢。",""],
+["do it the hard way","来硬的","Fine, we'll do it the hard way.","好吧，那就来硬的。",""],
+["if you would be so kind","劳驾；麻烦你","Pass the salt, if you would be so kind.","劳驾把盐递给我。","非常客气，剧里带点玩笑"],
+["do your worst","放马过来","Go on, do your worst!","来吧，放马过来！",""],
+["nix","否决；取消","Let's nix the picnic — it's raining.","野餐取消吧，下雨了。","美式口语"],
+["toss it out there","随口提一下","I'm just tossing it out there.","我就随口说说。",""],
+["I'm game","我加入；我愿意","A road trip? I'm game.","自驾游？算我一个。",""],
+["ride shotgun","坐副驾驶","Can I ride shotgun this time?","这次我能坐副驾驶吗？","Shotgun! = 抢副驾驶"],
+["down for the count","（累得）倒下了；睡死了","After the party, I was down for the count.","派对后我直接累趴了。","来自拳击"],
+["bounce","走人；撤了","It's late. I'm going to bounce.","很晚了，我撤了。","美式俚语"],
+["spick and span","干干净净","The kitchen is spick and span.","厨房一尘不染。","字幕误写成 thick and span"],
+["piss off","滚开（粗）","Just piss off and leave me alone!","滚开，别烦我！","pissed off = 很生气；英国常听到，但很粗"],
+["majorly","超级；非常","That majorly sucks.","那太糟了。","口语加强词"],
+["pit stop","途中短暂停留","Let's make a pit stop for coffee.","我们中途停一下买咖啡吧。","原指赛车进站"],
+["tear it up","表现炸裂；大放异彩","Go out there and tear it up!","上去好好炸一把！",""],
+["hype","打气；炒作；让人兴奋","The coach gave us a hype speech before the game.","比赛前教练给我们做了一番打气讲话。","hype sb up = 给某人打气；I'm so hyped = 超兴奋"],
+["say cheese","笑一个（拍照时）","Everyone, say cheese!","大家笑一个！",""],
+["y'all","你们（大家）","Are y'all coming tonight?","你们今晚来吗？","美国南方口语 = you all"],
+["it's been a blast","玩得超开心","Thanks for having me — it's been a blast!","谢谢招待，太开心了！",""],
+["anytime","不客气；随时","Thanks for the help! — Anytime.","谢谢帮忙！——随时找我。",""],
+["see you around","回头见","Nice meeting you. See you around!","很高兴认识你，回头见！",""],
+["count me in","算我一个","A trip to the beach? Count me in!","去海边？算我一个！","反义 count me out"],
+["get lost","滚开","Get lost! I'm busy.","走开！我忙着呢。","很不客气"],
+["folks","爸妈；大家","My folks are visiting this weekend.","我爸妈这周末来看我。","也可指「各位」：Hi, folks!"],
+["a poor excuse for","不称职的……；差劲的……","He's a poor excuse for a manager.","他根本不配当经理。",""],
+["valedictorian","毕业生代表（成绩第一）","She graduated as valedictorian of her class.","她以全年级第一的身份担任毕业生代表。","美国学校用语，重音在 TOR"],
+["call a truce","休战；讲和","Let's call a truce and stop arguing.","我们休战吧，别吵了。",""],
+["you're too much","你太逗了；你也太好了吧","You bought me flowers? You're too much!","你还给我买花？你也太好了吧！","语气可褒可贬"],
+["get your butt in gear","赶紧行动起来","Get your butt in gear — we're late!","快点动起来，我们要迟到了！",""],
+["see you when I see you","有空再见（不约具体时间）","No plans yet? Okay, see you when I see you.","还没定？行，那有空再见。",""],
+["better believe it","那当然；你最好相信","Is she really that good? — You'd better believe it.","她真有那么厉害？——那当然。",""],
+["sweet","太好了；真棒","We got free tickets? Sweet!","我们拿到免费票了？太棒了！","美式口语"],
+["go somewhere","有出息；有前途","That kid is definitely going somewhere.","那孩子肯定有出息。","going nowhere = 没前途"],
+["don't have a clue","一点都不知道","I don't have a clue where my keys are.","我完全不知道钥匙在哪儿。","近义 I have no idea"],
+["to a man","无一例外；所有人","They agreed, to a man.","他们全体一致同意。",""],
+["coming through","借过（让路）","Excuse me, coming through!","不好意思，借过！",""],
+["kick in","凑钱；出一份","Can everyone kick in ten pounds for the gift?","大家每人凑十镑买礼物行吗？","也指药效、效果开始起作用"],
+["cover the rest","剩下的我来出","You pay for the tickets, I'll cover the rest.","你出票钱，剩下的我来出。",""],
+["be the death of","要了某人的命（夸张）","That dog will be the death of me.","那条狗迟早要了我的命。",""],
+["fool around with","随便玩玩；瞎捣鼓","I like to fool around with code in my free time.","我空闲时喜欢瞎捣鼓代码。","也有「鬼混」的意思，看语境"],
+["have a thing about","对……特别在意；有怪癖","I have a thing about people being late.","我特别受不了别人迟到。","have a thing for sb = 对某人有好感"],
+["this isn't charity","这可不是做慈善","Sorry, I need to charge you. This isn't charity.","抱歉，我得收钱，这可不是做慈善。",""],
+["how much are we short","我们还差多少（钱）","How much are we short for the rent?","房租我们还差多少？","be short = 不够"],
+["look twice","多看一眼；（被吸引）回头看","I had to look twice — was that really him?","我又看了一眼，那真是他吗？",""],
+["a month back","大约一个月前","I saw her about a month back.","我大约一个月前见过她。","back = ago，更口语"],
+["not bad","还行；挺好","How are you? — Not bad, thanks.","你好吗？——还行，谢谢。","英国人说 not bad 常常其实是「挺好」"],
+["broke","没钱的；穷光蛋","I can't go out — I'm broke until payday.","我出不去，发工资前我都没钱。","flat broke = 一分钱都没有"],
+["keep your weight off it","（受伤的脚）别吃力","Ice your ankle and keep your weight off it.","给脚踝冰敷，别让它吃力。",""],
+["bad things come in threes","祸不单行","First my phone, now my laptop — bad things come in threes.","先是手机，现在是电脑，真是祸不单行。","剧里改成了 come in 2s"],
+["no worries","没事；不客气","Sorry I'm late. — No worries!","抱歉我迟到了。——没事！","英国、澳洲特别常用"],
+["you ain't seen nothing yet","好戏还在后头","Think that's impressive? You ain't seen nothing yet.","觉得这就厉害了？好戏还在后头。","ain't…nothing 是故意的非标准语法"],
+["get sick of","受够了；厌烦","I'm getting sick of the rain.","我受够这雨了。","be sick of 同义"],
+["joker","家伙（贬义）；爱开玩笑的人","Who does this joker think he is?","这家伙以为自己是谁？",""],
+["nifty","好用的；巧妙的","That's a nifty little gadget.","那小玩意儿挺好用的。",""],
+["the weekly shop","每周的采购","I do the weekly shop on Sundays.","我每周日去采购一周的东西。","英式说法，美式说 grocery shopping"],
+["you're no fake","你不装；你很真实","You say what you think. You're no fake.","你有话直说，一点都不装。","be no + 名词 = 绝不是……：I'm no expert, but…"],
+["on break","休息中","Sorry, she's on break right now.","抱歉，她现在在休息。","英式也说 on a break"],
+["any second now","马上；随时","The bus should be here any second now.","公交车随时会到。",""],
+["you must be joking","你开玩笑吧","Twenty pounds for a sandwich? You must be joking!","一个三明治二十镑？开玩笑吧！","英式常用，也说 You're joking"],
+["gotcha","明白了；逮到你了","Turn left at the lights. — Gotcha.","红绿灯左转。——明白。","= got you"],
+["what's he on","他抽什么风；他嗑了什么","Why is he shouting? What's he on?","他吼什么？抽什么风？","字面指嗑药，常用来调侃"],
+["cut it out","别闹了；住手","Cut it out, you two!","你俩别闹了！","= knock it off"],
+["out of nowhere","突然冒出来","A cyclist came out of nowhere.","一个骑车的人突然冒了出来。",""],
+["shell out","（不情愿地）掏钱","I had to shell out £200 for new tyres.","我不得不掏 200 镑买新轮胎。","字幕误写成 shelled up"],
+["make room","腾地方","Move over and make room for Grandma.","挪一挪，给奶奶腾个地方。",""],
+["pay-per-view","按次付费（节目）","We watched the fight on pay-per-view.","我们按次付费看了那场拳赛。",""],
+["pumped up","兴奋；干劲十足","Everyone's pumped up for the trip.","大家都对这次旅行特别兴奋。","也说 pumped"],
+["stoked","超级兴奋的","I'm so stoked about the concert!","我对演唱会超级期待！","美式俚语"],
+["sup","咋样；嗨（打招呼）","Sup, man?","嗨，哥们儿，咋样？","= what's up"],
+["took you long enough","你可算来了","There you are! Took you long enough.","你在这儿！可算来了。","抱怨别人慢"],
+["right off the bat","一上来就；立刻","He asked for my number right off the bat.","他一上来就要我的电话。",""],
+["waltz into","大摇大摆地走进","She just waltzed into the meeting late.","她迟到了还大摇大摆走进会议室。",""],
+["squeaky clean","干干净净；清白","The bathroom is squeaky clean.","浴室干干净净。","也指人清白无污点"],
+["what's the holdup","怎么这么慢；卡在哪儿了","Come on, what's the holdup?","快点，怎么还没好？",""],
+["crash","去别人那儿蹭；借宿","Can I crash at your place tonight?","今晚能在你家借宿吗？","crash a party = 不请自来去派对"]
+],
+"口语高分词":[
+["hectic","忙乱的","Last week was pretty hectic at work.","上周工作特别忙乱。","替代 very busy，口语 7 分常见"],
+["rewarding","值得的；有回报的","Teaching kids is tiring but rewarding.","教小孩很累但很值得。","替代 good / meaningful"],
+["spontaneous","说走就走的；随性的","We made a spontaneous trip to the coast.","我们来了一次说走就走的海边旅行。",""],
+["nostalgic","怀旧的","That song always makes me feel nostalgic.","那首歌总让我很怀旧。","Part 2 讲童年、旧物必备"],
+["laid-back","悠闲的；随和的","It's a laid-back town with friendly people.","那是个悠闲的小镇，人都很友好。","形容地方和人都可以"],
+["down-to-earth","接地气的；实在的","Despite being famous, she's really down-to-earth.","虽然出名了，她还是很接地气。",""],
+["eye-opening","大开眼界的","Living abroad was an eye-opening experience.","在国外生活让我大开眼界。","替代被用滥的 broaden my horizons"],
+["second nature","习惯成自然","After a while, driving became second nature.","过了一阵子，开车就习惯成自然了。",""],
+["take for granted","视为理所当然","We often take clean water for granted.","我们常把干净的水视为理所当然。","Part 3 讨论社会话题好用"],
+["hands-on","亲自动手的；实践的","I prefer hands-on learning.","我更喜欢动手实践式的学习。",""],
+["keen on","热衷于","I'm not that keen on horror films.","我不怎么喜欢恐怖片。","替代 like / don't like，英美都用"],
+["get the hang of","掌握窍门","It took me a while to get the hang of it.","我花了点时间才摸到门道。",""],
+["a far cry from","与……相差甚远","My new flat is a far cry from my old one.","我的新公寓和以前那个天差地别。",""],
+["overwhelming","令人难以招架的","The first week in London was overwhelming.","在伦敦的第一周让我有点招架不住。",""],
+["binge-watch","刷剧","I binge-watched the whole season in two days.","我两天刷完了一整季。","Part 1 聊爱好，你肯定用得上"],
+["wind up","最后落得；结果（做了）","If you don't plan ahead, you'll wind up wasting time.","不提前计划，最后只会浪费时间。","过去式 wound up（读 /waʊnd/），Part 2 讲故事结局必备"],
+["shape someone into","把某人塑造成","My time abroad shaped me into a more independent person.","在国外的经历把我塑造成了更独立的人。","Part 2/3 谈经历的影响，很容易拿分"],
+["on better terms","关系变好了","My sister and I are on better terms now.","我和我姐现在关系好多了。","on good / bad terms with sb"],
+["bond with","和……建立感情","I bonded with my roommate over cooking.","我和室友因为做饭熟络了起来。","bond over sth = 因某事变亲近"],
+["look promising","看起来有希望","The new job looks promising.","新工作看起来挺有前景。","替代 looks good"],
+["drift along","漫无目的地混日子","After school, I just drifted along for a year.","毕业后我就那么混了一年。","加 aimlessly 语气更强"],
+["feels like forever ago","感觉是很久以前的事了","Graduation feels like forever ago.","毕业感觉已经是好久以前的事了。","比 a long time ago 生动"],
+["eat up","大量占用（时间、钱）","Commuting eats up two hours of my day.","通勤每天要占掉我两个小时。","Part 1 谈日常、时间管理很好用"],
+["the least of my concerns","我最不担心的事","Money is the least of my concerns right now.","钱是我现在最不担心的事。",""],
+["shopping spree","疯狂购物","I went on a shopping spree after payday.","发工资后我疯狂购物了一把。","go on a shopping spree"],
+["run into","偶遇","I hope I run into her again.","希望能再碰到她。","过去式 ran into；比 meet by chance 自然"],
+["a dream come true","梦想成真","Studying in London was a dream come true.","在伦敦读书对我来说是梦想成真。","Part 2 讲难忘经历的好结尾"],
+["keep one's distance","保持距离","I try to keep my distance from negative people.","我尽量和负能量的人保持距离。",""],
+["well aware","非常清楚","I'm well aware of the risks.","我很清楚其中的风险。","be well aware of / that…，口语写作通用"],
+["work up the courage","鼓起勇气","It took me weeks to work up the courage to ask.","我花了好几周才鼓起勇气开口。","Part 2 讲难忘经历很好用"],
+["go to the trouble of","特意费心去做","You didn't have to go to the trouble of cooking.","你不用特意费心做饭的。",""],
+["wallow in self-pity","沉溺于自怜","There's no point wallowing in self-pity.","沉溺于自怜毫无意义。","Part 3 谈心态、挫折时高级"],
+["pass you by","（机会）从身边溜走","Don't let good chances pass you by.","别让好机会从身边溜走。","let sth pass sb by"],
+["reciprocate","回应；回报（感情、好意）","I hope she'll reciprocate my feelings.","希望她能回应我的感情。","写作也可用：reciprocate kindness"],
+["turn out","结果是","The cake turned out pretty well.","蛋糕最后做得挺成功。","turn out to be + 名词"],
+["on par with","与……不相上下","Her English is on par with a native speaker's.","她的英语和母语者不相上下。","写作也很常用"],
+["a pain","麻烦事","Commuting in the rain is a pain.","下雨天通勤真是件麻烦事。","a pain in the neck 语气更强"],
+["stick around","逗留；不走","Why don't you stick around for dinner?","要不留下来吃晚饭吧？","也可形容东西一直不消失"],
+["in better spirits","心情好多了","She seems in better spirits today.","她今天看起来心情好多了。","in high / low spirits"],
+["a weight off my shoulders","如释重负","Finishing the exam was a weight off my shoulders.","考完试真是如释重负。","Part 2 讲经历的感受很加分"],
+["chipper","开朗愉快的","You seem chipper this morning.","你今天早上心情不错嘛。","替代 happy"],
+["I don't mean to pry","我不是想打听（但……）","I don't mean to pry, but are you okay?","我不是想打听什么，不过你还好吗？","礼貌地问私事"],
+["overanalyze","想太多；过度分析","I tend to overanalyze everything.","我总是什么都想太多。","英式拼写 overanalyse"],
+["break down","情绪崩溃","It's okay to break down sometimes.","偶尔情绪崩溃也没关系。","break down in tears = 忍不住哭出来"],
+["a force to be reckoned with","不容小觑的人物","My grandma is a force to be reckoned with.","我奶奶可不是好惹的。","Part 2 描述人物加分"],
+["loosen up","放松；放开","You need to loosen up a bit.","你得放松一点。",""],
+["hard to picture","难以想象","Him cooking? That's hard to picture.","他做饭？真难想象。","替代 hard to imagine"],
+["under the weather","身体不太舒服","I'm feeling a bit under the weather today.","我今天有点不舒服。","雅思口语经典地道表达"],
+["come down with","染上（小病）","I always come down with a cold in winter.","我冬天总会感冒。",""],
+["rest up","好好休息","Go home and rest up.","回家好好休息。",""],
+["contagious","有传染性的","Stay home if you're contagious.","你要是会传染就待在家。","比喻：Her laugh is contagious."],
+["in one fell swoop","一下子；一举","I paid off all my debts in one fell swoop.","我一下子还清了所有债务。",""],
+["make it a point to","一定要；特意坚持","I make it a point to read every night.","我每晚都坚持阅读。","Part 1 讲习惯加分"],
+["stem from","源于","Many problems stem from a lack of communication.","许多问题源于缺乏沟通。","写作和 Part 3 分析原因的高分词"],
+["petty","小气的；鸡毛蒜皮的","Let's not argue over something so petty.","别为这么点小事吵了。",""],
+["juvenile","幼稚的","That joke was a bit juvenile.","那个玩笑有点幼稚。","比 childish 更书面"],
+["growth spurt","（青春期）突然长高","He had a growth spurt last summer.","他去年夏天突然长高了。",""],
+["tact","说话的分寸；圆滑","She handled the situation with tact.","她处理得很有分寸。","形容词 tactful"],
+["the issue at hand","眼下要解决的问题","Let's focus on the issue at hand.","我们先专注于眼下的问题。","Part 3 拉回主题很好用"],
+["give it my best shot","尽力而为","I'm not sure I'll win, but I'll give it my best shot.","不确定能赢，但我会尽力。",""],
+["on the contrary","恰恰相反","It wasn't boring. On the contrary, I loved it.","一点都不无聊，恰恰相反，我很喜欢。","否定前面的说法后再加强"],
+["set your sights on","把目标定在","I've set my sights on a band 7.5.","我把目标定在了 7.5 分。","set one's sights on sth"],
+["a lofty goal","远大的目标","Getting into Oxford is a lofty goal.","考进牛津是个远大的目标。",""],
+["put all your eggs in one basket","孤注一掷","Apply to several schools. Don't put all your eggs in one basket.","多申请几所学校，别孤注一掷。","Part 3 谈风险、投资常用"],
+["the be-all and end-all","唯一最重要的东西","Exam results aren't the be-all and end-all.","考试成绩并不是一切。","剧里说成 end-all be-all，意思相同"],
+["a lost cause","没希望的人或事","I'm not a lost cause — I just need more practice.","我不是没救了，只是需要多练。",""],
+["click","突然明白；开窍","Grammar finally clicked for me last year.","去年语法终于开窍了。","也可指两人一见如故：We clicked."],
+["slip","（成绩、水平）下滑","My grades started to slip in Year 11.","我高一时成绩开始下滑。",""],
+["put to shame","让……相形见绌","Her cooking puts mine to shame.","她的厨艺让我的相形见绌。",""],
+["doable","可行的；做得到","Two hours a day? That's doable.","每天两小时？做得到。","比 possible 更口语"],
+["can't be bothered to","懒得（做某事）","I can't be bothered to cook tonight.","我今晚懒得做饭。","英美都常用，Part 1 很好用"],
+["uncanny","惊人地（像）；离奇的","She bears an uncanny resemblance to her mum.","她和她妈妈像得惊人。","uncanny resemblance 固定搭配"],
+["brooding","沉默寡言的；郁郁的","He's the brooding, silent type.","他是那种沉默寡言的类型。","Part 2 描述人物加分"],
+["go over","复习；过一遍","Let's go over your notes before the exam.","考试前我们把你的笔记过一遍。",""],
+["stand by","坚持（说过的话、决定）","I stand by what I said.","我坚持我说过的话。","也指支持某人：stand by sb"],
+["make an exception","破例","We don't usually do this, but we'll make an exception.","我们一般不这样，但可以破例一次。",""],
+["life or death","生死攸关的","Relax, it's not a life or death decision.","放松，又不是什么生死攸关的决定。",""],
+["thoughtful","体贴的；考虑周到的","What a thoughtful gift!","多么贴心的礼物！","替代 kind / nice"],
+["couldn't be further apart","差得不能再远（关系、观点）","Our opinions couldn't be further apart.","我们的观点完全相反。",""],
+["per se","本身；严格来说","It's not a problem per se, just a bit annoying.","这本身不算问题，只是有点烦。","拉丁语，读 /pɜː ˈseɪ/"],
+["jump through hoops","费尽周折","I had to jump through hoops to get my visa.","为了拿签证我费尽周折。","Part 2 讲办事经历很好用"],
+["change your tune","改口；态度大变","He changed his tune once he saw the price.","他一看到价格就改口了。",""],
+["take after","（长相、性格）像长辈","I take after my dad.","我像我爸。","Part 2 描述家人必备"],
+["roll around","（时间、季节）到来","When summer rolls around, we go to the coast.","一到夏天我们就去海边。",""],
+["vivacious","活泼开朗的","She's a vivacious, outgoing person.","她是个活泼外向的人。","描述人物时替代 lively"],
+["bombard with questions","连珠炮似的提问","My parents bombarded me with questions.","我爸妈对我连珠炮似的提问。",""],
+["sixth sense","第六感","Mums seem to have a sixth sense.","妈妈们好像都有第六感。",""],
+["sooner or later","迟早","Sooner or later, you'll get used to it.","你迟早会习惯的。",""],
+["beyond rude","太没礼貌了","Staring at people is beyond rude.","盯着人看太没礼貌了。","beyond + 形容词 = 远超……"],
+["lose perspective","看不清全局；钻牛角尖","Don't lose perspective over one bad mark.","别因为一次考差就钻牛角尖。","keep things in perspective = 理性看待"],
+["make the switch","换成（另一种）","It's time to make the switch to an electric car.","是时候换成电动车了。",""],
+["hold back","有所保留；克制","Don't hold back — tell me what you think.","别保留，告诉我你的想法。",""],
+["go all out","全力以赴；下血本","I'm going to go all out for the exam.","这次考试我要全力以赴。",""],
+["on second thought","转念一想","On second thought, I'll stay in tonight.","转念一想，我今晚还是待在家吧。","英式也说 on second thoughts"],
+["on my behalf","替我；为了我","Don't feel sad on my behalf.","别替我难过。",""],
+["endure","忍受；熬过","I had to endure a twelve-hour flight.","我得熬过 12 小时的飞行。","比 bear 正式"],
+["come to think of it","这么一说；仔细想想","Come to think of it, I haven't seen him in weeks.","这么一说，我好几周没见到他了。","Part 1 补充想法很自然"],
+["scratch the surface","只触及皮毛","We've only scratched the surface of the topic.","我们对这个话题只谈了点皮毛。",""],
+["right around the corner","即将到来","My exam is right around the corner.","我的考试马上就要到了。",""],
+["if I'm not mistaken","如果我没记错","If I'm not mistaken, you're from Leeds.","如果我没记错，你是利兹人。","礼貌地表达不确定"],
+["better late than never","迟做总比不做好","I started learning English at 25 — better late than never.","我 25 岁才开始学英语，晚总比不学好。",""],
+["put to good use","物尽其用；好好利用","I put my free time to good use.","我好好利用了空闲时间。",""],
+["procrastinate","拖延","I tend to procrastinate when I'm stressed.","我一有压力就爱拖延。","名词 procrastination，Part 1 谈学习习惯必备"],
+["on that note","说到这个；那么（转话题或收尾）","On that note, let's call it a day.","那么，今天就到这儿吧。",""],
+["make a conscious effort","刻意努力","I make a conscious effort to speak English every day.","我刻意每天都说英语。",""],
+["self-centered","以自我为中心的","He can be a bit self-centered.","他有时有点以自我为中心。","英式拼写 self-centred"],
+["lighten the load","减轻负担","Sharing chores helps lighten the load.","分担家务能减轻负担。",""],
+["get someone's hopes up","让人空抱希望","Don't get your hopes up too high.","别抱太大希望。",""],
+["I can't help but wonder","我不禁想","I can't help but wonder what would have happened.","我不禁想，那样会发生什么。","Part 3 引出思考很高级"],
+["I'm not sure I follow","我没太听明白","Sorry, I'm not sure I follow.","抱歉，我没太听明白。","口语考试没听懂问题时用"],
+["here's the thing","是这样的；问题在于","Here's the thing: I don't have enough time.","是这样的，我时间不够。","Part 3 引出要点"],
+["take it all in","好好看；细细体会","Stand here for a minute and take it all in.","在这儿站一会儿，好好看看。",""],
+["go-to","首选的；最常用的","Pasta is my go-to dinner.","意面是我晚餐的首选。",""],
+["your guess is as good as mine","我也不知道","Where is he? Your guess is as good as mine.","他在哪儿？我也不知道。","比 I don't know 地道"],
+["run errands","跑腿办事","I spend Saturdays running errands.","我周六都在外面办各种杂事。",""],
+["put off","拖延；推迟","I kept putting it off.","我一直拖着没做。",""],
+["cross my fingers","祈祷好运","I'll cross my fingers for you.","我会为你祈祷好运。",""],
+["looking back","回想起来","Looking back, it was the best year of my life.","回想起来，那是我人生中最好的一年。","Part 2 结尾必备"],
+["make it through","熬过来；挺过","I don't know how I'll make it through the week.","我不知道这周要怎么熬过去。",""],
+["word spread","消息传开","Word spread quickly about the new café.","新咖啡馆的消息很快传开了。","word gets around 同义"],
+["the home stretch","最后冲刺阶段","We're in the home stretch now — just one more exam.","现在是最后冲刺了，只剩一门考试。",""],
+["the highlight of","……中最精彩的部分","The trip was the highlight of my year.","那次旅行是我这一年的高光时刻。","Part 2 讲经历必备"],
+["leave the baggage behind","放下过去的包袱","It's time to leave the baggage behind.","是时候放下过去的包袱了。","baggage 比喻心理负担"],
+["a job well done","干得漂亮","Congratulations on a job well done.","恭喜，干得漂亮。",""],
+["intrigued","很感兴趣的；好奇的","I was intrigued by the idea.","这个想法引起了我的兴趣。","替代 interested"],
+["without a doubt","毫无疑问","It was, without a doubt, the best meal I've had.","那无疑是我吃过最好的一顿饭。",""],
+["indulge","迁就；尽情享受","I indulge myself with cake on Fridays.","每周五我都放纵自己吃蛋糕。","indulge in sth"],
+["I take it","我猜；想必","I take it you're not a morning person.","我猜你不是早起型的人。","Part 3 推测很好用"],
+["no time like the present","择日不如撞日","Why wait? There's no time like the present.","为什么要等？择日不如撞日。",""],
+["shake you to your core","让人深受震动","Moments like that can shake you to your core.","那样的时刻会让人深受震动。",""],
+["a whirlwind of emotions","五味杂陈；情绪翻涌","Graduation day was a whirlwind of emotions.","毕业那天我心情五味杂陈。","Part 2 描述感受很加分"],
+["nerve-wracking","让人紧张的","Speaking exams are always nerve-wracking.","口语考试总是让人很紧张。","替代 very stressful"],
+["break down walls","打开心扉；消除隔阂","Travel helps break down walls between cultures.","旅行有助于消除文化之间的隔阂。",""],
+["oblivious to","浑然不觉","He was completely oblivious to the noise.","他对噪音浑然不觉。",""],
+["breathtaking","令人惊叹的","The view from the top was breathtaking.","山顶的景色美得让人屏息。","替代 very beautiful"],
+["in a heartbeat","毫不犹豫","If I could live abroad again, I'd do it in a heartbeat.","如果能再出国生活，我会毫不犹豫。",""],
+["more your style","更像你的风格","A quiet café is more your style.","安静的咖啡馆更像你的风格。","be (not) my style"],
+["repay","报答；偿还","How can I ever repay you?","我该怎么报答你？",""],
+["my rock","我的主心骨；我的依靠","My mum has always been my rock.","我妈一直是我的依靠。","Part 2 描述重要的人必备"],
+["smart as a whip","非常聪明；脑子转得快","My little sister is smart as a whip.","我妹妹聪明得很。",""],
+["industrious","勤奋的","She's an industrious student.","她是个勤奋的学生。","替代 hard-working"],
+["conscientious","认真负责的","He's conscientious about his work.","他对工作很认真负责。","读 /ˌkɒnʃiˈenʃəs/"],
+["work ethic","敬业精神","My dad has an incredible work ethic.","我爸特别敬业。","a strong work ethic 是高分搭配"],
+["pull your weight","分担自己那份","Everyone in the team needs to pull their weight.","团队里每个人都得分担自己那份。",""],
+["fill in for","代替（某人工作）","Can you fill in for me on Friday?","周五你能替我上班吗？",""],
+["keep an eye on","看着；留意","Could you keep an eye on my bag?","能帮我看一下包吗？",""],
+["year-round","全年的；一年到头","The park is open year-round.","公园全年开放。",""],
+["turn in","上交","Please turn in your essays by Friday.","请在周五前交论文。","英式也说 hand in"],
+["be desperate to","特别想；迫切想","I was desperate to see the show.","我特别想看那场演出。","比 really want to 强烈"],
+["make a good impression","给人留下好印象","I wore a suit to make a good impression.","我穿了西装，想给人留个好印象。",""],
+["come in pairs","成对出现","Socks come in pairs, but mine always go missing.","袜子总是成双的，可我的总丢一只。",""],
+["your own worst enemy","自己害自己","When it comes to procrastination, I'm my own worst enemy.","说到拖延，我就是自己最大的敌人。",""],
+["you reap what you sow","种瓜得瓜；自食其果","If you don't study, you'll fail. You reap what you sow.","不学习就会挂科，种瓜得瓜。","剧里用的是圣经式说法 Sow and thou shalt reap"],
+["enough is enough","够了，到此为止","Enough is enough — I'm quitting.","够了，我不干了。","口语常缩成 Enough's enough"],
+["pay my own way","自己付钱；自食其力","I'd rather pay my own way.","我宁愿自己付。",""],
+["a job for life","铁饭碗；一辈子的活儿","A job for life is rare these days.","如今铁饭碗很少见了。","Part 3 谈就业很好用"],
+["everything in my power","尽我所能","I'll do everything in my power to help.","我会尽我所能帮忙。","剧里说 in my control，更常用 in my power"],
+["my pleasure","不客气；乐意效劳","Thanks for dinner! — My pleasure.","谢谢你的晚饭！——不客气。","比 you're welcome 更热情"],
+["nothing like anyone I've ever met","跟我见过的人都不一样","My grandma was nothing like anyone I've ever met.","我奶奶跟我见过的任何人都不一样。","Part 2 描述特别的人很好用"],
+["make me want to","让我想要（做某事）","This city makes me want to start over.","这座城市让我想重新开始。",""],
+["stop it from showing","藏住（情绪）不表现出来","I was nervous, but I tried to stop it from showing.","我很紧张，但尽量不表现出来。",""],
+["need doing","需要被……（英式）","My car needs washing.","我的车该洗了。","= needs to be washed；剧里的 You don't need finding"],
+["a bit off","状态不对；有点不舒服","I'm feeling a bit off today.","我今天状态有点不对。","英式常用；食物 off = 变质了"],
+["now and again","时不时","I still go back home now and again.","我还是时不时回老家。","= now and then"],
+["at best","往好了说；充其量","The plan is risky at best.","这计划往好了说也是有风险。","反义 at worst"],
+["no strings attached","没有附加条件","It's a free trial, no strings attached.","这是免费试用，没有附加条件。",""],
+["it's not a case of","问题不在于","It's not a case of whether we can afford it, but whether we need it.","问题不在于我们买不买得起，而在于需不需要。","Part 3 分析问题很高级"],
+["give my life to","把一生奉献给","I don't want to give my life to a job I hate.","我不想把一辈子耗在讨厌的工作上。",""],
+["on the spot","当场；立刻","They offered me the job on the spot.","他们当场就给了我这份工作。","put sb on the spot = 让人当场下不来台"],
+["vivid","清晰的；生动的","I still have vivid memories of that summer.","那个夏天我至今记忆犹新。","Part 2 回忆经历必备"],
+["as if it happened yesterday","历历在目","I remember it as if it happened yesterday.","那件事我记得清清楚楚，就像昨天发生的。",""],
+["unique in its own way","各有各的特别","Every city I've lived in is unique in its own way.","我住过的每座城市都各有特色。",""],
+["fade","（记忆、颜色）褪去","Most memories fade over time.","大多数记忆会随时间淡去。",""],
+["strike while the iron is hot","趁热打铁","You should strike while the iron is hot.","你应该趁热打铁。",""],
+["something tells me","我有种预感","Something tells me it's going to rain.","我有种预感要下雨。",""],
+["between a rock and a hard place","进退两难","I was stuck between a rock and a hard place.","我当时进退两难。",""],
+["trustworthy","值得信赖的","He's one of the most trustworthy people I know.","他是我认识的最值得信赖的人之一。","Part 2 描述朋友"],
+["fly by","（时间）飞逝","Time seems to fly by when you're busy.","忙起来时间好像过得飞快。","过去式 flew by"],
+["take it easy","放松；别急","Take it easy — there's no rush.","放松点，不着急。",""],
+["existential crisis","存在危机；人生大危机","Turning thirty gave me an existential crisis.","三十岁让我陷入了人生危机。","剧里是夸张调侃用法"]
+],
+"写作高分词":[
+["exacerbate","使恶化","Urban sprawl may exacerbate traffic congestion.","城市扩张可能加剧交通拥堵。","替代 make worse"],
+["mitigate","缓解；减轻","Governments should act to mitigate these risks.","政府应采取行动减轻这些风险。","常与 effects / risks / impact 搭配"],
+["detrimental","有害的","Excessive screen time is detrimental to children.","过长的屏幕时间对儿童有害。","be detrimental to sth"],
+["alleviate","缓解（痛苦、问题）","Public transport can alleviate pollution.","公共交通可以缓解污染。","alleviate poverty 是高频搭配"],
+["undermine","削弱；破坏","Fake news undermines public trust.","假新闻削弱了公众信任。",""],
+["foster","培养；促进","Group projects foster teamwork.","小组项目能培养团队合作。","替代 develop / help"],
+["curb","遏制","Higher taxes may curb smoking.","提高税收可能遏制吸烟。","名词动词同形"],
+["viable","可行的","Remote work is now a viable option.","远程办公现在是可行的选择。","a viable solution / alternative"],
+["outweigh","超过；比……重要","The benefits outweigh the drawbacks.","好处大于坏处。","Discuss / 优缺点题型必备"],
+["substantial","大量的；可观的","This requires substantial investment.","这需要大量投资。","替代 a lot of"],
+["inevitably","不可避免地","Technology will inevitably replace some jobs.","技术将不可避免地取代某些工作。",""],
+["disproportionate","不成比例的","The poor suffer a disproportionate burden.","穷人承受了不成比例的负担。",""],
+["compelling","有说服力的","There is compelling evidence for this view.","有令人信服的证据支持这一观点。","compelling argument / evidence"],
+["take precedence over","优先于","Safety should take precedence over profit.","安全应优先于利润。","表达观点立场很漂亮"],
+["in the long run","从长远来看","In the long run, education pays off.","从长远看，教育是有回报的。","口语写作都能用"],
+["attainable","可实现的","Set goals that are challenging but attainable.","目标要有挑战性，但要能实现。","近义 achievable"],
+["resort to","不得不采取（不好的办法）","We shouldn't resort to violence.","我们不应该诉诸暴力。","resort to + 名词 / doing"],
+["correlation","相关性","There is a strong correlation between sleep and grades.","睡眠和成绩之间有很强的相关性。","Task 1 描述数据、Task 2 分析原因都常用"],
+["social norm","社会规范；社会常态","Owning a smartphone has become a social norm.","拥有智能手机已成为一种社会常态。",""],
+["in high demand","需求旺盛","Skilled nurses are in high demand.","熟练护士的需求很大。",""],
+["consist of","由……组成","The course consists of four modules.","这门课由四个模块组成。","不能用被动语态"],
+["livelihood","生计","Climate change threatens farmers' livelihoods.","气候变化威胁着农民的生计。",""],
+["compromise","损害；危及","Cutting costs should not compromise safety.","削减成本不应危及安全。","也有「妥协」的意思"],
+["open up new avenues","开辟新途径","The internet has opened up new avenues for learning.","互联网为学习开辟了新途径。",""],
+["take its toll on","对……造成损害","Stress can take its toll on your health.","压力会损害你的健康。",""],
+["sporadic","零星的；不定期的","There were sporadic outbreaks of violence.","零星发生了暴力事件。",""],
+["pivotal","关键的","Education plays a pivotal role in development.","教育在发展中起着关键作用。","play a pivotal role 是高分搭配"],
+["devote to","把……投入到","Governments should devote more funds to research.","政府应投入更多资金用于研究。",""],
+["all the indications are that","种种迹象表明","All the indications are that prices will rise.","种种迹象表明物价会上涨。","写作预测趋势很高级"]
+]};
+const UP=[
+["I'm very tired.","I'm exhausted. / I'm wiped out.","very + 普通形容词是 6 分的典型特征，换成本身就很强的词"],
+["It's very good.","It's amazing. / It's incredible.","同上；美剧里还常说 It's awesome."],
+["I like it very much.","I'm really into it. / I'm a big fan of it.","into 是美剧里最常见的「喜欢」"],
+["I don't know.","I'm not sure off the top of my head.","考试时也能争取思考时间"],
+["I think...","I'd say... / If you ask me...","避免每句都 I think 开头"],
+["It's difficult to answer.","That's a tricky one.","Part 3 被问难题时的自然反应"],
+["Many people...","A lot of folks... / Plenty of people...","folks 很美式"],
+["I'm very angry.","I'm furious. / I'm so mad.","mad 在美式口语里就是「生气」"],
+["He is very rich.","He's loaded.","美剧俚语，非正式场合用"],
+["I was very surprised.","I was blown away. / It caught me off guard.","blown away 偏正面惊喜"],
+["It's not important.","It doesn't really matter. / It's no big deal.",""],
+["I want to relax.","I just want to chill.","chill 作动词，美剧高频"],
+["It costs a lot.","It cost me an arm and a leg.","Part 2 描述购物时加分"],
+["I agree with you.","Totally. / You can say that again.","比 I agree 自然得多"],
+["Wait a minute.","Hold on a sec.","sec = second"],
+["I'm very busy.","I'm swamped. / Things have been hectic.","swamped = 忙得不可开交"]
+];
+const P={
+"雅思 Part 1：自然展开回答":["Well, to be honest, I'd say...|说实话，我会说……","It depends, really. On weekdays..., but at weekends...|看情况。工作日……但周末……","Not really, to be honest. I'm more of a ... person.|说实话不太喜欢，我更喜欢……","I used to..., but these days I tend to...|我以前……但现在更倾向于……"],
+"雅思 Part 2：讲故事":["I'd like to talk about a time when...|我想讲讲有一次……","It all started when...|事情是从……开始的","What I remember most is...|我印象最深的是……","Looking back, I think it taught me that...|回过头看，它让我明白了……"],
+"雅思 Part 3：讨论观点":["That's a tricky one. Let me think...|这问题有点难，让我想想……","On the one hand..., but on the other hand...|一方面……另一方面……","I'd argue that this is mainly because...|我认为这主要是因为……","It's hard to generalize, but in my experience...|很难一概而论，但就我的经历来说……"],
+"美剧日常反应":["Are you kidding me?|你开玩笑吧？","That makes sense.|有道理。","I'm sorry, what?|不好意思，啥？","Tell me about it.|可不是嘛（我深有同感）","You've got this.|你可以的。","My bad.|我的错。","I'll pass, thanks.|我就不了，谢谢。","Fair enough.|有道理 / 行吧。"]
+};
+let cats,ALL;
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let S={known:{},weak:{},quizBest:0,quizDone:0,dictOk:0,dictAll:0,rate:"1"};
+try{Object.assign(S,JSON.parse(localStorage.getItem("en-learn")||"{}"))}catch(e){}
+const save=()=>{try{localStorage.setItem("en-learn",JSON.stringify(S))}catch(e){}};
+if(!Array.isArray(S.scripts))S.scripts=[];if(!Array.isArray(S.mine))S.mine=[];
+const MINE="我的收藏",NOCN="（还没填中文释义）";
+function rebuild(){if(S.mine.length)W[MINE]=S.mine.map(m=>[m.w,m.cn||NOCN,m.ex,"",m.src?"来自台词本："+m.src:""]);else delete W[MINE];
+  cats=Object.keys(W);ALL=cats.flatMap(c=>W[c].map(w=>({c,w:w[0],cn:w[1],ex:w[2],exc:w[3],tip:w[4],nocn:w[1]===NOCN})))}
+rebuild();
+const QALL=()=>ALL.filter(x=>!x.nocn);
+let U={view:"cards",cat:cats[0],idx:0};
+$("rate").value=S.rate;$("rate").onchange=e=>{S.rate=e.target.value;save()};
+
+/* 发音：优先美式 */
+let voice=null;
+const pick=()=>{try{const v=speechSynthesis.getVoices();voice=v.find(x=>/en-US/i.test(x.lang)&&/natural|google|samantha|aria|jenny/i.test(x.name))||v.find(x=>/en-US/i.test(x.lang))||v.find(x=>/^en/i.test(x.lang))||null}catch(e){}};
+try{pick();speechSynthesis.onvoiceschanged=pick}catch(e){}
+function say(t,slow,onend){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=voice?.lang||"en-US";if(voice)u.voice=voice;u.rate=slow?.65:+S.rate;if(onend)u.onend=onend;speechSynthesis.speak(u)}catch(e){}}
+
+/* 视图 */
+function show(v){U.view=v;if(v!=="sc")stopPlay();document.querySelectorAll("#nav button").forEach(b=>b.setAttribute("aria-current",b.dataset.v===v));document.querySelectorAll("main section").forEach(s=>s.hidden=s.id!=="v-"+v);if(v==="prog")renderProg();if(v==="quiz"&&!Q)newQuiz();if(v==="dict"&&!D)newDict();snap()}
+$("nav").onclick=e=>{const b=e.target.closest("button");if(b)show(b.dataset.v)};
+
+/* 单词卡 */
+let flipped=false;
+const list=()=>W[U.cat];
+function renderCats(){$("cats").innerHTML=cats.map(c=>`<button data-c="${c}" aria-pressed="${c===U.cat}">${c}</button>`).join("")}
+$("cats").onclick=e=>{const b=e.target.closest("button");if(!b)return;U.cat=b.dataset.c;U.idx=0;flipped=false;renderCats();renderCard();snap()};
+function renderCard(){const l=list(),w=l[U.idx];
+  $("card").innerHTML=flipped?`<div><div class="en" style="font-size:30px;font-weight:700">${esc(w[0])}</div><div class="cn" style="margin-top:8px">${esc(w[1])}</div><div class="ex"><span class="en" style="font-size:21px">${esc(w[2])}</span><i>${esc(w[3])}</i></div>${w[4]?`<div class="note">💡 ${esc(w[4])}</div>`:""}</div>`:`<div><div class="word en">${esc(w[0])}</div><span class="tag">${esc(U.cat)}</span><div class="mute" style="margin-top:20px">先想想意思和用法，再点开</div></div>`;
+  const k=l.filter(x=>S.known[x[0]]).length;$("cbar").style.width=k/l.length*100+"%";
+  $("cinfo").textContent=`第 ${U.idx+1} / ${l.length} 个 · 本组已掌握 ${k} 个`+(S.known[w[0]]?" · ✓ 已掌握":"")}
+const flip=()=>{flipped=!flipped;renderCard();if(flipped)say(list()[U.idx][2])};
+$("card").onclick=flip;$("card").onkeydown=e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();flip()}};
+const go=d=>{U.idx=(U.idx+d+list().length)%list().length;flipped=false;renderCard();snap()};
+$("prev").onclick=()=>go(-1);$("next").onclick=()=>go(1);
+$("say").onclick=()=>say(list()[U.idx][0]);$("sayex").onclick=()=>say(list()[U.idx][2]);
+$("yes").onclick=()=>{const w=list()[U.idx][0];S.known[w]=1;delete S.weak[w];save();go(1)};
+$("no").onclick=()=>{const w=list()[U.idx][0];delete S.known[w];S.weak[w]=(S.weak[w]||0)+1;save();flipped=true;renderCard();say(list()[U.idx][2])};
+document.addEventListener("keydown",e=>{if(U.view!=="cards"||e.target.tagName==="INPUT"||e.target.tagName==="SELECT")return;if(e.key==="ArrowRight")go(1);if(e.key==="ArrowLeft")go(-1)});
+
+/* 表达升级 */
+$("ups").innerHTML=UP.map((u,i)=>`<button class="up" aria-expanded="false" data-i="${i}"><div class="plain">${esc(u[0])}</div><div class="nat">${esc(u[1])}</div>${u[2]?`<div class="why">${esc(u[2])}</div>`:""}</button>`).join("");
+$("ups").onclick=e=>{const b=e.target.closest(".up");if(!b)return;const open=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",!open);if(!open)say(UP[b.dataset.i][1].replace(" / ",". "))};
+$("upall").onclick=()=>{const bs=[...document.querySelectorAll(".up")],o=bs.some(b=>b.getAttribute("aria-expanded")==="false");bs.forEach(b=>b.setAttribute("aria-expanded",o));$("upall").textContent=o?"全部收起":"全部展开"};
+
+/* 测验 */
+let Q=null,qm="en";
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const rx=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+const blank=x=>{const full=new RegExp("\\b"+rx(x.w)+"\\w*","i");if(full.test(x.ex))return x.ex.replace(full,"_____");let s=x.ex;for(const p of x.w.split(" ").filter(p=>p.length>1||x.w.split(" ").length===1))s=s.replace(new RegExp("\\b"+rx(p)+"\\w*","i"),"_____");return s};
+function newQuiz(){const A=QALL(),pool=shuf(A).slice(0,10);Q={items:pool.map(x=>({x,opts:shuf([x,...shuf(A.filter(y=>y.w!==x.w&&(qm!=="gap"||y.c===x.c))).slice(0,3)])})),i:0,score:0};renderQuiz()}
+function renderQuiz(){const b=$("qbox");
+  if(Q.i>=Q.items.length){S.quizDone++;S.quizBest=Math.max(S.quizBest,Q.score);save();
+    b.innerHTML=`<div class="big">${Q.score} / 10</div><p style="text-align:center">${Q.score>=9?"非常稳，可以去刷下一组了。":Q.score>=6?"不错，错的那几个去「我的进度」里复习。":"先回单词卡把例句多听几遍，再来一轮。"}</p><div class="row"><button class="primary" id="qagain">再来一轮</button></div>`;$("qagain").onclick=newQuiz;return}
+  const it=Q.items[Q.i],x=it.x;
+  const head=qm==="en"?`<div class="q en">${esc(x.w)} <button class="speak" id="qsay" aria-label="发音">🔊</button></div><div class="qsub mute">选出正确的中文意思</div>`:qm==="cn"?`<div class="q">${esc(x.cn)}</div><div class="qsub mute">选出对应的英文表达</div>`:`<div class="q en" style="font-size:clamp(20px,3.5vw,28px)">${esc(blank(x))}</div><div class="qsub mute">${esc(x.exc)}</div>`;
+  b.innerHTML=`<div class="mute">第 ${Q.i+1} / 10 题 · 得分 ${Q.score}</div>${head}<div class="opts">${it.opts.map((o,k)=>`<button data-k="${k}" class="${qm==="en"?"":"en"}">${esc(qm==="en"?o.cn:o.w)}</button>`).join("")}</div><div class="prog"><i style="width:${Q.i*10}%"></i></div>`;
+  if(qm==="en"){say(x.w);$("qsay").onclick=()=>say(x.w)}
+  b.querySelector(".opts").onclick=e=>{const btn=e.target.closest("button");if(!btn||it.ans!=null)return;it.ans=+btn.dataset.k;const ok=it.opts[it.ans].w===x.w;
+    b.querySelectorAll(".opts button").forEach((y,k)=>{if(it.opts[k].w===x.w)y.classList.add("right");else if(k===it.ans)y.classList.add("wrong")});
+    if(ok)Q.score++;else{S.weak[x.w]=(S.weak[x.w]||0)+1;save()}
+    if(qm!=="en")say(qm==="gap"?x.ex:x.w);setTimeout(()=>{Q.i++;renderQuiz();snap()},ok?900:2000)}}
+$("qmode").onclick=e=>{const b=e.target.closest("button");if(!b)return;qm=b.dataset.m;$("qmode").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));newQuiz()};
+
+/* 听写 */
+let D=null,dm="s";
+const norm=s=>s.toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9' ]+/g," ").trim().split(/\s+/).filter(Boolean);
+const target=()=>dm==="s"?D.ex:D.w;
+function newDict(){D=shuf(ALL)[0];D.tried=false;$("din").value="";$("dres").innerHTML="";scoreD();setTimeout(()=>say(target()),250)}
+const scoreD=()=>$("dscore").textContent=S.dictAll?`累计正确率 ${Math.round(S.dictOk/S.dictAll*100)}%（${S.dictOk}/${S.dictAll}）`:"点红色按钮开始播放";
+$("dplay").onclick=()=>say(target());$("dslow").onclick=()=>say(target(),1);
+$("dhint").onclick=()=>$("dres").innerHTML=`<span class="mute">提示：</span>${esc((dm==="s"?D.exc:D.cn)||D.cn)}`;
+function check(){const v=$("din").value;if(!v.trim())return;const a=norm(v),t=norm(target());
+  let hit=0;const marked=t.map((w,i)=>{const ok=a[i]===w;if(ok)hit++;return`<span class="${ok?"w-ok":"w-bad"}">${esc(w)}</span>`}).join(" ");
+  const ok=hit===t.length&&a.length===t.length;
+  if(!D.tried){D.tried=true;S.dictAll++;if(ok)S.dictOk++;else S.weak[D.w]=(S.weak[D.w]||0)+1;save();scoreD()}
+  $("dres").innerHTML=`<div style="font-weight:700;font-size:20px;color:var(${ok?"--ok":"--main"})">${ok?"✓ 全对！":`对了 ${hit} / ${t.length} 个词`}</div><div class="en" style="font-size:20px">${marked}</div><div class="mute">${esc(dm==="s"?D.exc:D.cn)} · 红色下划线是没听对的词，重点再听</div>`}
+$("dcheck").onclick=check;$("din").onkeydown=e=>{if(e.key==="Enter")check()};$("dnext").onclick=newDict;
+$("dmode").onclick=e=>{const b=e.target.closest("button");if(!b)return;dm=b.dataset.m;$("dmode").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));newDict()};
+
+/* 口语句式 */
+$("plist").innerHTML=Object.entries(P).map(([s,l])=>`<div class="scene"><h3>${s}</h3><div class="pl">${l.map(p=>{const[e,c]=p.split("|");return`<div class="ph"><div><div class="en">${esc(e)}</div><div class="mute">${esc(c)}</div></div><button data-t="${esc(e)}" aria-label="朗读">🔊</button></div>`}).join("")}</div></div>`).join("");
+$("plist").onclick=e=>{const b=e.target.closest("button[data-t]");if(b)say(b.dataset.t.replace(/\.\.\./g,""))};
+
+/* 进度 */
+function renderProg(){const k=ALL.filter(x=>S.known[x.w]).length;
+  $("stats").innerHTML=[[k+" / "+ALL.length,"已掌握的表达"],[S.quizBest+" / 10","测验最高分"],[S.quizDone,"完成测验轮数"],[S.dictAll?Math.round(S.dictOk/S.dictAll*100)+"%":"—","听写正确率"]].map(([n,l])=>`<div class="stat"><b>${n}</b>${l}</div>`).join("");
+  $("catprog").innerHTML=cats.map(c=>{const n=W[c].filter(w=>S.known[w[0]]).length;return`<div class="catrow"><span>${c}</span><div class="prog"><i style="width:${n/W[c].length*100}%"></i></div><span class="mute">${n}/${W[c].length}</span></div>`}).join("");
+  const wk=Object.entries(S.weak).filter(([w])=>ALL.some(y=>y.w===w)).sort((a,b)=>b[1]-a[1]).slice(0,24);
+  $("weak").innerHTML=wk.length?wk.map(([w,n])=>{const x=ALL.find(y=>y.w===w);return`<span><b class="en">${esc(w)}</b> ${esc(x.cn)} <span class="mute">×${n}</span></span>`}).join(""):`<span class="mute" style="background:none;padding:0">还没有出错的表达，继续保持！</span>`}
+$("reset").onclick=()=>{const b=$("reset");if(b.dataset.c){S={known:{},weak:{},quizBest:0,quizDone:0,dictOk:0,dictAll:0,rate:S.rate,scripts:S.scripts,mine:S.mine};save();renderProg();renderCard();scoreD();b.textContent="清空进度";delete b.dataset.c}else{b.dataset.c=1;b.textContent="再点一次确认清空"}};
+
+/* 台词本 */
+let SC={cur:null,sents:[],playing:false,sel:null};
+const splitS=t=>t.split(/\n+/).flatMap(l=>l.trim().split(/(?<=[.?!…])["”']?\s+(?=["“'(]?[A-Z0-9])/)).map(s=>s.trim()).filter(Boolean);
+const today=()=>{const d=new Date();return`${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`};
+function openEditor(open){$("scedit").hidden=!open;if(open)$("sctext").focus()}
+$("scnew").onclick=()=>openEditor(true);
+$("sccancel").onclick=()=>{$("sctitle").value="";$("sctext").value="";U.draft=U.dtitle="";snap();openEditor(false)};
+for(const id of["sctitle","sctext"])$(id).addEventListener("input",()=>{U.dtitle=$("sctitle").value;U.draft=$("sctext").value;snap()});
+$("scsave").onclick=()=>{const text=$("sctext").value.trim();if(!text){$("sctext").focus();return}
+  const s={id:Date.now(),title:$("sctitle").value.trim()||"未命名台词 "+today(),text,date:today()};S.scripts.unshift(s);save();
+  $("sctitle").value="";$("sctext").value="";U.draft=U.dtitle="";SC.cur=s.id;openEditor(false);renderSc();snap()};
+function renderSc(){
+  $("sclist").innerHTML=S.scripts.length?S.scripts.map(s=>`<button class="scitem" data-id="${s.id}" aria-current="${s.id===SC.cur}">${esc(s.title)}<small>${esc(s.date)} · ${splitS(s.text).length} 句</small></button>`).join(""):`<div class="mute">还没有台词。点右上角「新建台词」，把看剧时的英文字幕粘贴进来。</div>`;
+  const s=S.scripts.find(x=>x.id===SC.cur);
+  if(!s){$("scview").innerHTML=S.scripts.length?`<div class="mute" style="padding:12px">从左边选一段台词开始练习。</div>`:"";return}
+  SC.sents=splitS(s.text);
+  $("scview").innerHTML=`<h3 style="margin:0">${esc(s.title)}</h3>
+  <div class="tools"><button class="primary" id="scplay">▶ 从头连续播放</button><button id="scstop">■ 停止</button><label><input type="checkbox" id="scshadow"${S.shadow?" checked":""}> 跟读模式（每句后留出跟读时间）</label><button id="scdel">删除这段</button></div>
+  <div class="tools"><button class="good" id="sccol">☆ 收藏选中的表达</button><span class="mute">先用鼠标或手指在句子里选中一个词或短语，再点这个按钮</span></div>
+  <div id="scmsg"></div><div id="colform" hidden></div>
+  <div id="sents">${SC.sents.map((t,i)=>`<div class="sl" data-i="${i}"><button data-p="${i}" aria-label="朗读这一句">🔊</button><span class="st en">${esc(t)}</span></div>`).join("")}</div>`;
+  $("scshadow").onchange=e=>{S.shadow=e.target.checked;save()};
+  $("scplay").onclick=()=>playFrom(0);$("scstop").onclick=stopPlay;
+  $("scdel").onclick=e=>{const b=e.target;if(!b.dataset.c){b.dataset.c=1;b.textContent="再点一次确认删除";return}stopPlay();S.scripts=S.scripts.filter(x=>x.id!==s.id);SC.cur=null;save();renderSc();snap()};
+  $("sccol").onclick=collect;
+  $("sents").onclick=e=>{const b=e.target.closest("button[data-p]");if(!b)return;stopPlay();hl(+b.dataset.p);say(SC.sents[b.dataset.p])};
+}
+$("sclist").onclick=e=>{const b=e.target.closest(".scitem");if(!b)return;stopPlay();SC.cur=+b.dataset.id;renderSc();snap()};
+const hl=i=>document.querySelectorAll("#sents .sl").forEach((r,k)=>r.classList.toggle("on",k===i));
+function stopPlay(){SC.playing=false;try{speechSynthesis.cancel()}catch(e){}}
+function playFrom(i){if(i>=SC.sents.length||!$("sents")){SC.playing=false;return}SC.playing=true;hl(i);
+  document.querySelector(`#sents .sl[data-i="${i}"]`)?.scrollIntoView({block:"nearest",behavior:"smooth"});
+  const t=SC.sents[i],gap=S.shadow?900+t.split(/\s+/).length*420:350;
+  say(t,false,()=>{if(SC.playing)setTimeout(()=>{if(SC.playing)playFrom(i+1)},gap)})}
+document.addEventListener("selectionchange",()=>{const s=getSelection();if(!s||s.isCollapsed)return;const n=s.anchorNode,row=(n&&(n.nodeType===3?n.parentElement:n))?.closest?.(".sl");
+  if(row&&$("scview").contains(row)){const w=s.toString().trim().replace(/\s+/g," ");if(w)SC.sel={w,ex:row.querySelector(".st").textContent}}});
+function collect(){const f=$("colform");
+  if(!SC.sel){$("scmsg").textContent="请先在下面的句子里选中一个词或短语。";return}
+  $("scmsg").textContent="";f.hidden=false;
+  f.innerHTML=`<label class="mute" for="cw">要收藏的表达</label><input id="cw"><label class="mute" for="ccn">中文意思（填了才会进入测验）</label><input id="ccn" placeholder="比如：我也是"><div class="mute">例句：<span class="en" id="cex"></span></div><div class="tools" style="margin:0"><button class="primary" id="csave">收藏</button><button id="ccancel">取消</button></div>`;
+  $("cw").value=SC.sel.w;$("cex").textContent=SC.sel.ex;$("ccn").focus();
+  $("ccancel").onclick=()=>{f.hidden=true;SC.sel=null};
+  $("csave").onclick=()=>{const w=$("cw").value.trim();if(!w)return;const s=S.scripts.find(x=>x.id===SC.cur);
+    S.mine.push({id:Date.now(),w,cn:$("ccn").value.trim(),ex:SC.sel.ex,src:s?s.title:""});save();rebuild();renderCats();renderMine();
+    f.hidden=true;SC.sel=null;try{getSelection().removeAllRanges()}catch(e){}
+    $("scmsg").textContent=`已收藏「${w}」，可以在单词卡的「我的收藏」里复习。`}}
+function renderMine(){$("minen").textContent=S.mine.length?`（${S.mine.length} 个）`:"";
+  $("mine").innerHTML=S.mine.length?S.mine.map(m=>`<span><b class="en">${esc(m.w)}</b> ${esc(m.cn||"")}<button data-d="${m.id}" aria-label="删除 ${esc(m.w)}">✕</button></span>`).join(""):`<span class="mute" style="background:none;padding:0">还没有收藏的表达。</span>`}
+$("mine").onclick=e=>{const b=e.target.closest("button[data-d]");if(!b)return;S.mine=S.mine.filter(m=>m.id!==+b.dataset.d);save();rebuild();
+  if(!W[U.cat]){U.cat=cats[0];U.idx=0}if(U.idx>=list().length)U.idx=0;flipped=false;renderCats();renderCard();renderMine()};
+
+/* 界面状态 */
+const snap=()=>window.claude?.hot?.snapshot?.(()=>U);
+const start=d=>{if(d&&d.view)Object.assign(U,d);if(!W[U.cat])U.cat=cats[0];if(U.idx>=list().length)U.idx=0;if(!$("v-"+U.view))U.view="cards";if(U.draft||U.dtitle){$("sctext").value=U.draft||"";$("sctitle").value=U.dtitle||"";$("scedit").hidden=false}if(!S.scripts.some(x=>x.id===SC.cur))SC.cur=S.scripts[0]?.id??null;renderSc();renderMine();renderCats();renderCard();show(U.view)};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
