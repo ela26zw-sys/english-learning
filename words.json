@@ -1707,6 +1707,69 @@
       "example": "You're a great swimmer? Could have fooled me.",
       "example_cn": "你游泳很厉害？我可没看出来。",
       "tip": "口语常说 Could've fooled me"
+    },
+    {
+      "word": "hate to break it to you",
+      "meaning": "不想打击你，但……",
+      "example": "Hate to break it to you, but the shop's closed.",
+      "example_cn": "不想打击你，但店已经关门了。",
+      "tip": "break the news = 告诉坏消息"
+    },
+    {
+      "word": "eat my dust",
+      "meaning": "被我甩在后面吧",
+      "example": "See you at the finish line — eat my dust!",
+      "example_cn": "终点见，被我甩在后面吧！",
+      "tip": "赛跑、比赛时的嚣张话"
+    },
+    {
+      "word": "gung-ho",
+      "meaning": "干劲冲天的；热情过头的",
+      "example": "He's a bit too gung-ho about the project.",
+      "example_cn": "他对这个项目热情得有点过头了。",
+      "tip": ""
+    },
+    {
+      "word": "suck it up",
+      "meaning": "忍着点；别抱怨",
+      "example": "It's cold, but suck it up — we're nearly there.",
+      "example_cn": "是冷，但忍着点，快到了。",
+      "tip": "很随意的说法"
+    },
+    {
+      "word": "what's his deal",
+      "meaning": "他怎么回事",
+      "example": "Why is he so grumpy? What's his deal?",
+      "example_cn": "他怎么那么暴躁？怎么回事？",
+      "tip": ""
+    },
+    {
+      "word": "swing by",
+      "meaning": "顺路去一下",
+      "example": "I'll swing by your place after work.",
+      "example_cn": "我下班后顺路去你那儿。",
+      "tip": "= stop by / drop by"
+    },
+    {
+      "word": "don't you dare",
+      "meaning": "你敢！；不许",
+      "example": "Don't you dare tell her!",
+      "example_cn": "你敢告诉她试试！",
+      "tip": ""
+    },
+    {
+      "word": "wiped",
+      "meaning": "累坏了",
+      "example": "I'm totally wiped after that run.",
+      "example_cn": "跑完步我累坏了。",
+      "tip": "= wiped out / exhausted"
+    },
+    {
+      "word": "on board",
+      "meaning": "同意；加入",
+      "example": "Is everyone on board with the plan?",
+      "example_cn": "大家都同意这个计划吗？",
+      "tip": "get sb on board = 争取某人支持"
     }
   ],
   "口语高分词": [
@@ -3179,6 +3242,76 @@
       "example": "I'm in my element when I'm cooking.",
       "example_cn": "一做饭我就如鱼得水。",
       "tip": "Part 1 谈爱好必备；反义 out of my element"
+    },
+    {
+      "word": "as fate would have it",
+      "meaning": "命运使然；碰巧",
+      "example": "As fate would have it, we ended up at the same university.",
+      "example_cn": "命运使然，我们最后上了同一所大学。",
+      "tip": "Part 2 讲故事很有味道"
+    },
+    {
+      "word": "draw lots",
+      "meaning": "抽签",
+      "example": "Let's draw lots to decide who goes first.",
+      "example_cn": "我们抽签决定谁先上吧。",
+      "tip": ""
+    },
+    {
+      "word": "take a page out of someone's book",
+      "meaning": "向某人学习；效仿",
+      "example": "I should take a page out of my sister's book and start saving.",
+      "example_cn": "我应该学学我姐，开始存钱。",
+      "tip": "英式也说 take a leaf out of sb's book"
+    },
+    {
+      "word": "give it your all",
+      "meaning": "全力以赴",
+      "example": "Whatever happens, just give it your all.",
+      "example_cn": "不管怎样，全力以赴就好。",
+      "tip": ""
+    },
+    {
+      "word": "call it a hunch",
+      "meaning": "直觉吧",
+      "example": "I think she'll say yes. Call it a hunch.",
+      "example_cn": "我觉得她会答应，直觉吧。",
+      "tip": "hunch = 预感"
+    },
+    {
+      "word": "on the sidelines",
+      "meaning": "在场边；旁观",
+      "example": "I prefer cheering on the sidelines to playing.",
+      "example_cn": "比起上场，我更喜欢在场边加油。",
+      "tip": ""
+    },
+    {
+      "word": "firsthand",
+      "meaning": "亲身；第一手地",
+      "example": "I saw the problem firsthand.",
+      "example_cn": "我亲眼看到了这个问题。",
+      "tip": "firsthand experience = 亲身经历"
+    },
+    {
+      "word": "make a fool of myself",
+      "meaning": "出洋相；丢人",
+      "example": "I don't want to make a fool of myself.",
+      "example_cn": "我不想出洋相。",
+      "tip": ""
+    },
+    {
+      "word": "sympathize",
+      "meaning": "同情；感同身受",
+      "example": "I completely sympathize with you.",
+      "example_cn": "我完全能理解你的感受。",
+      "tip": "英式拼写 sympathise"
+    },
+    {
+      "word": "creep closer",
+      "meaning": "一点点逼近",
+      "example": "The deadline is creeping closer.",
+      "example_cn": "截止日期一天天逼近。",
+      "tip": ""
     }
   ],
   "写作高分词": [
