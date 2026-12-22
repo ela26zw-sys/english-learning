@@ -1630,6 +1630,83 @@
       "example": "I'll try to come, but no promises.",
       "example_cn": "我尽量来，但不敢保证。",
       "tip": ""
+    },
+    {
+      "word": "nail it",
+      "meaning": "搞定；做得完美",
+      "example": "Practise your answers and you'll nail it.",
+      "example_cn": "把答案练熟，你肯定能搞定。",
+      "tip": "Nailed it! = 完美搞定！"
+    },
+    {
+      "word": "the missus",
+      "meaning": "老婆（英式口语）",
+      "example": "I'd better ask the missus first.",
+      "example_cn": "我得先问问我老婆。",
+      "tip": "比较随意，有人觉得有点老派"
+    },
+    {
+      "word": "getup",
+      "meaning": "（奇怪的）一身打扮",
+      "example": "What's with the getup?",
+      "example_cn": "你这身打扮是怎么回事？",
+      "tip": ""
+    },
+    {
+      "word": "slacker",
+      "meaning": "偷懒的人",
+      "example": "Get to work, you slackers!",
+      "example_cn": "干活去，你们这帮懒鬼！",
+      "tip": ""
+    },
+    {
+      "word": "take a dip",
+      "meaning": "下水游一会儿",
+      "example": "Let's take a dip in the sea.",
+      "example_cn": "我们下海游一会儿吧。",
+      "tip": "dip = 短暂地游泳"
+    },
+    {
+      "word": "you're asking for it",
+      "meaning": "你这是自找的",
+      "example": "Keep teasing him and you're asking for it.",
+      "example_cn": "你再逗他就是自找的。",
+      "tip": ""
+    },
+    {
+      "word": "bring it on",
+      "meaning": "放马过来",
+      "example": "A harder test? Bring it on!",
+      "example_cn": "更难的考试？放马过来！",
+      "tip": "表示不怕挑战"
+    },
+    {
+      "word": "clown around",
+      "meaning": "瞎胡闹；耍宝",
+      "example": "Stop clowning around and help me.",
+      "example_cn": "别胡闹了，来帮我。",
+      "tip": ""
+    },
+    {
+      "word": "no way, José",
+      "meaning": "门儿都没有（押韵玩笑）",
+      "example": "Lend you my car? No way, José!",
+      "example_cn": "借你车？门儿都没有！",
+      "tip": "José 读 /hoʊˈzeɪ/，和 way 押韵"
+    },
+    {
+      "word": "comfy",
+      "meaning": "舒服的",
+      "example": "These shoes are so comfy.",
+      "example_cn": "这双鞋超舒服。",
+      "tip": "= comfortable，英美都常用"
+    },
+    {
+      "word": "could have fooled me",
+      "meaning": "我可没看出来（讽刺）",
+      "example": "You're a great swimmer? Could have fooled me.",
+      "example_cn": "你游泳很厉害？我可没看出来。",
+      "tip": "口语常说 Could've fooled me"
     }
   ],
   "口语高分词": [
@@ -3074,6 +3151,34 @@
       "example": "When you put it like that, it does sound reasonable.",
       "example_cn": "你这么一说，确实挺有道理。",
       "tip": ""
+    },
+    {
+      "word": "spotless",
+      "meaning": "一尘不染的",
+      "example": "The kitchen was spotless.",
+      "example_cn": "厨房一尘不染。",
+      "tip": "比 very clean 高级"
+    },
+    {
+      "word": "a shrinking violet",
+      "meaning": "害羞腼腆的人",
+      "example": "She's no shrinking violet — she says what she thinks.",
+      "example_cn": "她可一点都不腼腆，有话直说。",
+      "tip": "常用否定：no shrinking violet"
+    },
+    {
+      "word": "invincible",
+      "meaning": "无敌的",
+      "example": "When I'm in the water, I feel invincible.",
+      "example_cn": "一下水，我就觉得自己无敌。",
+      "tip": ""
+    },
+    {
+      "word": "in my element",
+      "meaning": "如鱼得水；得心应手",
+      "example": "I'm in my element when I'm cooking.",
+      "example_cn": "一做饭我就如鱼得水。",
+      "tip": "Part 1 谈爱好必备；反义 out of my element"
     }
   ],
   "写作高分词": [
