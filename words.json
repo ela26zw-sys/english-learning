@@ -1791,6 +1791,48 @@
       "example": "I have nothing but love for my old school.",
       "example_cn": "我对母校只有满满的感情。",
       "tip": "nothing but = 只有"
+    },
+    {
+      "word": "a smidge",
+      "meaning": "一丁点儿",
+      "example": "Could I have a smidge more sugar?",
+      "example_cn": "能再给我一丁点儿糖吗？",
+      "tip": "= a tiny bit；也说 a smidgen"
+    },
+    {
+      "word": "piece of cake",
+      "meaning": "小菜一碟",
+      "example": "The test was a piece of cake.",
+      "example_cn": "那次考试小菜一碟。",
+      "tip": "= very easy"
+    },
+    {
+      "word": "patch you up",
+      "meaning": "给你包扎一下",
+      "example": "Sit down and I'll patch you up.",
+      "example_cn": "坐下，我给你包扎一下。",
+      "tip": "patch things up = 和好"
+    },
+    {
+      "word": "smoke like a chimney",
+      "meaning": "冒浓烟；烟瘾很大",
+      "example": "My uncle smokes like a chimney.",
+      "example_cn": "我叔叔烟瘾特别大。",
+      "tip": "剧里指锅在冒烟"
+    },
+    {
+      "word": "see it coming",
+      "meaning": "早料到",
+      "example": "I didn't see that coming!",
+      "example_cn": "这我可没料到！",
+      "tip": "美剧高频：Didn't see that coming."
+    },
+    {
+      "word": "bon appétit",
+      "meaning": "请慢用；开动吧",
+      "example": "Dinner's ready — bon appétit!",
+      "example_cn": "晚饭好了，开动吧！",
+      "tip": "来自法语，英语里也常用"
     }
   ],
   "口语高分词": [
@@ -3347,6 +3389,48 @@
       "example": "I botched the recipe and burnt the cake.",
       "example_cn": "我把菜谱搞砸了，蛋糕烤焦了。",
       "tip": "名词 a botched job"
+    },
+    {
+      "word": "lower one's standards",
+      "meaning": "降低标准",
+      "example": "I refuse to lower my standards.",
+      "example_cn": "我拒绝降低标准。",
+      "tip": "raise one's standards = 提高标准"
+    },
+    {
+      "word": "excel at",
+      "meaning": "擅长；在……方面出色",
+      "example": "She excels at maths.",
+      "example_cn": "她数学特别好。",
+      "tip": "比 be good at 高级"
+    },
+    {
+      "word": "haunt",
+      "meaning": "（记忆）萦绕；困扰",
+      "example": "That mistake still haunts me.",
+      "example_cn": "那个错误至今还困扰着我。",
+      "tip": "haunted house = 鬼屋"
+    },
+    {
+      "word": "revoke",
+      "meaning": "撤销；吊销",
+      "example": "His licence was revoked.",
+      "example_cn": "他的执照被吊销了。",
+      "tip": "写作和正式场合用"
+    },
+    {
+      "word": "qualify as",
+      "meaning": "算得上",
+      "example": "Do instant noodles qualify as cooking?",
+      "example_cn": "泡面算做饭吗？",
+      "tip": ""
+    },
+    {
+      "word": "know someone too well",
+      "meaning": "太了解某人了",
+      "example": "My mum knows me too well.",
+      "example_cn": "我妈太了解我了。",
+      "tip": ""
     }
   ],
   "写作高分词": [
