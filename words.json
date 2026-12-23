@@ -1833,6 +1833,90 @@
       "example": "Dinner's ready — bon appétit!",
       "example_cn": "晚饭好了，开动吧！",
       "tip": "来自法语，英语里也常用"
+    },
+    {
+      "word": "smoked",
+      "meaning": "被打得惨败；完胜",
+      "example": "We got smoked in the final, 5–0.",
+      "example_cn": "决赛我们 0 比 5 被打得落花流水。",
+      "tip": "We smoked them = 我们完胜他们"
+    },
+    {
+      "word": "play hooky",
+      "meaning": "逃课；旷工",
+      "example": "I played hooky and went to the beach.",
+      "example_cn": "我逃课去了海边。",
+      "tip": "英式也说 bunk off / skive off"
+    },
+    {
+      "word": "jelly",
+      "meaning": "吃醋的（= jealous）",
+      "example": "Are you jelly that she's going out with him?",
+      "example_cn": "她跟他约会，你吃醋了？",
+      "tip": "网络流行语，很随意"
+    },
+    {
+      "word": "ditto",
+      "meaning": "同上；我也是",
+      "example": "I'm starving. — Ditto.",
+      "example_cn": "我饿死了。——我也是。",
+      "tip": ""
+    },
+    {
+      "word": "the gang's all here",
+      "meaning": "人都到齐了",
+      "example": "Great, the gang's all here!",
+      "example_cn": "太好了，人都到齐了！",
+      "tip": ""
+    },
+    {
+      "word": "I would kill for",
+      "meaning": "我超想要……",
+      "example": "I would kill for a hot coffee right now.",
+      "example_cn": "我现在超想来杯热咖啡。",
+      "tip": "夸张说法，不是真杀人"
+    },
+    {
+      "word": "jump scare",
+      "meaning": "突然的惊吓",
+      "example": "Thanks for the jump scare!",
+      "example_cn": "谢谢你突然吓我一跳！",
+      "tip": "原指恐怖片里的惊吓镜头"
+    },
+    {
+      "word": "have a fit",
+      "meaning": "大发脾气；气炸了",
+      "example": "My mum will have a fit when she sees this mess.",
+      "example_cn": "我妈看到这一团糟会气炸的。",
+      "tip": ""
+    },
+    {
+      "word": "fired up",
+      "meaning": "干劲十足；很激动",
+      "example": "The team is fired up for the match.",
+      "example_cn": "队员们对比赛干劲十足。",
+      "tip": "= pumped up"
+    },
+    {
+      "word": "it's go time",
+      "meaning": "开始了；该上场了",
+      "example": "Everyone ready? It's go time!",
+      "example_cn": "大家准备好了吗？开始了！",
+      "tip": ""
+    },
+    {
+      "word": "kick butt",
+      "meaning": "大显身手；狠狠赢",
+      "example": "Go out there and kick butt!",
+      "example_cn": "上去狠狠赢他们！",
+      "tip": "剧里说 kick all the butt"
+    },
+    {
+      "word": "while you're at it",
+      "meaning": "顺便",
+      "example": "Grab me a drink while you're at it.",
+      "example_cn": "你顺便帮我拿杯喝的。",
+      "tip": "请人顺手帮忙常用"
     }
   ],
   "口语高分词": [
@@ -3430,6 +3514,62 @@
       "meaning": "太了解某人了",
       "example": "My mum knows me too well.",
       "example_cn": "我妈太了解我了。",
+      "tip": ""
+    },
+    {
+      "word": "up the odds",
+      "meaning": "提高胜算",
+      "example": "Practising every day will up your odds of passing.",
+      "example_cn": "每天练习会提高你通过的几率。",
+      "tip": "英式更常说 improve your chances"
+    },
+    {
+      "word": "payoff",
+      "meaning": "回报；成果",
+      "example": "All that hard work had a real payoff.",
+      "example_cn": "所有的努力都有了真正的回报。",
+      "tip": "动词 pay off = 有回报"
+    },
+    {
+      "word": "truth be told",
+      "meaning": "说实话",
+      "example": "Truth be told, I was nervous.",
+      "example_cn": "说实话，我当时很紧张。",
+      "tip": "比 to be honest 更有味道"
+    },
+    {
+      "word": "without further ado",
+      "meaning": "话不多说；闲话少说",
+      "example": "Without further ado, let's begin.",
+      "example_cn": "话不多说，我们开始吧。",
+      "tip": "演讲、主持常用"
+    },
+    {
+      "word": "neck and neck",
+      "meaning": "不相上下；并驾齐驱",
+      "example": "The two runners were neck and neck.",
+      "example_cn": "两名选手不相上下。",
+      "tip": "Task 1 描述数据接近时也可用"
+    },
+    {
+      "word": "a dark horse",
+      "meaning": "黑马",
+      "example": "She was a dark horse in the competition.",
+      "example_cn": "她是那场比赛的黑马。",
+      "tip": ""
+    },
+    {
+      "word": "blunder",
+      "meaning": "大错；失误",
+      "example": "It was a costly blunder.",
+      "example_cn": "那是个代价惨重的失误。",
+      "tip": "比 mistake 更严重"
+    },
+    {
+      "word": "sportsmanship",
+      "meaning": "体育精神",
+      "example": "Shaking hands after the game shows good sportsmanship.",
+      "example_cn": "赛后握手体现了良好的体育精神。",
       "tip": ""
     }
   ],
