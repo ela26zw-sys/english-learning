@@ -1994,6 +1994,55 @@
       "example": "Hang tight — I'll be there in five minutes.",
       "example_cn": "等一下，我五分钟到。",
       "tip": "= hold on"
+    },
+    {
+      "word": "ticked off",
+      "meaning": "恼火的；不爽",
+      "example": "I was ticked off that he didn't call.",
+      "example_cn": "他没打电话，我挺恼火的。",
+      "tip": "美式；英式 tick sb off = 训斥某人，tick sth off = 打勾"
+    },
+    {
+      "word": "let's do it to it",
+      "meaning": "动手吧；开干",
+      "example": "Everyone ready? Let's do it to it!",
+      "example_cn": "大家准备好了吗？开干！",
+      "tip": "= let's do it，更有干劲"
+    },
+    {
+      "word": "game plan",
+      "meaning": "作战计划；打算",
+      "example": "So what's the game plan for tonight?",
+      "example_cn": "那今晚怎么安排？",
+      "tip": ""
+    },
+    {
+      "word": "root for",
+      "meaning": "为……加油；支持",
+      "example": "Which team are you rooting for?",
+      "example_cn": "你支持哪个队？",
+      "tip": "英式更常说 support"
+    },
+    {
+      "word": "no joke",
+      "meaning": "可不是开玩笑的；很难",
+      "example": "Running a marathon is no joke.",
+      "example_cn": "跑马拉松可不是开玩笑的。",
+      "tip": ""
+    },
+    {
+      "word": "keep it clean",
+      "meaning": "公平比赛；别说脏话",
+      "example": "Okay, everyone, keep it clean!",
+      "example_cn": "好了，大家公平比赛！",
+      "tip": "也指说话别带脏字"
+    },
+    {
+      "word": "or die trying",
+      "meaning": "拼了命也要",
+      "example": "I'll finish this today or die trying.",
+      "example_cn": "今天拼了命也要把这个做完。",
+      "tip": "剧里是 score at least 1 point or die trying"
     }
   ],
   "口语高分词": [
@@ -3724,6 +3773,69 @@
       "meaning": "悄悄溜走",
       "example": "I slipped away before the speeches started.",
       "example_cn": "演讲开始前我悄悄溜走了。",
+      "tip": ""
+    },
+    {
+      "word": "a change of scenery",
+      "meaning": "换个环境",
+      "example": "Sometimes a change of scenery helps you focus.",
+      "example_cn": "有时换个环境能帮你集中精力。",
+      "tip": "Part 2/3 谈旅行、搬家很好用"
+    },
+    {
+      "word": "a lot is riding on",
+      "meaning": "很多事取决于……；关系重大",
+      "example": "A lot is riding on this exam.",
+      "example_cn": "这次考试关系重大。",
+      "tip": "剧里是 a lot's riding on the riders"
+    },
+    {
+      "word": "nimble",
+      "meaning": "敏捷的；灵活的",
+      "example": "She's quick and nimble on the court.",
+      "example_cn": "她在球场上又快又灵活。",
+      "tip": "也可形容头脑：a nimble mind"
+    },
+    {
+      "word": "dog-eat-dog",
+      "meaning": "残酷竞争的",
+      "example": "It's a dog-eat-dog world out there.",
+      "example_cn": "外面的世界竞争残酷。",
+      "tip": "Part 3 谈职场竞争很好用"
+    },
+    {
+      "word": "tap into",
+      "meaning": "利用；挖掘（潜力、资源）",
+      "example": "The course helped me tap into my creativity.",
+      "example_cn": "这门课帮我挖掘了创造力。",
+      "tip": "写作常用：tap into a market"
+    },
+    {
+      "word": "in one go",
+      "meaning": "一口气；一次性",
+      "example": "I read the whole book in one go.",
+      "example_cn": "我一口气读完了整本书。",
+      "tip": "英式常用"
+    },
+    {
+      "word": "wear out",
+      "meaning": "耗尽体力；磨损",
+      "example": "Long days in the library wear me out.",
+      "example_cn": "在图书馆待一整天把我累坏了。",
+      "tip": "形容词 worn out = 精疲力竭"
+    },
+    {
+      "word": "at a standstill",
+      "meaning": "停滞不前",
+      "example": "Traffic was at a standstill.",
+      "example_cn": "交通完全堵死了。",
+      "tip": "写作描述经济、谈判停滞也可用"
+    },
+    {
+      "word": "take the offensive",
+      "meaning": "主动出击",
+      "example": "It's time to take the offensive.",
+      "example_cn": "是时候主动出击了。",
       "tip": ""
     }
   ],
