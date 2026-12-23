@@ -4043,5 +4043,7179 @@
       "example_cn": "种种迹象表明物价会上涨。",
       "tip": "写作预测趋势很高级"
     }
+  ],
+  "日常口语": [
+    {
+      "word": "a match made in heaven",
+      "meaning": "天作之合",
+      "example": "They're a match made in heaven.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "abhor",
+      "meaning": "深恶痛绝",
+      "example": "I abhor cruelty.",
+      "example_cn": "",
+      "tip": "正式"
+    },
+    {
+      "word": "abysmal",
+      "meaning": "糟糕透顶的",
+      "example": "The service was abysmal.",
+      "example_cn": "",
+      "tip": "强调负面评价"
+    },
+    {
+      "word": "aim too high",
+      "meaning": "目标定得过高",
+      "example": "Am I aiming too high?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "all talk",
+      "meaning": "光说不做",
+      "example": "He's all talk.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "alligator",
+      "meaning": "短吻鳄",
+      "example": "We saw an alligator near the river.",
+      "example_cn": "",
+      "tip": "动物"
+    },
+    {
+      "word": "as fit as a fiddle",
+      "meaning": "身体非常好",
+      "example": "My grandad's as fit as a fiddle.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "as good as new",
+      "meaning": "完好如新",
+      "example": "The bike's as good as new.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "as right as rain",
+      "meaning": "完全恢复了，身体好好的",
+      "example": "I'm feeling right as rain again.",
+      "example_cn": "",
+      "tip": "原来写成 as good as rain"
+    },
+    {
+      "word": "awesome",
+      "meaning": "很棒的",
+      "example": "That was awesome!",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "baffling conclusion",
+      "meaning": "令人费解的结论",
+      "example": "They reached a baffling conclusion.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "bake-off",
+      "meaning": "烘焙比赛",
+      "example": "We're having a bake-off this weekend.",
+      "example_cn": "",
+      "tip": "活动"
+    },
+    {
+      "word": "BB gun",
+      "meaning": "发射 BB 弹的枪",
+      "example": "The film shows a character holding a BB gun.",
+      "example_cn": "",
+      "tip": "物品名称"
+    },
+    {
+      "word": "be into",
+      "meaning": "喜欢；对某事感兴趣",
+      "example": "I'm really into running.",
+      "example_cn": "",
+      "tip": "口语"
+    },
+    {
+      "word": "because of it",
+      "meaning": "因为它，因此",
+      "example": "We were late because of it.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "big shot",
+      "meaning": "大人物",
+      "example": "He's a big shot in the industry.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "bite off more than you can chew",
+      "meaning": "揽下超出能力的事",
+      "example": "I've bitten off more than I can chew.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "chaperone",
+      "meaning": "陪同监护人",
+      "example": "A teacher acted as a chaperone.",
+      "example_cn": "",
+      "tip": "学校活动"
+    },
+    {
+      "word": "chauffeur",
+      "meaning": "私人司机",
+      "example": "The hotel arranged a chauffeur for us.",
+      "example_cn": "",
+      "tip": "正式或专职接送"
+    },
+    {
+      "word": "check in",
+      "meaning": "办理入住或值机",
+      "example": "I'd like to check in, please.",
+      "example_cn": "",
+      "tip": "酒店和机场"
+    },
+    {
+      "word": "clingy",
+      "meaning": "过分黏人",
+      "example": "I don't want to seem clingy.",
+      "example_cn": "",
+      "tip": "关系；略贬义"
+    },
+    {
+      "word": "condo",
+      "meaning": "产权公寓，公寓房",
+      "example": "He bought a condo in Miami.",
+      "example_cn": "",
+      "tip": "北美口语"
+    },
+    {
+      "word": "could have done",
+      "meaning": "本可以做，可能已经做了",
+      "example": "I could have run faster.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "cramp",
+      "meaning": "抽筋",
+      "example": "I got a cramp in my calf.",
+      "example_cn": "",
+      "tip": "运动"
+    },
+    {
+      "word": "cream puff",
+      "meaning": "奶油泡芙；美式俚语也可指软弱的人",
+      "example": "I bought two cream puffs.",
+      "example_cn": "",
+      "tip": "食物优先"
+    },
+    {
+      "word": "cut off",
+      "meaning": "切断，打断",
+      "example": "We got cut off during the call.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "damn it all",
+      "meaning": "真该死，可恶",
+      "example": "Damn it all, I forgot my keys.",
+      "example_cn": "",
+      "tip": "带脏话，慎用"
+    },
+    {
+      "word": "dead weight",
+      "meaning": "拖累，累赘",
+      "example": "The spare battery was dead weight.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "do me a favour",
+      "meaning": "帮我个忙",
+      "example": "Could you do me a favour?",
+      "example_cn": "",
+      "tip": "英式 favour，美式 favor"
+    },
+    {
+      "word": "Do me a solid.",
+      "meaning": "帮我个忙",
+      "example": "Could you do me a solid and save me a seat?",
+      "example_cn": "",
+      "tip": "偏美式，熟人之间"
+    },
+    {
+      "word": "doppelgänger",
+      "meaning": "长相极相似的人；分身",
+      "example": "I think I've found your doppelgänger.",
+      "example_cn": "",
+      "tip": "原拼写 doppleganger，英文也写 doppelganger"
+    },
+    {
+      "word": "drag the whole team down",
+      "meaning": "拖整个队的后腿",
+      "example": "I don't want to drag the whole team down.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "drive a wedge between",
+      "meaning": "挑拨离间",
+      "example": "The argument drove a wedge between them.",
+      "example_cn": "",
+      "tip": "人际关系"
+    },
+    {
+      "word": "drown out the racket",
+      "meaning": "盖过吵闹声",
+      "example": "Music drowned out the racket outside.",
+      "example_cn": "",
+      "tip": "声音"
+    },
+    {
+      "word": "fair and square",
+      "meaning": "光明正大地",
+      "example": "You won fair and square.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "fall in love with",
+      "meaning": "爱上",
+      "example": "She fell in love with him.",
+      "example_cn": "",
+      "tip": "感情"
+    },
+    {
+      "word": "find your feet",
+      "meaning": "逐渐适应新环境",
+      "example": "I'm finding my feet at uni.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "fit in",
+      "meaning": "融入群体，安排进日程",
+      "example": "It took me a while to fit in.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "flow over",
+      "meaning": "从……上方流过",
+      "example": "Water flowed over the rocks.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "followed by",
+      "meaning": "后面接着",
+      "example": "a lecture followed by a lab",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "following / followers",
+      "meaning": "正在关注的人／关注你的人",
+      "example": "I have more followers than I thought.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "for the sake of",
+      "meaning": "为了……起见",
+      "example": "for the sake of clarity",
+      "example_cn": "",
+      "tip": "for someone's sake 为了某人。forsake 连写是抛弃"
+    },
+    {
+      "word": "fuck off",
+      "meaning": "滚开",
+      "example": "He told me to fuck off.",
+      "example_cn": "",
+      "tip": "强烈粗口，不建议主动使用"
+    },
+    {
+      "word": "get a call",
+      "meaning": "接到电话",
+      "example": "I got a call from my tutor.",
+      "example_cn": "",
+      "tip": "日常"
+    },
+    {
+      "word": "get back on your feet",
+      "meaning": "重新振作，恢复过来",
+      "example": "It's good to see you back on your feet.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "get chummy with",
+      "meaning": "和某人变得很熟",
+      "example": "He's getting chummy with the neighbours.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "get on someone's nerves",
+      "meaning": "惹某人心烦",
+      "example": "That noise gets on my nerves.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "get through",
+      "meaning": "熬过，完成，接通电话",
+      "example": "I finally got through to reception.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "get to",
+      "meaning": "有机会做，到达，影响到",
+      "example": "I got to try the new kit.",
+      "example_cn": "",
+      "tip": "Don't let it get to you. 别往心里去。"
+    },
+    {
+      "word": "get up the nerve to",
+      "meaning": "鼓起勇气做",
+      "example": "I finally got up the nerve to ask.",
+      "example_cn": "",
+      "tip": "也可说 get the nerve to"
+    },
+    {
+      "word": "get worked up",
+      "meaning": "变得激动或焦躁",
+      "example": "Don't get so worked up about one quiz.",
+      "example_cn": "",
+      "tip": "be worked up 描述状态"
+    },
+    {
+      "word": "get your feet under you",
+      "meaning": "站稳脚跟，逐渐适应",
+      "example": "Give me a week to get my feet under me.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "give someone a hand with",
+      "meaning": "帮某人做……",
+      "example": "Can you give me a hand with this box?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "give someone your word",
+      "meaning": "向某人保证",
+      "example": "I give you my word.",
+      "example_cn": "",
+      "tip": "承诺"
+    },
+    {
+      "word": "give up",
+      "meaning": "放弃，戒掉",
+      "example": "Don't give up now.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "give up on",
+      "meaning": "对某人或某事不再抱希望",
+      "example": "Don't give up on me.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "go off",
+      "meaning": "响起，变质，爆炸",
+      "example": "My alarm went off at six.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "go on ahead",
+      "meaning": "你先走",
+      "example": "Go on ahead. I'll catch up.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "go smoothly",
+      "meaning": "进展顺利",
+      "example": "The lab went smoothly.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "gotta",
+      "meaning": "得，必须",
+      "example": "I gotta go.",
+      "example_cn": "",
+      "tip": "口语中 have got to 的缩读"
+    },
+    {
+      "word": "Guess I'm off.",
+      "meaning": "那我先走了",
+      "example": "Well, I guess I'm off.",
+      "example_cn": "",
+      "tip": "口语常省略开头的 I"
+    },
+    {
+      "word": "hassle",
+      "meaning": "麻烦，烦心事",
+      "example": "Changing rooms was a hassle.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "have a crush on",
+      "meaning": "暗恋；迷恋",
+      "example": "He has a crush on her.",
+      "example_cn": "",
+      "tip": "感情"
+    },
+    {
+      "word": "have unrealistic ambitions",
+      "meaning": "有不切实际的抱负",
+      "example": "He has unrealistic ambitions.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Have you ever watched…?",
+      "meaning": "你以前看过……吗？",
+      "example": "Have you ever watched this anime?",
+      "example_cn": "",
+      "tip": "Did you ever watch…? 也可问后来到底看了没"
+    },
+    {
+      "word": "have your head in the clouds",
+      "meaning": "爱幻想，不切实际",
+      "example": "He's got his head in the clouds.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "in a relationship",
+      "meaning": "正在恋爱",
+      "example": "She's in a relationship.",
+      "example_cn": "",
+      "tip": "关系状态"
+    },
+    {
+      "word": "it turns out",
+      "meaning": "结果发现，原来",
+      "example": "It turns out I was right.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "It's my turn.",
+      "meaning": "轮到我了",
+      "example": "It's my turn to cook.",
+      "example_cn": "",
+      "tip": "日常轮流做事常用 It's my turn."
+    },
+    {
+      "word": "keep one's word",
+      "meaning": "信守承诺",
+      "example": "She always keeps her word.",
+      "example_cn": "",
+      "tip": "承诺"
+    },
+    {
+      "word": "keep your feet on the ground",
+      "meaning": "脚踏实地",
+      "example": "Keep your feet on the ground.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "know-it-all",
+      "meaning": "自以为什么都懂的人",
+      "example": "Don't be such a know-it-all.",
+      "example_cn": "",
+      "tip": "原写 know-to-all。常含贬义"
+    },
+    {
+      "word": "land someone a job",
+      "meaning": "帮某人获得工作",
+      "example": "That project landed her a job.",
+      "example_cn": "",
+      "tip": "land someone in trouble 是给某人惹麻烦"
+    },
+    {
+      "word": "limo",
+      "meaning": "豪华轿车",
+      "example": "They arrived in a limo.",
+      "example_cn": "",
+      "tip": "limousine 的简称"
+    },
+    {
+      "word": "make up",
+      "meaning": "编造，和好，组成",
+      "example": "Did you make that up?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "make up your mind",
+      "meaning": "拿定主意",
+      "example": "Have you made up your mind yet?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "male rep",
+      "meaning": "男性代表",
+      "example": "He's the male rep for our group.",
+      "example_cn": "",
+      "tip": "学生组织；rep 是 representative 的缩写"
+    },
+    {
+      "word": "mess around",
+      "meaning": "胡闹，瞎摆弄",
+      "example": "Stop messing around.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "mope over",
+      "meaning": "为……闷闷不乐",
+      "example": "Don't mope over one bad race.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "nah",
+      "meaning": "不，不用了",
+      "example": "Nah, I'm fine.",
+      "example_cn": "",
+      "tip": "随意口语"
+    },
+    {
+      "word": "newbie / rookie",
+      "meaning": "新手，菜鸟",
+      "example": "I'm a complete newbie.",
+      "example_cn": "",
+      "tip": "非正式"
+    },
+    {
+      "word": "nomination",
+      "meaning": "提名",
+      "example": "She received a nomination for the award.",
+      "example_cn": "",
+      "tip": "评奖或选举"
+    },
+    {
+      "word": "off the air",
+      "meaning": "停播，停止播出",
+      "example": "The show went off the air in May.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "on the agenda",
+      "meaning": "列入议程",
+      "example": "What's on the agenda today?",
+      "example_cn": "",
+      "tip": "会议"
+    },
+    {
+      "word": "on the line",
+      "meaning": "处于风险中",
+      "example": "My place on the team is on the line.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "on-brand",
+      "meaning": "符合一贯风格",
+      "example": "That's very on-brand for him.",
+      "example_cn": "",
+      "tip": "评价行为或品牌"
+    },
+    {
+      "word": "out of reach",
+      "meaning": "够不着，无法企及",
+      "example": "The top shelf is out of reach.",
+      "example_cn": "",
+      "tip": "网络连不上常说 The network is unavailable."
+    },
+    {
+      "word": "overview",
+      "meaning": "概述，全貌",
+      "example": "Here's an overview of the module.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Own it.",
+      "meaning": "大方承认，承担责任，或自信地接受",
+      "example": "If you made a mistake, own it.",
+      "example_cn": "",
+      "tip": "看语境，也可用于鼓励"
+    },
+    {
+      "word": "pin down",
+      "meaning": "确定，弄清楚",
+      "example": "I can't pin down the cause.",
+      "example_cn": "",
+      "tip": "代词放中间，pin it down"
+    },
+    {
+      "word": "plant your feet",
+      "meaning": "双脚站稳",
+      "example": "Plant your feet firmly on the floor.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "possessed",
+      "meaning": "像被附身的",
+      "example": "He was acting like he was possessed.",
+      "example_cn": "",
+      "tip": "恐怖或夸张描述"
+    },
+    {
+      "word": "pushover",
+      "meaning": "容易被说服或欺负的人",
+      "example": "I'm not a pushover.",
+      "example_cn": "",
+      "tip": "非正式"
+    },
+    {
+      "word": "quintuplets",
+      "meaning": "五胞胎",
+      "example": "The quintuplets are at school.",
+      "example_cn": "",
+      "tip": "原拼写 quintelets"
+    },
+    {
+      "word": "quirk",
+      "meaning": "怪癖，独特之处",
+      "example": "Everyone has their quirks.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "rack",
+      "meaning": "架子，搁架",
+      "example": "a bike rack",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "relentless grit",
+      "meaning": "不屈不挠的毅力",
+      "example": "She showed relentless grit.",
+      "example_cn": "",
+      "tip": "描述坚持"
+    },
+    {
+      "word": "repentance",
+      "meaning": "悔改；忏悔",
+      "example": "He showed genuine repentance.",
+      "example_cn": "",
+      "tip": "正式或宗教语境"
+    },
+    {
+      "word": "round down",
+      "meaning": "向下取整，向下舍入",
+      "example": "Round 3.8 down to 3.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "run before you can walk",
+      "meaning": "还没学会走就想跑，急于求成",
+      "example": "Don't try to run before you can walk.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "run-of-the-mill",
+      "meaning": "普通的，平平无奇的",
+      "example": "It was a run-of-the-mill match.",
+      "example_cn": "",
+      "tip": "听写 Wrong of the meal 可能对应此词"
+    },
+    {
+      "word": "rundown",
+      "meaning": "简要介绍",
+      "example": "Give me a quick rundown of the plan.",
+      "example_cn": "",
+      "tip": "run-down 作形容词可指破旧或疲惫"
+    },
+    {
+      "word": "scarf down",
+      "meaning": "狼吞虎咽地吃",
+      "example": "I scarfed down my lunch.",
+      "example_cn": "",
+      "tip": "非正式"
+    },
+    {
+      "word": "scooch over",
+      "meaning": "往旁边挪一点",
+      "example": "Could you scooch over a bit?",
+      "example_cn": "",
+      "tip": "美式口语"
+    },
+    {
+      "word": "settle down",
+      "meaning": "安静下来，安定下来",
+      "example": "It took the class a minute to settle down.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "slack",
+      "meaning": "松弛的，懈怠的，余地",
+      "example": "There's some slack in the rope.",
+      "example_cn": "",
+      "tip": "cut someone some slack 表示对某人宽容点"
+    },
+    {
+      "word": "Sleep soundly.",
+      "meaning": "睡得香，睡得沉",
+      "example": "I slept soundly after the race.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "smash",
+      "meaning": "打碎，大获成功",
+      "example": "You smashed that presentation!",
+      "example_cn": "",
+      "tip": "英式口语里也可表示做得很棒"
+    },
+    {
+      "word": "so-so",
+      "meaning": "一般般",
+      "example": "How was the exam? So-so.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "softie",
+      "meaning": "心软的人",
+      "example": "He's a real softie.",
+      "example_cn": "",
+      "tip": "亲切玩笑"
+    },
+    {
+      "word": "spell out",
+      "meaning": "详细说明；逐字母拼出",
+      "example": "Could you spell out what you mean?",
+      "example_cn": "",
+      "tip": "解释"
+    },
+    {
+      "word": "squat",
+      "meaning": "蹲下；深蹲",
+      "example": "Squat down to pick it up.",
+      "example_cn": "",
+      "tip": "健身或动作"
+    },
+    {
+      "word": "stalker",
+      "meaning": "跟踪骚扰者",
+      "example": "She reported the stalker.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "take it one step at a time",
+      "meaning": "一步一步来",
+      "example": "Let's take it one step at a time.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "take on",
+      "meaning": "承担；接受挑战",
+      "example": "I'm ready to take on more responsibility.",
+      "example_cn": "",
+      "tip": "工作"
+    },
+    {
+      "word": "take someone's word for it",
+      "meaning": "相信某人的话",
+      "example": "I'll take your word for it.",
+      "example_cn": "",
+      "tip": "信任"
+    },
+    {
+      "word": "the real deal",
+      "meaning": "货真价实的人或事物",
+      "example": "That runner is the real deal.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "there's no doubt",
+      "meaning": "毫无疑问",
+      "example": "There's no doubt she's ready.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "tick off",
+      "meaning": "打勾，数落，惹恼",
+      "example": "Tick off each task as you finish it.",
+      "example_cn": "",
+      "tip": "英式 tell off 指训斥，美式 tick someone off 也指惹恼"
+    },
+    {
+      "word": "tidbit / titbit",
+      "meaning": "趣闻；小消息",
+      "example": "She shared an interesting titbit.",
+      "example_cn": "",
+      "tip": "美式 tidbit，英式 titbit"
+    },
+    {
+      "word": "turn to stone",
+      "meaning": "变成石头",
+      "example": "The monster turned to stone.",
+      "example_cn": "",
+      "tip": "奇幻故事"
+    },
+    {
+      "word": "under the control of",
+      "meaning": "受……控制",
+      "example": "under the control of the council",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "underlying",
+      "meaning": "潜在的；根本的",
+      "example": "We need to find the underlying cause.",
+      "example_cn": "",
+      "tip": "分析"
+    },
+    {
+      "word": "vanilla",
+      "meaning": "香草味的，普通无特色的",
+      "example": "The design is a bit vanilla.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "what on earth",
+      "meaning": "到底，究竟",
+      "example": "What on earth happened?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "What's the deal?",
+      "meaning": "怎么回事？",
+      "example": "What's the deal with the new timetable?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "what's the rush?",
+      "meaning": "这么急干什么？",
+      "example": "What's the rush? We have plenty of time.",
+      "example_cn": "",
+      "tip": "口语"
+    },
+    {
+      "word": "wimp",
+      "meaning": "胆小鬼",
+      "example": "Don't call him a wimp.",
+      "example_cn": "",
+      "tip": "贬义"
+    },
+    {
+      "word": "work-life balance",
+      "meaning": "工作与生活的平衡，劳逸结合",
+      "example": "I want a better work-life balance.",
+      "example_cn": "",
+      "tip": "学习语境也可说 balance study and rest"
+    },
+    {
+      "word": "would",
+      "meaning": "会，愿意，过去常常",
+      "example": "Would you help me?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "would have done",
+      "meaning": "本来会做某事",
+      "example": "I would have gone if I'd known.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "wrap up",
+      "meaning": "结束；收尾",
+      "example": "Let's wrap up for today.",
+      "example_cn": "",
+      "tip": "会议"
+    },
+    {
+      "word": "wreck",
+      "meaning": "毁坏，残骸，身心俱疲的人",
+      "example": "I was a nervous wreck.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "You've got to be kidding me!",
+      "meaning": "你在开玩笑吧！",
+      "example": "Another delay? You've got to be kidding me!",
+      "example_cn": "",
+      "tip": "口语也听到 You gotta be kidding me!"
+    }
+  ],
+  "俚语与非正式表达": [
+    {
+      "word": "Are you dense?",
+      "meaning": "你怎么这么不开窍？",
+      "example": "Are you dense? I already told you.",
+      "example_cn": "",
+      "tip": "冒犯性反问"
+    },
+    {
+      "word": "Beats me.",
+      "meaning": "我也不知道。",
+      "example": "Where's Tom? Beats me.",
+      "example_cn": "",
+      "tip": "随意回应"
+    },
+    {
+      "word": "cunt",
+      "meaning": "极粗俗的侮辱词；也指女性外生殖器",
+      "example": "Don't call people that word.",
+      "example_cn": "",
+      "tip": "英国也属高风险粗口，不建议主动使用"
+    },
+    {
+      "word": "delusional",
+      "meaning": "抱有不切实际想法的；妄想的",
+      "example": "You're delusional if you think it'll be free.",
+      "example_cn": "",
+      "tip": "日常夸张或临床语境，勿随意诊断"
+    },
+    {
+      "word": "ditzy",
+      "meaning": "迷糊的；不靠谱的",
+      "example": "I can be a bit ditzy sometimes.",
+      "example_cn": "",
+      "tip": "非正式、可能冒犯"
+    },
+    {
+      "word": "flunk out",
+      "meaning": "因成绩不及格而被退学",
+      "example": "He nearly flunked out of college.",
+      "example_cn": "",
+      "tip": "美式校园"
+    },
+    {
+      "word": "frigging / friggin'",
+      "meaning": "该死的；非常",
+      "example": "It's frigging cold outside.",
+      "example_cn": "",
+      "tip": "较温和的粗口替代"
+    },
+    {
+      "word": "little rat",
+      "meaning": "小坏蛋；告密者",
+      "example": "You little rat, you told them!",
+      "example_cn": "",
+      "tip": "侮辱或熟人玩笑"
+    },
+    {
+      "word": "little weasel",
+      "meaning": "狡猾的小人",
+      "example": "That little weasel lied to us.",
+      "example_cn": "",
+      "tip": "贬义"
+    },
+    {
+      "word": "mopey",
+      "meaning": "闷闷不乐的",
+      "example": "You've been mopey all day.",
+      "example_cn": "",
+      "tip": "非正式"
+    },
+    {
+      "word": "no sweat",
+      "meaning": "小事；没问题",
+      "example": "No sweat, I'll help you.",
+      "example_cn": "",
+      "tip": "轻松回应"
+    },
+    {
+      "word": "scumbag",
+      "meaning": "人渣",
+      "example": "He treated her badly. What a scumbag.",
+      "example_cn": "",
+      "tip": "强烈侮辱"
+    },
+    {
+      "word": "tacky",
+      "meaning": "俗气的；品位差的",
+      "example": "That decoration looks a bit tacky.",
+      "example_cn": "",
+      "tip": "评价装饰"
+    },
+    {
+      "word": "the 411",
+      "meaning": "消息；内幕",
+      "example": "Give me the 411 on the party.",
+      "example_cn": "",
+      "tip": "美式、略过时"
+    },
+    {
+      "word": "Where's the fire?",
+      "meaning": "这么着急干什么？",
+      "example": "Slow down! Where's the fire?",
+      "example_cn": "",
+      "tip": "幽默反问"
+    }
+  ],
+  "固定搭配与习语": [
+    {
+      "word": "at the drop of a hat",
+      "meaning": "毫不犹豫地；立刻",
+      "example": "He'd help you at the drop of a hat.",
+      "example_cn": "",
+      "tip": "随时愿意做"
+    },
+    {
+      "word": "be cut out for",
+      "meaning": "适合做某事",
+      "example": "I'm not cut out for sales.",
+      "example_cn": "",
+      "tip": "能力或性格"
+    },
+    {
+      "word": "be out of it",
+      "meaning": "神志不清；不在状态",
+      "example": "I was really out of it this morning.",
+      "example_cn": "",
+      "tip": "疲劳或生病"
+    },
+    {
+      "word": "be through with",
+      "meaning": "结束；不再继续",
+      "example": "I'm through with this argument.",
+      "example_cn": "",
+      "tip": "关系或任务"
+    },
+    {
+      "word": "beat around the bush",
+      "meaning": "拐弯抹角",
+      "example": "Stop beating around the bush.",
+      "example_cn": "",
+      "tip": "英式也常用 beat about the bush"
+    },
+    {
+      "word": "break one's word",
+      "meaning": "违背诺言",
+      "example": "He broke his word.",
+      "example_cn": "",
+      "tip": "承诺"
+    },
+    {
+      "word": "butt into",
+      "meaning": "插手；插嘴",
+      "example": "Don't butt into our conversation.",
+      "example_cn": "",
+      "tip": "非正式"
+    },
+    {
+      "word": "confess to someone",
+      "meaning": "向某人坦白",
+      "example": "He confessed his feelings to her.",
+      "example_cn": "",
+      "tip": "confess something to someone；表白可说 confess your feelings"
+    },
+    {
+      "word": "fall for / fell for",
+      "meaning": "上当；爱上",
+      "example": "I can't believe I fell for that trick.",
+      "example_cn": "",
+      "tip": "fall for a trick 是上当，fall for someone 是爱上某人"
+    },
+    {
+      "word": "get flustered",
+      "meaning": "慌乱；不知所措",
+      "example": "I get flustered when people rush me.",
+      "example_cn": "",
+      "tip": "压力下"
+    },
+    {
+      "word": "hole up",
+      "meaning": "躲起来；窝在某处",
+      "example": "I holed up in my room all weekend.",
+      "example_cn": "",
+      "tip": "非正式"
+    },
+    {
+      "word": "keep an eye out for",
+      "meaning": "留意；寻找",
+      "example": "Keep an eye out for my parcel.",
+      "example_cn": "",
+      "tip": "提醒"
+    },
+    {
+      "word": "learn the ropes",
+      "meaning": "熟悉门道",
+      "example": "I'm still learning the ropes.",
+      "example_cn": "",
+      "tip": "新工作或技能"
+    },
+    {
+      "word": "live in a bubble",
+      "meaning": "活在自己的小世界",
+      "example": "It's easy to live in a bubble.",
+      "example_cn": "",
+      "tip": "缺乏外界了解"
+    },
+    {
+      "word": "mean to do something",
+      "meaning": "打算做某事",
+      "example": "I didn't mean to upset you.",
+      "example_cn": "",
+      "tip": "意图"
+    },
+    {
+      "word": "nasty plot",
+      "meaning": "恶毒的阴谋",
+      "example": "They uncovered a nasty plot.",
+      "example_cn": "",
+      "tip": "故事"
+    },
+    {
+      "word": "on the same wavelength",
+      "meaning": "想法合拍",
+      "example": "We're on the same wavelength.",
+      "example_cn": "",
+      "tip": "交流"
+    },
+    {
+      "word": "plain wrong",
+      "meaning": "完全错误",
+      "example": "That's just plain wrong.",
+      "example_cn": "",
+      "tip": "强调判断"
+    },
+    {
+      "word": "plot something",
+      "meaning": "密谋；策划",
+      "example": "They're plotting a surprise party.",
+      "example_cn": "",
+      "tip": "故事或玩笑"
+    },
+    {
+      "word": "R&R",
+      "meaning": "休息与放松",
+      "example": "I need some R&R this weekend.",
+      "example_cn": "",
+      "tip": "休假"
+    },
+    {
+      "word": "table the idea",
+      "meaning": "暂搁提议（美式）；正式提交讨论（英式）",
+      "example": "Let's table the idea until next week.",
+      "example_cn": "",
+      "tip": "会议，注意英美差异"
+    },
+    {
+      "word": "take it down a notch",
+      "meaning": "收敛一点；降低强度",
+      "example": "Could you take it down a notch?",
+      "example_cn": "",
+      "tip": "声音、情绪、行为"
+    },
+    {
+      "word": "throw in the towel",
+      "meaning": "认输；放弃",
+      "example": "I'm not ready to throw in the towel.",
+      "example_cn": "",
+      "tip": "困难时"
+    },
+    {
+      "word": "throw someone a curveball",
+      "meaning": "给某人出乎意料的难题",
+      "example": "The exam threw me a curveball.",
+      "example_cn": "",
+      "tip": "美式习语"
+    },
+    {
+      "word": "tip my hat to someone",
+      "meaning": "向某人致敬",
+      "example": "I tip my hat to anyone who finishes a marathon.",
+      "example_cn": "",
+      "tip": "认可成就"
+    }
+  ],
+  "易错表达与拼写": [
+    {
+      "word": "cat-astrophe / catastrophe",
+      "meaning": "猫咪灾难（双关）／灾难",
+      "example": "What a catastrophe!",
+      "example_cn": "",
+      "tip": "标准拼写 catastrophe；双关不是标准词"
+    },
+    {
+      "word": "exemplary",
+      "meaning": "堪称典范的",
+      "example": "Her work was exemplary.",
+      "example_cn": "",
+      "tip": "不是 examplnary；较正式"
+    },
+    {
+      "word": "It's off.",
+      "meaning": "取消了；（食物）变质了",
+      "example": "The meeting is off.",
+      "example_cn": "",
+      "tip": "依语境判断"
+    },
+    {
+      "word": "out of this world",
+      "meaning": "好得不得了",
+      "example": "The food was out of this world.",
+      "example_cn": "",
+      "tip": "不是 out of the world"
+    },
+    {
+      "word": "pull off a plan",
+      "meaning": "成功实施计划",
+      "example": "They managed to pull off the plan.",
+      "example_cn": "",
+      "tip": "pull out all my plan 不自然；若指全力以赴用 pull out all the stops"
+    },
+    {
+      "word": "transmuted",
+      "meaning": "转化了的",
+      "example": "The metal was transmuted into gold.",
+      "example_cn": "",
+      "tip": "指形态或性质发生转变"
+    },
+    {
+      "word": "traumatised / traumatized",
+      "meaning": "受到心理创伤的",
+      "example": "She was traumatised by the accident.",
+      "example_cn": "",
+      "tip": "英式常用 s，与 transmuted 含义不同"
+    }
+  ],
+  "人物与情绪": [
+    {
+      "word": "appal / appall",
+      "meaning": "使震惊，使厌恶",
+      "example": "The conditions appalled me.",
+      "example_cn": "",
+      "tip": "英式 appal，美式 appall"
+    },
+    {
+      "word": "atone for",
+      "meaning": "弥补，为……赎罪",
+      "example": "He tried to atone for his mistakes.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "bellyaching",
+      "meaning": "发牢骚，抱怨",
+      "example": "Stop bellyaching about the rain.",
+      "example_cn": "",
+      "tip": "口语也写 bellyachin'"
+    },
+    {
+      "word": "dedicated",
+      "meaning": "敬业的，投入的",
+      "example": "She's a dedicated lecturer.",
+      "example_cn": "",
+      "tip": "be dedicated to doing sth"
+    },
+    {
+      "word": "deteriorate",
+      "meaning": "变差，恶化",
+      "example": "My Chinese has deteriorated.",
+      "example_cn": "",
+      "tip": "原句 Your Chinese has devastated 用词有误"
+    },
+    {
+      "word": "devastated",
+      "meaning": "悲痛欲绝的，遭到毁坏的",
+      "example": "I was devastated by the news.",
+      "example_cn": "",
+      "tip": "不能用来表示语言水平退步"
+    },
+    {
+      "word": "flashy",
+      "meaning": "花哨的，炫耀的",
+      "example": "He drives a flashy car.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "infuriate",
+      "meaning": "激怒",
+      "example": "His reply infuriated me.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "infuriating",
+      "meaning": "令人火大的",
+      "example": "The delay was infuriating.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "irksome",
+      "meaning": "令人厌烦的",
+      "example": "I find the noise irksome.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "lousy",
+      "meaning": "糟糕的，差劲的",
+      "example": "I had a lousy day.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "perceptive",
+      "meaning": "观察敏锐的",
+      "example": "That's a perceptive comment.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "pissant",
+      "meaning": "无足轻重的讨厌鬼",
+      "example": "He called me a pissant.",
+      "example_cn": "",
+      "tip": "美式粗话，仅建议听懂"
+    },
+    {
+      "word": "rusty",
+      "meaning": "技能因久不用而生疏的",
+      "example": "My Chinese is getting a bit rusty.",
+      "example_cn": "",
+      "tip": "日常说语言退步很自然"
+    },
+    {
+      "word": "sever",
+      "meaning": "切断，断绝",
+      "example": "The storm severed the cable.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "smug",
+      "meaning": "沾沾自喜的",
+      "example": "He looked rather smug.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "spunk",
+      "meaning": "胆量，干劲",
+      "example": "That took spunk.",
+      "example_cn": "",
+      "tip": "英式俚语另有粗俗含义，夸人可用 guts"
+    }
+  ],
+  "跑步与身体": [
+    {
+      "word": "Achilles heel",
+      "meaning": "致命弱点",
+      "example": "Speed is his Achilles heel.",
+      "example_cn": "",
+      "tip": "习语"
+    },
+    {
+      "word": "armpit",
+      "meaning": "腋窝",
+      "example": "The seam rubs under my armpit.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "basketball hoop",
+      "meaning": "篮筐",
+      "example": "aim for the basketball hoop",
+      "example_cn": "",
+      "tip": "金属篮圈也叫 rim"
+    },
+    {
+      "word": "battered / bruised",
+      "meaning": "伤痕累累的／有淤青的",
+      "example": "I came home battered and bruised.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "black out",
+      "meaning": "短暂失去意识，眼前一黑",
+      "example": "I nearly blacked out.",
+      "example_cn": "",
+      "tip": "原听写 balck outy，动词分开写"
+    },
+    {
+      "word": "blackout",
+      "meaning": "短暂失去意识，断电，记忆空白",
+      "example": "There was a blackout last night.",
+      "example_cn": "",
+      "tip": "名词，不能直接等同于晕血"
+    },
+    {
+      "word": "concussion",
+      "meaning": "脑震荡",
+      "example": "The doctor checked for concussion.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "cooked",
+      "meaning": "累垮了",
+      "example": "My legs are cooked.",
+      "example_cn": "",
+      "tip": "运动俚语"
+    },
+    {
+      "word": "dial in",
+      "meaning": "调整至理想状态",
+      "example": "I'm trying to dial in my training plan.",
+      "example_cn": "",
+      "tip": "训练"
+    },
+    {
+      "word": "done",
+      "meaning": "累得不想继续；结束了",
+      "example": "I'm done for today.",
+      "example_cn": "",
+      "tip": "口语"
+    },
+    {
+      "word": "dying",
+      "meaning": "累死了（夸张）",
+      "example": "I'm dying after that hill.",
+      "example_cn": "",
+      "tip": "运动口语"
+    },
+    {
+      "word": "easy run",
+      "meaning": "轻松跑",
+      "example": "I'm going for an easy run.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "exercise-induced pain",
+      "meaning": "运动诱发的疼痛",
+      "example": "I described the exercise-induced pain to my GP.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "exhausted",
+      "meaning": "精疲力尽",
+      "example": "I felt exhausted after the run.",
+      "example_cn": "",
+      "tip": "通用"
+    },
+    {
+      "word": "faint",
+      "meaning": "晕倒，微弱的",
+      "example": "I fainted at the sight of blood.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "feel faint",
+      "meaning": "感到快要晕倒",
+      "example": "I feel faint at the sight of blood.",
+      "example_cn": "",
+      "tip": "描述晕血可用整句"
+    },
+    {
+      "word": "gassed",
+      "meaning": "累得喘不过气",
+      "example": "I was gassed after the intervals.",
+      "example_cn": "",
+      "tip": "运动俚语"
+    },
+    {
+      "word": "goosebumps",
+      "meaning": "鸡皮疙瘩",
+      "example": "That finish gave me goosebumps.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "haemophobia / hemophobia",
+      "meaning": "恐血症，对血的强烈恐惧",
+      "example": "The article discusses haemophobia.",
+      "example_cn": "",
+      "tip": "英式常写 haemophobia，和见血晕倒有区别"
+    },
+    {
+      "word": "heat",
+      "meaning": "预赛中的一组或一场",
+      "example": "I ran in the second heat.",
+      "example_cn": "",
+      "tip": "同一轮可以有多个 heats"
+    },
+    {
+      "word": "heatstroke",
+      "meaning": "中暑，特指热射病",
+      "example": "a discussion of heatstroke",
+      "example_cn": "",
+      "tip": "一般热衰竭常说 heat exhaustion"
+    },
+    {
+      "word": "heel / heal / hill",
+      "meaning": "脚后跟／治愈／小山",
+      "example": "My heel needs time to heal.",
+      "example_cn": "",
+      "tip": "易混拼写"
+    },
+    {
+      "word": "heel strike",
+      "meaning": "脚后跟着地",
+      "example": "A heel strike isn't necessarily a problem.",
+      "example_cn": "",
+      "tip": "跑姿"
+    },
+    {
+      "word": "hit your stride",
+      "meaning": "进入状态，找到节奏",
+      "example": "I hit my stride after two kilometres.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "human ears",
+      "meaning": "人的耳朵",
+      "example": "sounds heard by human ears",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "leg",
+      "meaning": "接力的一棒，赛程的一段",
+      "example": "I ran the last leg of the relay.",
+      "example_cn": "",
+      "tip": "也指腿"
+    },
+    {
+      "word": "mileage",
+      "meaning": "跑量；里程",
+      "example": "I'm building up my weekly mileage.",
+      "example_cn": "",
+      "tip": "跑步"
+    },
+    {
+      "word": "nauseous",
+      "meaning": "恶心的，想吐的",
+      "example": "I felt nauseous on the bus.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "pass out",
+      "meaning": "昏倒，失去意识",
+      "example": "He passed out on the train.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "pronate",
+      "meaning": "旋前，跑步时脚向内滚动",
+      "example": "My feet pronate slightly when I run.",
+      "example_cn": "",
+      "tip": "名词 pronation"
+    },
+    {
+      "word": "shivers",
+      "meaning": "一阵阵颤抖",
+      "example": "That sound sent shivers down my spine.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "trampolinist",
+      "meaning": "蹦床运动员",
+      "example": "She's a competitive trampolinist.",
+      "example_cn": "",
+      "tip": "体育"
+    },
+    {
+      "word": "triage",
+      "meaning": "分诊，按紧急程度排序",
+      "example": "A triage nurse took my details.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "wrecked",
+      "meaning": "筋疲力尽",
+      "example": "I'm absolutely wrecked.",
+      "example_cn": "",
+      "tip": "英式口语"
+    }
+  ],
+  "饮食与超市": [
+    {
+      "word": "aperitif / digestif",
+      "meaning": "餐前酒／餐后酒",
+      "example": "served as a digestif",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "avocado",
+      "meaning": "牛油果",
+      "example": "avocado on toast",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "bakery items",
+      "meaning": "面包糕点类商品",
+      "example": "a bag of bakery items",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "banana",
+      "meaning": "香蕉",
+      "example": "a ripe banana",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "barista edition",
+      "meaning": "咖啡师版，咖啡专用款",
+      "example": "barista edition oat drink",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "basmati rice",
+      "meaning": "巴斯马蒂香米，长粒香米",
+      "example": "a bag of basmati rice",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "calf / veal",
+      "meaning": "小牛／小牛肉",
+      "example": "a veal cutlet",
+      "example_cn": "",
+      "tip": "calf 也指小腿肚"
+    },
+    {
+      "word": "Cantonese cuisine",
+      "meaning": "粤菜",
+      "example": "I love Cantonese cuisine.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "celery",
+      "meaning": "西芹，芹菜",
+      "example": "a stick of celery",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "chicken / duck",
+      "meaning": "鸡或鸡肉／鸭或鸭肉",
+      "example": "roast duck",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "chicken curry",
+      "meaning": "咖喱鸡",
+      "example": "a mild chicken curry",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "cow / cattle / beef",
+      "meaning": "母牛／牛的统称／牛肉",
+      "example": "beef cattle",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "deer / venison",
+      "meaning": "鹿／鹿肉",
+      "example": "a venison burger",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "defrost",
+      "meaning": "解冻",
+      "example": "the defrost setting",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "fried noodles / fried rice",
+      "meaning": "炒面／炒饭",
+      "example": "chicken fried rice",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "frozen / chilled",
+      "meaning": "冷冻的／冷藏的",
+      "example": "frozen peas and chilled meals",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "grab-and-go",
+      "meaning": "拿了就走的，方便携带的",
+      "example": "a grab-and-go lunch",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "keep refrigerated",
+      "meaning": "保持冷藏",
+      "example": "The label says “Keep refrigerated”.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "lamb",
+      "meaning": "羔羊，羔羊肉",
+      "example": "lamb chops",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "lemonade",
+      "meaning": "柠檬饮料，英国常指柠檬汽水",
+      "example": "a glass of lemonade",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "limoncello",
+      "meaning": "意大利柠檬利口酒",
+      "example": "a glass of limoncello",
+      "example_cn": "",
+      "tip": "原拼写 limocello"
+    },
+    {
+      "word": "linguine",
+      "meaning": "扁长条意大利面",
+      "example": "linguine with prawns",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "liqueur / liquor",
+      "meaning": "甜味利口酒／烈酒",
+      "example": "a lemon liqueur",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "mince",
+      "meaning": "肉末，绞肉",
+      "example": "lamb mince",
+      "example_cn": "",
+      "tip": "英国超市常用，美国常说 ground meat"
+    },
+    {
+      "word": "oat milk / oat drink",
+      "meaning": "燕麦奶，燕麦饮品",
+      "example": "coffee with oat milk",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "oats / oat",
+      "meaning": "燕麦／燕麦的",
+      "example": "a bowl of oats",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "parsnip",
+      "meaning": "欧防风，防风草根",
+      "example": "roast parsnips",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "pig / pork",
+      "meaning": "猪／猪肉",
+      "example": "pork from pigs",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "produce",
+      "meaning": "农产品，生鲜果蔬",
+      "example": "fresh produce",
+      "example_cn": "",
+      "tip": "作名词时重音靠前"
+    },
+    {
+      "word": "ready meal",
+      "meaning": "预制餐，买来加热就能吃的成品餐",
+      "example": "I bought a microwave ready meal.",
+      "example_cn": "",
+      "tip": "英国超市常用，区别于 ready to eat"
+    },
+    {
+      "word": "ready to eat",
+      "meaning": "可直接食用",
+      "example": "The label says it's ready to eat.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "red onion",
+      "meaning": "红洋葱，紫皮洋葱",
+      "example": "a sliced red onion",
+      "example_cn": "",
+      "tip": "原写 red union，可能指红洋葱，union 是联合或工会"
+    },
+    {
+      "word": "refrigerate after opening",
+      "meaning": "开封后冷藏",
+      "example": "Refrigerate after opening.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "rice cracker",
+      "meaning": "米饼",
+      "example": "a crunchy rice cracker",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "sheep / mutton",
+      "meaning": "绵羊／成年羊肉",
+      "example": "mutton stew",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "smoked / unsmoked salmon",
+      "meaning": "烟熏／未经烟熏的三文鱼",
+      "example": "Do you sell unsmoked salmon?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "smooth",
+      "meaning": "顺滑的，平稳的",
+      "example": "a smooth texture",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "smoothie",
+      "meaning": "果昔，浓稠的搅打饮品",
+      "example": "a banana smoothie",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "spaghetti",
+      "meaning": "细圆长条意大利面",
+      "example": "spaghetti with tomato sauce",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "store in a cool, dry place",
+      "meaning": "存放于阴凉干燥处",
+      "example": "Store in a cool, dry place.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "surprise bag",
+      "meaning": "惊喜袋，盲袋",
+      "example": "pick up a surprise bag",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "swede",
+      "meaning": "芜菁甘蓝",
+      "example": "I bought a swede for the soup.",
+      "example_cn": "",
+      "tip": "英国超市；Swede 大写指瑞典人"
+    },
+    {
+      "word": "sweet and sour chicken",
+      "meaning": "糖醋鸡肉",
+      "example": "sweet and sour chicken with rice",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "use-by date",
+      "meaning": "食用期限",
+      "example": "Check the use-by date.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "wonky apple",
+      "meaning": "形状不规整的苹果",
+      "example": "a bag of wonky apples",
+      "example_cn": "",
+      "tip": ""
+    }
+  ],
+  "购物与衣物": [
+    {
+      "word": "3 for 2",
+      "meaning": "买三件付两件的钱",
+      "example": "These are on a 3-for-2 offer.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "a rip-off",
+      "meaning": "不值这个价，宰人",
+      "example": "That gadget's a rip-off.",
+      "example_cn": "",
+      "tip": "“智商税”侧重浪费钱也可用 a waste of money"
+    },
+    {
+      "word": "acrylic",
+      "meaning": "腈纶，丙烯酸材料",
+      "example": "an acrylic jumper",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "activate",
+      "meaning": "激活，启用",
+      "example": "Activate the offer.",
+      "example_cn": "",
+      "tip": "原拼写 Activitate"
+    },
+    {
+      "word": "auto-reload",
+      "meaning": "自动充值",
+      "example": "I turned off auto-reload.",
+      "example_cn": "",
+      "tip": "账户"
+    },
+    {
+      "word": "bio detergent",
+      "meaning": "生物酶洗衣剂",
+      "example": "bio laundry detergent",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "body lotion",
+      "meaning": "身体乳",
+      "example": "apply body lotion",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "body scrub",
+      "meaning": "身体磨砂膏",
+      "example": "a gentle body scrub",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "body wash / shower gel",
+      "meaning": "沐浴露",
+      "example": "a bottle of shower gel",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "bundle",
+      "meaning": "套装，捆绑包",
+      "example": "a skincare bundle",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "cashmere",
+      "meaning": "羊绒",
+      "example": "a cashmere scarf",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "cleanser",
+      "meaning": "洁面产品，清洁剂",
+      "example": "a gentle cleanser",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "cotton",
+      "meaning": "棉，棉质的",
+      "example": "a cotton shirt",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "cuff",
+      "meaning": "袖口，裤脚翻边，手铐的一边",
+      "example": "roll up your cuffs",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "day cream",
+      "meaning": "日霜",
+      "example": "a moisturising day cream",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "dry / low heat",
+      "meaning": "烘干／低温",
+      "example": "tumble dry on low heat",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "dryer / tumble dryer",
+      "meaning": "滚筒烘干机",
+      "example": "Put it in the tumble dryer.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "earnings",
+      "meaning": "收入，所得",
+      "example": "my cashback earnings",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "fabric softener",
+      "meaning": "衣物柔顺剂",
+      "example": "a bottle of fabric softener",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "face mask",
+      "meaning": "面膜，口罩",
+      "example": "a hydrating face mask",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "fragrance mist",
+      "meaning": "香氛喷雾",
+      "example": "a floral fragrance mist",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "heavy-duty wash",
+      "meaning": "强力洗涤",
+      "example": "a heavy-duty wash cycle",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "jumper / sweater",
+      "meaning": "毛衣，套头衫",
+      "example": "I need a warm jumper.",
+      "example_cn": "",
+      "tip": "英国常说 jumper，美国常说 sweater"
+    },
+    {
+      "word": "laundry capsules / pods",
+      "meaning": "洗衣凝珠",
+      "example": "a pack of laundry capsules",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "leave on",
+      "meaning": "让它留在上面",
+      "example": "Leave it on for ten minutes.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "lingerie",
+      "meaning": "女性内衣",
+      "example": "the lingerie department",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "liquid laundry detergent",
+      "meaning": "洗衣液",
+      "example": "a bottle of liquid laundry detergent",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "missing cashback claim",
+      "meaning": "未收到返现的申诉",
+      "example": "submit a missing cashback claim",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "moisture",
+      "meaning": "水分，湿气",
+      "example": "retain moisture",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "moisturise",
+      "meaning": "保湿，滋润",
+      "example": "a moisturising lotion",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "moisturiser / moisturizer",
+      "meaning": "保湿霜",
+      "example": "a light moisturiser",
+      "example_cn": "",
+      "tip": "英式常用 s，美式常用 z"
+    },
+    {
+      "word": "nappies",
+      "meaning": "尿布",
+      "example": "We need to buy some nappies.",
+      "example_cn": "",
+      "tip": "英式；美式 diapers"
+    },
+    {
+      "word": "Nectar",
+      "meaning": "英国超市积分计划名称，也指花蜜",
+      "example": "Do you have a Nectar card?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "normal / quick wash",
+      "meaning": "普通洗／快洗",
+      "example": "Select quick wash.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "offer code",
+      "meaning": "优惠码",
+      "example": "Apply the offer code.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "overnight mask",
+      "meaning": "睡眠面膜",
+      "example": "an overnight hydration mask",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "PayPal",
+      "meaning": "一种线上支付服务",
+      "example": "Can I pay by PayPal?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "peel off",
+      "meaning": "揭下，剥掉",
+      "example": "Peel off the label.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "pending / confirmed",
+      "meaning": "待处理／已确认",
+      "example": "The payment is still pending.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "polyester",
+      "meaning": "聚酯纤维",
+      "example": "a polyester jacket",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "redeem credits",
+      "meaning": "兑换积分或额度",
+      "example": "You can redeem your credits here.",
+      "example_cn": "",
+      "tip": "账户"
+    },
+    {
+      "word": "redeemed",
+      "meaning": "已兑换，已使用",
+      "example": "The voucher has been redeemed.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "referral code",
+      "meaning": "推荐码",
+      "example": "Enter a referral code.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "remaining",
+      "meaning": "剩余的",
+      "example": "How many credits are remaining?",
+      "example_cn": "",
+      "tip": "额度"
+    },
+    {
+      "word": "reset",
+      "meaning": "重置",
+      "example": "The limit resets tomorrow.",
+      "example_cn": "",
+      "tip": "额度或设备"
+    },
+    {
+      "word": "rinse",
+      "meaning": "漂洗，冲洗",
+      "example": "Select extra rinse.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "rinse off",
+      "meaning": "用水冲掉",
+      "example": "Rinse it off.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "scent boosters",
+      "meaning": "洗衣留香珠，增香剂",
+      "example": "in-wash scent boosters",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "serum",
+      "meaning": "精华液",
+      "example": "a facial serum",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "spin / low spin",
+      "meaning": "脱水／低速脱水",
+      "example": "a low spin speed",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "standard wash",
+      "meaning": "标准洗涤",
+      "example": "Choose a standard wash.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "stub",
+      "meaning": "票根，存根，残端",
+      "example": "Keep your ticket stub.",
+      "example_cn": "",
+      "tip": "编程里也可指占位代码"
+    },
+    {
+      "word": "sunscreen",
+      "meaning": "防晒霜",
+      "example": "apply sunscreen",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "terms and conditions",
+      "meaning": "条款与细则",
+      "example": "Read the terms and conditions.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "thick bleach",
+      "meaning": "浓稠型漂白剂",
+      "example": "a bottle of thick bleach",
+      "example_cn": "",
+      "tip": "thick 描述黏稠度"
+    },
+    {
+      "word": "up to",
+      "meaning": "最高达，最多",
+      "example": "up to 10% cashback",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "washer / washing machine",
+      "meaning": "洗衣机",
+      "example": "Is the washing machine free?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "wipe off",
+      "meaning": "擦掉",
+      "example": "Wipe off the excess.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "wool",
+      "meaning": "羊毛",
+      "example": "pure wool",
+      "example_cn": "",
+      "tip": ""
+    }
+  ],
+  "学习与办事": [
+    {
+      "word": "academic difficulties",
+      "meaning": "学业困难",
+      "example": "discuss academic difficulties",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "academic progress meeting",
+      "meaning": "学业进展面谈",
+      "example": "attend an academic progress meeting",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "academic support",
+      "meaning": "学业支持",
+      "example": "ask for academic support",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "academic tutor",
+      "meaning": "学业导师",
+      "example": "meet my academic tutor",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "academic tutorial",
+      "meaning": "学业辅导课",
+      "example": "book an academic tutorial",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "additional information",
+      "meaning": "补充信息",
+      "example": "provide additional information",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "alternative time",
+      "meaning": "其他可选时间",
+      "example": "Could we arrange an alternative time?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "block",
+      "meaning": "一段时间，街区，楼栋",
+      "example": "a two-hour block",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "bursary",
+      "meaning": "助学金",
+      "example": "a university bursary",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "calculator",
+      "meaning": "计算器",
+      "example": "a black scientific calculator",
+      "example_cn": "",
+      "tip": "computer 是电脑"
+    },
+    {
+      "word": "catch up",
+      "meaning": "追上，补进度，叙旧",
+      "example": "catch up on lectures",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "connecting flight",
+      "meaning": "转机航班，衔接航班",
+      "example": "I missed my connecting flight.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "contribute to",
+      "meaning": "为……作贡献，促成",
+      "example": "contribute to the project",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "country of residence",
+      "meaning": "居住国家",
+      "example": "Select your country of residence.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "date of birth",
+      "meaning": "出生日期",
+      "example": "confirm your date of birth",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "dense",
+      "meaning": "密集的，难懂的",
+      "example": "The textbook is quite dense.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "drop-in",
+      "meaning": "无需预约的",
+      "example": "There's a drop-in session today.",
+      "example_cn": "",
+      "tip": "大学活动"
+    },
+    {
+      "word": "drop-in surgery",
+      "meaning": "无需预约的答疑时段",
+      "example": "I'll go to the drop-in surgery.",
+      "example_cn": "",
+      "tip": "英国大学"
+    },
+    {
+      "word": "eligibility",
+      "meaning": "资格，是否符合条件",
+      "example": "check your eligibility",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "financial assistance",
+      "meaning": "经济资助",
+      "example": "apply for financial assistance",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "first name / last name",
+      "meaning": "名／姓",
+      "example": "Enter your first name and last name.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "follow",
+      "meaning": "跟随，听懂",
+      "example": "I can't follow the last step.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "frequently",
+      "meaning": "频繁地",
+      "example": "a frequently asked question",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "full marks",
+      "meaning": "满分",
+      "example": "Could you explain why I didn't get full marks?",
+      "example_cn": "",
+      "tip": "对应 Why didn't I get 100?"
+    },
+    {
+      "word": "get familiar with",
+      "meaning": "逐渐熟悉",
+      "example": "get familiar with LTspice",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "get your head around",
+      "meaning": "弄懂复杂的事情",
+      "example": "I can't get my head around pointers.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "go back to",
+      "meaning": "回到，重新讨论",
+      "example": "Let's go back to the paper.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "go through",
+      "meaning": "仔细检查，经历",
+      "example": "Let's go through the paper.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "GP",
+      "meaning": "全科医生",
+      "example": "book a GP appointment",
+      "example_cn": "",
+      "tip": "general practitioner"
+    },
+    {
+      "word": "grant",
+      "meaning": "补助金，拨款",
+      "example": "apply for a grant",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "group project",
+      "meaning": "小组项目",
+      "example": "work on a group project",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "hands-on experience",
+      "meaning": "实际动手经验",
+      "example": "gain hands-on experience",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "hear from someone",
+      "meaning": "收到某人的来信或消息",
+      "example": "I hope to hear from you soon.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "house / apt.",
+      "meaning": "门牌、房屋／公寓",
+      "example": "house number and apartment number",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "in advance",
+      "meaning": "提前",
+      "example": "book in advance",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "loads of",
+      "meaning": "许多，大量",
+      "example": "loads of pictures",
+      "example_cn": "",
+      "tip": "非正式"
+    },
+    {
+      "word": "luggage storage",
+      "meaning": "行李寄存",
+      "example": "Is there luggage storage here?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "miss out on",
+      "meaning": "错过",
+      "example": "Don't miss out on the trip.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "move on to",
+      "meaning": "转到下一项",
+      "example": "Let's move on to question two.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "nationality / citizenship",
+      "meaning": "国籍／公民身份",
+      "example": "country of citizenship",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "natural hot spring",
+      "meaning": "天然温泉",
+      "example": "a natural hot spring in the UK",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "newcomer",
+      "meaning": "新来的人",
+      "example": "a newcomer to coding",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "one-to-one / 1-to-1",
+      "meaning": "一对一的",
+      "example": "a one-to-one meeting",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "otherwise",
+      "meaning": "否则，除此以外",
+      "example": "Hurry, otherwise we'll be late.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "please be aware that",
+      "meaning": "请注意，请知悉",
+      "example": "Please be aware that times may change.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "postcode",
+      "meaning": "邮编",
+      "example": "enter your postcode",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "preview",
+      "meaning": "预习，预览",
+      "example": "preview the lecture slides",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "profile",
+      "meaning": "个人资料，简介",
+      "example": "update your profile",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "property address",
+      "meaning": "房产地址，住房地址",
+      "example": "check the property address",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "quiz",
+      "meaning": "小测验",
+      "example": "a weekly quiz",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "reach out to",
+      "meaning": "主动联系",
+      "example": "reach out to your tutor",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "reception",
+      "meaning": "前台，接待处",
+      "example": "I left it at reception.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "refund",
+      "meaning": "退款",
+      "example": "request a refund",
+      "example_cn": "",
+      "tip": "cashback 一般指消费后返现"
+    },
+    {
+      "word": "registration requirements",
+      "meaning": "注册要求",
+      "example": "check the registration requirements",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "response rate",
+      "meaning": "回复率，问卷回收率",
+      "example": "a high response rate",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "responsibly",
+      "meaning": "负责任地",
+      "example": "use AI responsibly",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "scholarship",
+      "meaning": "奖学金",
+      "example": "win a scholarship",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "struggle with",
+      "meaning": "在……方面感到吃力",
+      "example": "I'm struggling with programming.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "student visa",
+      "meaning": "学生签证",
+      "example": "apply for a student visa",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "surgery",
+      "meaning": "答疑时段；手术；诊所",
+      "example": "The lecturer holds a weekly surgery.",
+      "example_cn": "",
+      "tip": "英国大学及医疗"
+    },
+    {
+      "word": "survey",
+      "meaning": "调查，问卷",
+      "example": "complete a survey",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "tax resident",
+      "meaning": "税务居民",
+      "example": "country of tax residence",
+      "example_cn": "",
+      "tip": "词义记录，具体身份需按相应规则判断"
+    },
+    {
+      "word": "threshold",
+      "meaning": "门槛，阈值",
+      "example": "reach the threshold",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "timetable",
+      "meaning": "课表，时刻表",
+      "example": "my exam timetable",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "TIN",
+      "meaning": "纳税人识别号",
+      "example": "tax identification number",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "tutorial questions",
+      "meaning": "习题课的题目",
+      "example": "go through the tutorial questions",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "unlock",
+      "meaning": "解锁，开放",
+      "example": "unlock access to the results",
+      "example_cn": "",
+      "tip": ""
+    }
+  ],
+  "影音与设备": [
+    {
+      "word": "audio",
+      "meaning": "音频，音轨",
+      "example": "change the audio language",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "English dub",
+      "meaning": "英语配音版",
+      "example": "watch the English dub",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "English subtitles",
+      "meaning": "英文字幕",
+      "example": "turn on English subtitles",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "passkey",
+      "meaning": "通行密钥",
+      "example": "sign in with a passkey",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "remote",
+      "meaning": "远程的，遥控器",
+      "example": "a remote control",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "set up",
+      "meaning": "设置，建立",
+      "example": "set up a new device",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "settings",
+      "meaning": "设置",
+      "example": "open Settings",
+      "example_cn": "",
+      "tip": ""
+    }
+  ],
+  "旧词卡": [
+    {
+      "word": "act in good faith",
+      "meaning": "出于善意行事",
+      "example": "We acted in good faith.",
+      "example_cn": "",
+      "tip": "包含原卡 in good faith"
+    },
+    {
+      "word": "anterior deltoid",
+      "meaning": "三角肌前束",
+      "example": "the anterior deltoid of the right shoulder",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "confession",
+      "meaning": "坦白，供认",
+      "example": "I have a confession to make.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "deltoids / delts",
+      "meaning": "三角肌",
+      "example": "My delts are sore.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "foil someone's plan",
+      "meaning": "挫败某人的计划",
+      "example": "The rain foiled our plans.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "hit the books",
+      "meaning": "开始用功读书",
+      "example": "Time to hit the books.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "in bad faith",
+      "meaning": "不真诚地，存心欺骗地",
+      "example": "They negotiated in bad faith.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "in good conscience",
+      "meaning": "凭良心，问心无愧地",
+      "example": "I can't agree to that in good conscience.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "lateral deltoid",
+      "meaning": "三角肌中束",
+      "example": "train the lateral deltoid",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "make up with someone",
+      "meaning": "与某人和好",
+      "example": "I made up with my flatmate.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "panting",
+      "meaning": "气喘吁吁",
+      "example": "I was panting after the climb.",
+      "example_cn": "",
+      "tip": "重音在第一音节，PAN-ting"
+    },
+    {
+      "word": "posterior deltoid",
+      "meaning": "三角肌后束",
+      "example": "a posterior deltoid exercise",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "put stock in",
+      "meaning": "相信，看重",
+      "example": "I don't put much stock in rumours.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "reconcile A with B",
+      "meaning": "调和两者，使一致",
+      "example": "How do you reconcile theory with practice?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "reconcile with someone",
+      "meaning": "与某人和解",
+      "example": "She reconciled with her brother.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "roast someone",
+      "meaning": "狠狠吐槽某人",
+      "example": "They roasted me for my haircut.",
+      "example_cn": "",
+      "tip": "熟人间玩笑，也可能冒犯"
+    },
+    {
+      "word": "take something on faith",
+      "meaning": "不经验证就相信",
+      "example": "Don't take it on faith.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "toasted",
+      "meaning": "烤过的，俚语也可指喝醉的",
+      "example": "I'd like a toasted sandwich.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "You're toast!",
+      "meaning": "你完蛋了！",
+      "example": "If they find out, you're toast!",
+      "example_cn": "",
+      "tip": "非正式"
+    }
+  ],
+  "动漫查词": [
+    {
+      "word": "abode",
+      "meaning": "住处，住所",
+      "example": "Welcome to my humble abode.",
+      "example_cn": "",
+      "tip": "文雅或诙谐"
+    },
+    {
+      "word": "absolutely",
+      "meaning": "完全地，当然",
+      "example": "You're absolutely right.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "awful",
+      "meaning": "糟糕的",
+      "example": "I feel awful.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "babble",
+      "meaning": "喋喋不休，含混地说",
+      "example": "He kept babbling about the race.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "beyond the grave",
+      "meaning": "死后，来自阴间",
+      "example": "a voice from beyond the grave",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "blemish",
+      "meaning": "瑕疵，污点",
+      "example": "a small blemish",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Blood Demon Art",
+      "meaning": "血鬼术，作品中的招式名称",
+      "example": "a Blood Demon Art",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "blow your chance",
+      "meaning": "搞砸机会",
+      "example": "I blew my chance to win.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "boar",
+      "meaning": "野猪，公猪",
+      "example": "a wild boar",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "break through",
+      "meaning": "突破，穿过",
+      "example": "break through a wall",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "bring someone down with you",
+      "meaning": "拉某人一起倒霉",
+      "example": "Don't bring me down with you.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Butt out!",
+      "meaning": "少管闲事！",
+      "example": "It's private. Butt out!",
+      "example_cn": "",
+      "tip": "语气冲"
+    },
+    {
+      "word": "cackle",
+      "meaning": "嘎嘎大笑，咯咯叫",
+      "example": "They were cackling with laughter.",
+      "example_cn": "",
+      "tip": "原拼写 cackcling"
+    },
+    {
+      "word": "casualty",
+      "meaning": "伤亡者，受害者",
+      "example": "The report listed three casualties.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "chirp",
+      "meaning": "啁啾，发出短促的叫声",
+      "example": "Birds chirped outside.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "civilian",
+      "meaning": "平民",
+      "example": "protect civilians",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "clang",
+      "meaning": "金属碰撞声",
+      "example": "The gate shut with a clang.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "decapitate",
+      "meaning": "斩首",
+      "example": "The statue was decapitated.",
+      "example_cn": "",
+      "tip": "原拼写 Decaptitate"
+    },
+    {
+      "word": "demon",
+      "meaning": "恶魔，鬼",
+      "example": "fight a demon",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Demon Slayer Corps",
+      "meaning": "鬼杀队",
+      "example": "join the Demon Slayer Corps",
+      "example_cn": "",
+      "tip": "原听写 crops，corps 的单数读音近 core"
+    },
+    {
+      "word": "denounce",
+      "meaning": "公开谴责",
+      "example": "They denounced the decision.",
+      "example_cn": "",
+      "tip": "原拼写 denouced，过去式 denounced"
+    },
+    {
+      "word": "devour",
+      "meaning": "吞食，如饥似渴地读",
+      "example": "I devoured the book.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "disguise",
+      "meaning": "伪装，掩饰",
+      "example": "wear a disguise",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "dragon tamer",
+      "meaning": "驯龙师",
+      "example": "She became a dragon tamer.",
+      "example_cn": "",
+      "tip": "奇幻"
+    },
+    {
+      "word": "either way",
+      "meaning": "不管怎样，两种情况都行",
+      "example": "Either way, I'll be there.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "engulf",
+      "meaning": "吞没，笼罩",
+      "example": "Fog engulfed the town.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "evacuate",
+      "meaning": "疏散，撤离",
+      "example": "evacuate the building",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "filthy",
+      "meaning": "肮脏的，下流的",
+      "example": "My shoes were filthy.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "freak",
+      "meaning": "怪人，狂热爱好者，吓坏",
+      "example": "a fitness freak",
+      "example_cn": "",
+      "tip": "直接称别人 freak 可能冒犯"
+    },
+    {
+      "word": "from the rain and wind",
+      "meaning": "免受风吹雨淋",
+      "example": "shelter from the rain and wind",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "gasp",
+      "meaning": "喘息，倒吸一口气",
+      "example": "I was gasping for breath.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "give a damn",
+      "meaning": "在乎",
+      "example": "I don't give a damn.",
+      "example_cn": "",
+      "tip": "非正式，略粗鲁"
+    },
+    {
+      "word": "give away",
+      "meaning": "送掉，泄露",
+      "example": "Don't give away the ending.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "go berserk",
+      "meaning": "暴怒，失控",
+      "example": "The crowd went berserk.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "godawful",
+      "meaning": "糟透的",
+      "example": "a godawful noise",
+      "example_cn": "",
+      "tip": "非正式"
+    },
+    {
+      "word": "gouge out",
+      "meaning": "挖出，凿出",
+      "example": "gouge out a groove",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Hang on.",
+      "meaning": "等一下，抓紧",
+      "example": "Hang on a second.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "heir",
+      "meaning": "继承人",
+      "example": "He's the heir to the throne.",
+      "example_cn": "",
+      "tip": "故事"
+    },
+    {
+      "word": "I do appreciate that.",
+      "meaning": "我真的很感激，也确实理解",
+      "example": "I do appreciate that you're busy.",
+      "example_cn": "",
+      "tip": "do 加强语气"
+    },
+    {
+      "word": "immeasurable",
+      "meaning": "无法估量的",
+      "example": "immeasurable joy",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "in a row",
+      "meaning": "连续，排成一排",
+      "example": "three wins in a row",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "indecisive",
+      "meaning": "犹豫不决的",
+      "example": "I'm indecisive about food.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "inflict something on / upon",
+      "meaning": "使遭受，施加",
+      "example": "inflict damage on a building",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "irrefutable",
+      "meaning": "无可辩驳的",
+      "example": "irrefutable evidence",
+      "example_cn": "",
+      "tip": "原拼写 Inrefutable"
+    },
+    {
+      "word": "It's no use.",
+      "meaning": "没用的",
+      "example": "It's no use arguing.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "kimono",
+      "meaning": "和服",
+      "example": "a silk kimono",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "lay a hand on",
+      "meaning": "动手伤害某人",
+      "example": "Don't lay a hand on him.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "lenient",
+      "meaning": "宽松的，宽容的",
+      "example": "a lenient teacher",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "lord",
+      "meaning": "领主，大人",
+      "example": "my lord",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "measurable",
+      "meaning": "可测量的",
+      "example": "a measurable change",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "meat shield",
+      "meaning": "肉盾，替别人挡伤害的人",
+      "example": "They used me as a meat shield.",
+      "example_cn": "",
+      "tip": "游戏口语"
+    },
+    {
+      "word": "moron",
+      "meaning": "蠢货",
+      "example": "He called me a moron.",
+      "example_cn": "",
+      "tip": "侮辱性"
+    },
+    {
+      "word": "muffled",
+      "meaning": "声音沉闷不清的",
+      "example": "a muffled voice",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "nuisance",
+      "meaning": "讨厌的人或事",
+      "example": "What a nuisance!",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "odd duck",
+      "meaning": "怪人，古怪的人",
+      "example": "He's an odd duck.",
+      "example_cn": "",
+      "tip": "非正式"
+    },
+    {
+      "word": "old hag",
+      "meaning": "老巫婆，对年长女性的辱称",
+      "example": "He called her an old hag.",
+      "example_cn": "",
+      "tip": "侮辱性强"
+    },
+    {
+      "word": "omen",
+      "meaning": "预兆",
+      "example": "a good omen",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Operation Doppelganger",
+      "meaning": "“分身”行动",
+      "example": "The article discusses Operation Doppelganger.",
+      "example_cn": "",
+      "tip": "特定行动名称，非普通习语；原查询语境需核对"
+    },
+    {
+      "word": "ounce",
+      "meaning": "盎司，少量",
+      "example": "an ounce of courage",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "out of anger",
+      "meaning": "出于愤怒",
+      "example": "I said it out of anger.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "out of strength / stamina",
+      "meaning": "力气或耐力耗尽",
+      "example": "I've run out of strength.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "pawn",
+      "meaning": "棋子；被利用的人",
+      "example": "He was just a pawn in their plan.",
+      "example_cn": "",
+      "tip": "动漫或棋类"
+    },
+    {
+      "word": "pensive",
+      "meaning": "沉思的，忧思的",
+      "example": "pensive music",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "perish",
+      "meaning": "丧生，毁灭",
+      "example": "Many plants perished in the frost.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "pointless",
+      "meaning": "毫无意义的",
+      "example": "It's pointless to argue.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "punk",
+      "meaning": "小混混，朋克青年",
+      "example": "a punk band",
+      "example_cn": "",
+      "tip": "作骂人话时带贬义"
+    },
+    {
+      "word": "ration",
+      "meaning": "配给量，限量供应",
+      "example": "a daily ration of rice",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "ravage",
+      "meaning": "严重破坏",
+      "example": "The storm ravaged the village.",
+      "example_cn": "",
+      "tip": "故事"
+    },
+    {
+      "word": "revolt",
+      "meaning": "反抗，起义，使厌恶",
+      "example": "a revolt against the king",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "rhyme",
+      "meaning": "押韵，韵脚",
+      "example": "Light rhymes with night.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "sake",
+      "meaning": "缘故，利益，也指日本清酒",
+      "example": "for your sake",
+      "example_cn": "",
+      "tip": "清酒读音不同"
+    },
+    {
+      "word": "samurai",
+      "meaning": "日本武士",
+      "example": "a samurai sword",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "sash / obi",
+      "meaning": "腰带／和服宽腰带",
+      "example": "a silk sash",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "savage",
+      "meaning": "凶猛的，猛烈的",
+      "example": "a savage attack",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "scold",
+      "meaning": "责骂",
+      "example": "He scolded me for being late.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "score",
+      "meaning": "配乐，比分，得分",
+      "example": "a film score",
+      "example_cn": "",
+      "tip": "song 通常指单首歌"
+    },
+    {
+      "word": "send someone my way",
+      "meaning": "让某人来找我",
+      "example": "Send her my way.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "seniority",
+      "meaning": "资历，年资",
+      "example": "promotion based on seniority",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "set to head",
+      "meaning": "即将前往，即将领导",
+      "example": "We're set to head home.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "show off",
+      "meaning": "炫耀，卖弄",
+      "example": "She's showing off her new shoes.",
+      "example_cn": "",
+      "tip": "动词分开写"
+    },
+    {
+      "word": "show-off",
+      "meaning": "爱炫耀的人",
+      "example": "He's such a show-off.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "sickle",
+      "meaning": "镰刀",
+      "example": "a curved sickle",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "slaughter",
+      "meaning": "屠杀，大败",
+      "example": "a scene of slaughter",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "slayer",
+      "meaning": "斩杀者",
+      "example": "a dragon slayer",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "sleigh",
+      "meaning": "雪橇",
+      "example": "a horse-drawn sleigh",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "snarl",
+      "meaning": "龇牙低吼，怒吼",
+      "example": "The dog was snarling.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "spanking",
+      "meaning": "打屁股",
+      "example": "a spanking",
+      "example_cn": "",
+      "tip": "a spanking new bike 中表示崭新的"
+    },
+    {
+      "word": "spare",
+      "meaning": "饶过，抽出，多余的",
+      "example": "Can you spare a minute?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "squawk",
+      "meaning": "发出尖厉叫声",
+      "example": "The parrot squawked.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Striking Tide",
+      "meaning": "击打的潮水，招式名",
+      "example": "a technique called Striking Tide",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "summon",
+      "meaning": "召唤",
+      "example": "The wizard summoned a dragon.",
+      "example_cn": "",
+      "tip": "奇幻"
+    },
+    {
+      "word": "tag along",
+      "meaning": "跟着一起去",
+      "example": "Can I tag along?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "take a bite",
+      "meaning": "咬一口",
+      "example": "Take a bite of this apple.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "take a toll on",
+      "meaning": "对……造成损耗或伤害",
+      "example": "Late nights took a toll on me.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "the stench of",
+      "meaning": "……的恶臭",
+      "example": "the stench of smoke",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "throb",
+      "meaning": "抽痛，有节奏地跳动",
+      "example": "My head was throbbing.",
+      "example_cn": "",
+      "tip": "原拼写 thrub"
+    },
+    {
+      "word": "torture training",
+      "meaning": "折磨式训练",
+      "example": "They called it torture training.",
+      "example_cn": "",
+      "tip": "原听写 toeture training，可能是 torture training，需字幕确认"
+    },
+    {
+      "word": "trill",
+      "meaning": "颤音，发出颤音",
+      "example": "a bird's trill",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "tuberculosis / TB",
+      "meaning": "结核病",
+      "example": "a test for tuberculosis",
+      "example_cn": "",
+      "tip": "原拼写 tucoberlosis"
+    },
+    {
+      "word": "up a storm",
+      "meaning": "起劲地，猛烈地",
+      "example": "They were cooking up a storm.",
+      "example_cn": "",
+      "tip": "来自 aching up a storm，原句需结合上下文"
+    },
+    {
+      "word": "Upper Rank Six",
+      "meaning": "上弦之陆，作品中的称号",
+      "example": "the title Upper Rank Six",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "utterly",
+      "meaning": "完全地，彻底地",
+      "example": "utterly exhausted",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "vengeance",
+      "meaning": "复仇",
+      "example": "seek vengeance",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "vermin",
+      "meaning": "害兽，害虫",
+      "example": "keep vermin out",
+      "example_cn": "",
+      "tip": "用于人有侮辱性"
+    },
+    {
+      "word": "Water Surface Slash",
+      "meaning": "水面斩击，招式名",
+      "example": "a move called Water Surface Slash",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "What's the point of…?",
+      "meaning": "……有什么意义？",
+      "example": "What's the point of showing off?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "whine about",
+      "meaning": "抱怨，发牢骚",
+      "example": "Stop whining about it.",
+      "example_cn": "",
+      "tip": "原拼写 Whin about"
+    },
+    {
+      "word": "withered leaf",
+      "meaning": "枯叶",
+      "example": "a single withered leaf",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "yelp",
+      "meaning": "短促尖叫",
+      "example": "He let out a yelp.",
+      "example_cn": "",
+      "tip": ""
+    }
+  ],
+  "影视口语": [
+    {
+      "word": "bash someone's head in",
+      "meaning": "猛击某人的头",
+      "example": "He threatened to bash my head in.",
+      "example_cn": "",
+      "tip": "暴力威胁用语，仅建议听懂"
+    },
+    {
+      "word": "cakewalk",
+      "meaning": "轻而易举的事",
+      "example": "The exam was no cakewalk.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "can't hold a candle to",
+      "meaning": "远比不上",
+      "example": "This can't hold a candle to yours.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "clique",
+      "meaning": "排外的小圈子",
+      "example": "a school clique",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "fawn over",
+      "meaning": "过分奉承，讨好",
+      "example": "They fawned over the actor.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "get under someone's skin",
+      "meaning": "让某人烦躁，挥之不去",
+      "example": "His remarks got under my skin.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "get your shit together",
+      "meaning": "振作起来，把事情理顺",
+      "example": "I need to get my shit together.",
+      "example_cn": "",
+      "tip": "粗俗，委婉说 get it together"
+    },
+    {
+      "word": "goon squad",
+      "meaning": "一伙打手，一帮混混",
+      "example": "He arrived with his goon squad.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "hack it",
+      "meaning": "应付得来",
+      "example": "I'm not sure I can hack it.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "heads-up",
+      "meaning": "事先提醒",
+      "example": "Thanks for the heads-up.",
+      "example_cn": "",
+      "tip": "Heads up! 也表示当心"
+    },
+    {
+      "word": "hold off on",
+      "meaning": "暂缓做某事",
+      "example": "Let's hold off on booking.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "It's all gravy.",
+      "meaning": "一切都好，没事",
+      "example": "Relax, it's all gravy.",
+      "example_cn": "",
+      "tip": "美式俚语"
+    },
+    {
+      "word": "leave someone hanging",
+      "meaning": "让人干等，不给答复",
+      "example": "Don't leave me hanging.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "loiter",
+      "meaning": "闲逛，逗留",
+      "example": "a no-loitering sign",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "lost cause",
+      "meaning": "没希望的人或事",
+      "example": "It isn't a lost cause yet.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "right in the head",
+      "meaning": "神志正常",
+      "example": "Is he right in the head?",
+      "example_cn": "",
+      "tip": "质疑别人时不礼貌"
+    },
+    {
+      "word": "right up my alley",
+      "meaning": "正合我意",
+      "example": "Robotics is right up my alley.",
+      "example_cn": "",
+      "tip": "英式也常说 right up my street"
+    },
+    {
+      "word": "Shots fired!",
+      "meaning": "开怼了！",
+      "example": "Ouch, shots fired!",
+      "example_cn": "",
+      "tip": "口语玩笑，也有字面义"
+    },
+    {
+      "word": "That was close!",
+      "meaning": "好险！",
+      "example": "We just made it. That was close!",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "the shoe is on the other foot",
+      "meaning": "情况反过来了",
+      "example": "Now the shoe is on the other foot.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "turn-off",
+      "meaning": "让人失去兴趣的事",
+      "example": "Rudeness is a turn-off.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "bags in hand",
+      "meaning": "手里提着行李",
+      "example": "He arrived, bags in hand.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "boarding school",
+      "meaning": "寄宿学校",
+      "example": "go to boarding school",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Can I borrow you for a second?",
+      "meaning": "能占用你一点时间吗？",
+      "example": "Can I borrow you for a second, Sam?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "check out",
+      "meaning": "看看，查看，退房",
+      "example": "Check out this circuit.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "clash with",
+      "meaning": "与……冲突，不搭",
+      "example": "The lab clashes with my tutorial.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "come by",
+      "meaning": "顺路来，获得",
+      "example": "Come by after class.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "fresh air",
+      "meaning": "新鲜空气",
+      "example": "Let's get some fresh air.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "it girl",
+      "meaning": "时尚焦点人物，人气女孩",
+      "example": "the new it girl",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "keep that in mind",
+      "meaning": "记住这一点",
+      "example": "I'll keep that in mind.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "mysteriously",
+      "meaning": "神秘地，莫名地",
+      "example": "It mysteriously disappeared.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "properly fitted",
+      "meaning": "尺寸合适的，安装妥当的",
+      "example": "properly fitted shoes",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "quote",
+      "meaning": "引用，引语，报价",
+      "example": "Can I quote you?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "see for yourself",
+      "meaning": "自己亲眼看看",
+      "example": "Come and see for yourself.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "set a place for someone",
+      "meaning": "为某人摆好一套餐具",
+      "example": "Set a place for Ben.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "source",
+      "meaning": "消息来源，来源",
+      "example": "a reliable source",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "speak highly of",
+      "meaning": "高度评价",
+      "example": "My tutor speaks highly of you.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "spotted",
+      "meaning": "被发现，被目击",
+      "example": "She was spotted at the station.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "starving",
+      "meaning": "饿坏了",
+      "example": "I'm starving. What's for dinner?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "take a time-out",
+      "meaning": "暂停一下，休息一下",
+      "example": "Let's take a time-out.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "the love of someone's life",
+      "meaning": "某人一生的挚爱",
+      "example": "She's the love of his life.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Upper East Siders",
+      "meaning": "纽约上东区居民",
+      "example": "a group of Upper East Siders",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "academy",
+      "meaning": "学院，学校",
+      "example": "a sports academy",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "affectionate",
+      "meaning": "亲昵的，充满关爱的",
+      "example": "an affectionate hug",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "affirmation",
+      "meaning": "肯定，认可",
+      "example": "words of affirmation",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "ambient",
+      "meaning": "周围环境的",
+      "example": "ambient sounds",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "anything of the sort",
+      "meaning": "类似的事",
+      "example": "I never said anything of the sort.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "appealing",
+      "meaning": "有吸引力的",
+      "example": "That sounds appealing.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "appointed",
+      "meaning": "被任命的，指定的",
+      "example": "She was appointed captain.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "arm-wrestling",
+      "meaning": "掰手腕",
+      "example": "an arm-wrestling match",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "arsenal",
+      "meaning": "武器库，储备的手段",
+      "example": "an arsenal of tricks",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "assembly",
+      "meaning": "集会，装配",
+      "example": "a school assembly",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "back someone / something up",
+      "meaning": "支持某人，佐证，备份",
+      "example": "Can you back that up with evidence?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "bashful",
+      "meaning": "害羞的",
+      "example": "a bashful smile",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "be caught red-handed",
+      "meaning": "当场被抓个正着",
+      "example": "I was caught red-handed.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "be glued to",
+      "meaning": "目不转睛地盯着",
+      "example": "He's glued to his phone.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "be in someone's shoes",
+      "meaning": "处于某人的境地",
+      "example": "What would you do in my shoes?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "be in the mood for",
+      "meaning": "有心情做，想要",
+      "example": "I'm in the mood for a walk.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "behold",
+      "meaning": "看哪，瞧",
+      "example": "Behold the result!",
+      "example_cn": "",
+      "tip": "文雅或故作夸张"
+    },
+    {
+      "word": "benefit",
+      "meaning": "好处，受益",
+      "example": "benefit from feedback",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "betrayal",
+      "meaning": "背叛",
+      "example": "a sense of betrayal",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "borrow",
+      "meaning": "借入",
+      "example": "Can I borrow your pen?",
+      "example_cn": "",
+      "tip": "lend 是借出"
+    },
+    {
+      "word": "caress",
+      "meaning": "轻抚",
+      "example": "a gentle caress",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "catch a glimpse of",
+      "meaning": "瞥见",
+      "example": "I caught a glimpse of the finish line.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Catch-22",
+      "meaning": "相互矛盾的困境，死循环",
+      "example": "You need experience to get experience. It's a Catch-22.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "cheerleader",
+      "meaning": "啦啦队员，热情支持者",
+      "example": "She's my biggest cheerleader.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "classic",
+      "meaning": "经典的，典型的",
+      "example": "Classic Tom. He's forgotten again.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "compassionate",
+      "meaning": "有同情心的",
+      "example": "a compassionate friend",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "confide in",
+      "meaning": "向……吐露心事",
+      "example": "I can confide in her.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "couldn't care less",
+      "meaning": "一点都不在乎",
+      "example": "I couldn't care less about the gossip.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "crude",
+      "meaning": "粗俗的，粗糙的",
+      "example": "a crude joke",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "crystal clear",
+      "meaning": "再清楚不过的",
+      "example": "The instructions were crystal clear.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "devastating",
+      "meaning": "毁灭性的，令人极度难过的",
+      "example": "devastating news",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "disgraced",
+      "meaning": "名誉扫地的",
+      "example": "a disgraced official",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "dispose of",
+      "meaning": "处理掉，丢弃",
+      "example": "dispose of old batteries",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "draw the line at",
+      "meaning": "把……作为底线",
+      "example": "I draw the line at cheating.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "eccentric",
+      "meaning": "古怪的，异乎寻常的",
+      "example": "an eccentric inventor",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "ecstatic",
+      "meaning": "欣喜若狂的",
+      "example": "I was ecstatic about my result.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "elite",
+      "meaning": "精英，顶尖的",
+      "example": "an elite athlete",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "every spare second",
+      "meaning": "每一秒空闲时间",
+      "example": "He spends every spare second reading.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "expel",
+      "meaning": "开除，驱逐",
+      "example": "expel a student",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "fiction",
+      "meaning": "小说，虚构的事",
+      "example": "separate fact from fiction",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "for hours on end",
+      "meaning": "连续好几个小时",
+      "example": "We talked for hours on end.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "fragile",
+      "meaning": "易碎的，脆弱的",
+      "example": "a fragile friendship",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "frantic",
+      "meaning": "慌乱的，疯狂忙碌的",
+      "example": "a frantic search",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "get ahead of yourself",
+      "meaning": "想得太远，操之过急",
+      "example": "Let's not get ahead of ourselves.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Go ahead.",
+      "meaning": "请吧，继续吧",
+      "example": "Can I sit here? Go ahead.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "go out of your way to",
+      "meaning": "特意费心去做",
+      "example": "She went out of her way to help.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "go viral",
+      "meaning": "迅速走红，疯传",
+      "example": "The clip went viral.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "grabby",
+      "meaning": "爱乱碰的，贪心的",
+      "example": "Don't get grabby.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "hashtag",
+      "meaning": "话题标签",
+      "example": "Add a hashtag.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "have second thoughts",
+      "meaning": "犹豫，开始改变主意",
+      "example": "I'm having second thoughts.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "have something to prove",
+      "meaning": "想证明自己的本事",
+      "example": "He runs like he has something to prove.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "have the upper hand",
+      "meaning": "占上风",
+      "example": "She has the upper hand.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "head over heels in love",
+      "meaning": "爱得神魂颠倒",
+      "example": "He's head over heels in love.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "heartthrob",
+      "meaning": "万人迷",
+      "example": "a teenage heartthrob",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "heathen",
+      "meaning": "异教徒，没教养的人",
+      "example": "They called him a heathen.",
+      "example_cn": "",
+      "tip": "可含贬义"
+    },
+    {
+      "word": "heroine",
+      "meaning": "女主角，女英雄",
+      "example": "the heroine of the story",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Hold it right there!",
+      "meaning": "站住，先打住！",
+      "example": "Hold it right there! Where's your pass?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "How should I put this?",
+      "meaning": "我该怎么说呢？",
+      "example": "How should I put this? It's complicated.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "hubby",
+      "meaning": "老公",
+      "example": "her hubby",
+      "example_cn": "",
+      "tip": "非正式"
+    },
+    {
+      "word": "humbling",
+      "meaning": "让人意识到自身不足的",
+      "example": "It was a humbling experience.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "improved",
+      "meaning": "有进步的，改良的",
+      "example": "an improved design",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "in a big way",
+      "meaning": "很大程度上，非常明显地",
+      "example": "It helped in a big way.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "in a pinch",
+      "meaning": "在紧要关头，必要时",
+      "example": "A mug will do in a pinch.",
+      "example_cn": "",
+      "tip": "英国也说 at a pinch"
+    },
+    {
+      "word": "in someone's best interest",
+      "meaning": "对某人最有利",
+      "example": "It's in your best interest to rest.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "inside voice",
+      "meaning": "在室内说话的轻声",
+      "example": "Use your inside voice.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "invalidate",
+      "meaning": "使无效，否定",
+      "example": "invalidate the results",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Is that right?",
+      "meaning": "真的吗？是这样吗？",
+      "example": "Oh, is that right?",
+      "example_cn": "",
+      "tip": "语调可表达怀疑"
+    },
+    {
+      "word": "It's no biggie.",
+      "meaning": "没什么大不了的",
+      "example": "Don't worry. It's no biggie.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "jump to conclusions",
+      "meaning": "贸然下结论",
+      "example": "Don't jump to conclusions.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "keep something in check",
+      "meaning": "抑制，控制住",
+      "example": "Keep your temper in check.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "keep something straight",
+      "meaning": "把……理清楚，不弄混",
+      "example": "I can't keep the dates straight.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "knockout",
+      "meaning": "击倒，淘汰赛，极有魅力的人",
+      "example": "a knockout round",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "leave someone on read",
+      "meaning": "已读不回",
+      "example": "He left me on read.",
+      "example_cn": "",
+      "tip": "这里 read 读作 red"
+    },
+    {
+      "word": "let off steam",
+      "meaning": "发泄情绪，释放压力",
+      "example": "I run to let off steam.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "let things play out",
+      "meaning": "让事情自然发展",
+      "example": "Let's let things play out.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "lust",
+      "meaning": "强烈欲望，性欲",
+      "example": "a lust for power",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "merciless",
+      "meaning": "毫不留情的",
+      "example": "merciless criticism",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "meritocracy",
+      "meaning": "任人唯贤的制度，精英选拔制",
+      "example": "an ideal meritocracy",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "might as well have",
+      "meaning": "跟做了……也差不多",
+      "example": "You didn't say it, but you might as well have.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "mishap",
+      "meaning": "小意外，小事故",
+      "example": "a minor mishap",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "miss the mark",
+      "meaning": "没有达到预期，没说到点上",
+      "example": "The joke missed the mark.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "mortifying",
+      "meaning": "令人尴尬至极的",
+      "example": "That was mortifying.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "nail-biter",
+      "meaning": "让人紧张到最后的比赛或事件",
+      "example": "The final was a nail-biter.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "naive / naïve",
+      "meaning": "天真的，缺乏经验的",
+      "example": "I was a bit naive.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "no-nonsense",
+      "meaning": "务实干脆的",
+      "example": "a no-nonsense approach",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "none the wiser",
+      "meaning": "依然没弄明白",
+      "example": "I read it twice and I'm none the wiser.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "normie",
+      "meaning": "普通人，圈外人",
+      "example": "a joke about normies",
+      "example_cn": "",
+      "tip": "网络俚语，可能带贬义"
+    },
+    {
+      "word": "not that it matters",
+      "meaning": "不过也无所谓",
+      "example": "He's late, not that it matters.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "of your own free will",
+      "meaning": "出于自愿",
+      "example": "I joined of my own free will.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "oppose",
+      "meaning": "反对",
+      "example": "I oppose the plan.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "out of character",
+      "meaning": "不像某人平时的作风",
+      "example": "That was out of character for her.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "overstep your bounds",
+      "meaning": "越界，超越本分",
+      "example": "Have I overstepped my bounds?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "pale in comparison",
+      "meaning": "相形见绌",
+      "example": "My efforts pale in comparison.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "pecs",
+      "meaning": "胸肌",
+      "example": "train your pecs",
+      "example_cn": "",
+      "tip": "pectorals 的简称"
+    },
+    {
+      "word": "perception",
+      "meaning": "看法，感知",
+      "example": "public perception",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "persevere",
+      "meaning": "坚持不懈",
+      "example": "She perseveres despite setbacks.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "persist",
+      "meaning": "坚持，持续存在",
+      "example": "The problem persists.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "plug something in",
+      "meaning": "插好插头，接通电源",
+      "example": "Are your headphones plugged in?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "precious gift",
+      "meaning": "珍贵的礼物",
+      "example": "Time is a precious gift.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "quitter",
+      "meaning": "轻言放弃的人",
+      "example": "I'm no quitter.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "racket",
+      "meaning": "吵闹声，球拍",
+      "example": "What's all that racket?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "rampant",
+      "meaning": "猖獗的，泛滥的",
+      "example": "Rumours ran rampant.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "rejection",
+      "meaning": "拒绝，被拒绝",
+      "example": "fear of rejection",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "resign",
+      "meaning": "辞职，辞去职务",
+      "example": "She resigned as president.",
+      "example_cn": "",
+      "tip": "resign yourself to sth 指无奈接受"
+    },
+    {
+      "word": "ripped",
+      "meaning": "肌肉线条分明的，撕破的",
+      "example": "He looks ripped.",
+      "example_cn": "",
+      "tip": "非正式"
+    },
+    {
+      "word": "ritual",
+      "meaning": "仪式，固定习惯",
+      "example": "my morning ritual",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "rotten apple",
+      "meaning": "害群之马，烂苹果",
+      "example": "one rotten apple",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "say what you want",
+      "meaning": "随你怎么说",
+      "example": "Say what you want, I liked it.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "scatterbrained",
+      "meaning": "丢三落四的",
+      "example": "I'm so scatterbrained today.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "scratchy",
+      "meaning": "刺痒的，沙哑刺耳的",
+      "example": "a scratchy jumper",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "selfless",
+      "meaning": "无私的",
+      "example": "a selfless act",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "sentiment",
+      "meaning": "感想，情绪，观点",
+      "example": "I share that sentiment.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "set yourself up for",
+      "meaning": "让自己陷入某种局面",
+      "example": "You're setting yourself up for disappointment.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "severe",
+      "meaning": "严厉的，严重的",
+      "example": "a severe penalty",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "shoulder",
+      "meaning": "肩膀，承担",
+      "example": "shoulder the blame",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "sicko",
+      "meaning": "变态，令人厌恶的人",
+      "example": "He called me a sicko.",
+      "example_cn": "",
+      "tip": "侮辱性"
+    },
+    {
+      "word": "sin",
+      "meaning": "罪，罪过",
+      "example": "confess one's sins",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "slogan",
+      "meaning": "口号，标语",
+      "example": "a catchy slogan",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "snap back at someone",
+      "meaning": "厉声回嘴",
+      "example": "She snapped back at me.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "snug",
+      "meaning": "贴身的，温暖舒适的",
+      "example": "a snug fit",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "soothing",
+      "meaning": "舒缓的",
+      "example": "a soothing voice",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "speak your mind",
+      "meaning": "直抒己见",
+      "example": "Don't be afraid to speak your mind.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "stand a chance",
+      "meaning": "有希望，有胜算",
+      "example": "Do we stand a chance?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "steer clear of",
+      "meaning": "避开，远离",
+      "example": "Steer clear of that road.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "strive",
+      "meaning": "努力，力争",
+      "example": "He strives to improve.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "sullied",
+      "meaning": "被玷污的",
+      "example": "a sullied reputation",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "swift",
+      "meaning": "迅速的",
+      "example": "a swift reply",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "swing for the fences",
+      "meaning": "放手一搏，力争大胜",
+      "example": "We decided to swing for the fences.",
+      "example_cn": "",
+      "tip": "美式棒球比喻"
+    },
+    {
+      "word": "tactless",
+      "meaning": "说话欠考虑的",
+      "example": "a tactless remark",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "take a hint",
+      "meaning": "听懂暗示，识趣",
+      "example": "He can't take a hint.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "take a page from someone's book",
+      "meaning": "学习某人的做法",
+      "example": "Take a page from her book.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "tenacious",
+      "meaning": "坚韧不拔的",
+      "example": "a tenacious runner",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "the jig is up",
+      "meaning": "事情败露了",
+      "example": "They know. The jig is up.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "the point of no return",
+      "meaning": "无法回头的地步",
+      "example": "We've passed the point of no return.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "therapeutic",
+      "meaning": "有疗愈作用的",
+      "example": "I find cooking therapeutic.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "There you go again.",
+      "meaning": "你又来了",
+      "example": "There you go again, worrying about marks.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "This is news to you?",
+      "meaning": "你才知道吗？",
+      "example": "Wait, this is news to you?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "tough it out",
+      "meaning": "咬牙挺过去",
+      "example": "We had to tough it out.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "transform",
+      "meaning": "使转变",
+      "example": "transform an idea into reality",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "tune out",
+      "meaning": "不再听，屏蔽",
+      "example": "I tuned out the noise.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "turn a blind eye to",
+      "meaning": "对……视而不见",
+      "example": "They turned a blind eye to it.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "uniform",
+      "meaning": "制服，统一的",
+      "example": "a school uniform",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "vibe to something",
+      "meaning": "跟着音乐享受节奏",
+      "example": "She's vibing to the beat.",
+      "example_cn": "",
+      "tip": "俚语"
+    },
+    {
+      "word": "vitality",
+      "meaning": "活力，生机",
+      "example": "full of vitality",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "vividly",
+      "meaning": "生动地，清晰地",
+      "example": "I remember it vividly.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Who am I to criticise?",
+      "meaning": "我有什么资格批评呢？",
+      "example": "Who am I to criticise his choice?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Yep, sure did.",
+      "meaning": "对，确实做了",
+      "example": "Did you pass? Yep, sure did.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "you lucky ducky",
+      "meaning": "你这个幸运儿",
+      "example": "You won? You lucky ducky!",
+      "example_cn": "",
+      "tip": "俏皮说法"
+    },
+    {
+      "word": "You were saying?",
+      "meaning": "你刚才说到哪了？",
+      "example": "Sorry, you were saying?",
+      "example_cn": "",
+      "tip": "也可用于反讽"
+    },
+    {
+      "word": "Yuck!",
+      "meaning": "呸，真恶心！",
+      "example": "Yuck! What's that smell?",
+      "example_cn": "",
+      "tip": ""
+    }
+  ],
+  "影视词汇": [
+    {
+      "word": "a millstone around your neck",
+      "meaning": "沉重而持续的负担",
+      "example": "The debt was a millstone around his neck.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "abide",
+      "meaning": "忍受，遵守",
+      "example": "abide by the rules",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "accost",
+      "meaning": "突然上前搭话或纠缠",
+      "example": "A stranger accosted me.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "acrobatics",
+      "meaning": "杂技，特技动作",
+      "example": "a display of acrobatics",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "adroit",
+      "meaning": "灵巧的，机敏的",
+      "example": "an adroit reply",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "animate",
+      "meaning": "使有生命，使活跃",
+      "example": "Curiosity animated the debate.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "assailant",
+      "meaning": "袭击者",
+      "example": "identify the assailant",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "balk / baulk",
+      "meaning": "畏缩，犹豫，不愿接受",
+      "example": "balk at the price",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "balm",
+      "meaning": "舒缓膏，慰藉",
+      "example": "lip balm",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "bauble",
+      "meaning": "廉价饰物，圣诞装饰球",
+      "example": "a shiny bauble",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "beleaguered",
+      "meaning": "饱受困扰的，被围困的",
+      "example": "a beleaguered team",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "blow something out of proportion",
+      "meaning": "小题大做",
+      "example": "Don't blow it out of proportion.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "bunk",
+      "meaning": "铺位，胡说",
+      "example": "the top bunk",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "carnivorous",
+      "meaning": "食肉的",
+      "example": "a carnivorous animal",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "carry the day",
+      "meaning": "获胜，取得成功",
+      "example": "Her argument carried the day.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "come to terms with",
+      "meaning": "逐渐接受，学会面对",
+      "example": "come to terms with defeat",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "come what may",
+      "meaning": "不管发生什么",
+      "example": "I'll be there, come what may.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "compel",
+      "meaning": "迫使",
+      "example": "I felt compelled to reply.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "constellation",
+      "meaning": "星座，星群",
+      "example": "a familiar constellation",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "cougar",
+      "meaning": "美洲狮",
+      "example": "a wild cougar",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "courtesy",
+      "meaning": "礼貌，好意",
+      "example": "a courtesy call",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "devolve",
+      "meaning": "移交权力，逐渐演变",
+      "example": "devolve power to local councils",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "digestive",
+      "meaning": "消化的，消化饼干",
+      "example": "the digestive system",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "dignity",
+      "meaning": "尊严，体面",
+      "example": "keep your dignity",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "digress",
+      "meaning": "离题，扯远",
+      "example": "But I digress.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "ding, ding, ding",
+      "meaning": "叮叮叮，答对啦",
+      "example": "Ding, ding, ding! You got it.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "do right by",
+      "meaning": "善待，公平对待",
+      "example": "I want to do right by my friends.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "drive someone nuts",
+      "meaning": "把某人逼疯",
+      "example": "That noise drives me nuts.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "dusk",
+      "meaning": "黄昏",
+      "example": "at dusk",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "egress",
+      "meaning": "出口，离开",
+      "example": "a means of egress",
+      "example_cn": "",
+      "tip": "正式"
+    },
+    {
+      "word": "eke out a living",
+      "meaning": "勉强维持生计",
+      "example": "eke out a living by fishing",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "endeavour",
+      "meaning": "努力，尝试",
+      "example": "a scientific endeavour",
+      "example_cn": "",
+      "tip": "美式 endeavor"
+    },
+    {
+      "word": "enshrine",
+      "meaning": "把……奉为神圣，写入法律",
+      "example": "rights enshrined in law",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "flexibility",
+      "meaning": "灵活性，柔韧性",
+      "example": "improve flexibility",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "forfeit",
+      "meaning": "丧失，被罚没，弃权",
+      "example": "forfeit a deposit",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "fortune",
+      "meaning": "运气，财富",
+      "example": "a stroke of good fortune",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "fount",
+      "meaning": "源泉",
+      "example": "a fount of knowledge",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "gastrolith",
+      "meaning": "胃石",
+      "example": "a fossilised gastrolith",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "gaudy",
+      "meaning": "俗艳的",
+      "example": "a gaudy jacket",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "give way",
+      "meaning": "让路，支撑不住",
+      "example": "Give way to traffic on the right.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "henceforth",
+      "meaning": "从今以后",
+      "example": "Henceforth, the rule applies to all.",
+      "example_cn": "",
+      "tip": "正式"
+    },
+    {
+      "word": "hideous",
+      "meaning": "丑陋的，骇人的",
+      "example": "a hideous noise",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "hone",
+      "meaning": "磨炼，提高",
+      "example": "hone your skills",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "hubris",
+      "meaning": "狂妄自大",
+      "example": "an act of hubris",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "humble",
+      "meaning": "谦逊的，出身普通的",
+      "example": "humble beginnings",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "hydration",
+      "meaning": "补水，水分补充",
+      "example": "a hydration pack",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "impatient",
+      "meaning": "不耐烦的，迫不及待的",
+      "example": "impatient to start",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "in cahoots with",
+      "meaning": "与……串通",
+      "example": "He's in cahoots with them.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "in equal measure",
+      "meaning": "同等程度地",
+      "example": "excited and nervous in equal measure",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "in thrall to",
+      "meaning": "受……支配，被迷住",
+      "example": "in thrall to fear",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "inkling",
+      "meaning": "模糊的感觉，些许了解",
+      "example": "I had no inkling of the plan.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "insensate",
+      "meaning": "失去知觉的，麻木的",
+      "example": "insensate with shock",
+      "example_cn": "",
+      "tip": "书面"
+    },
+    {
+      "word": "jockey",
+      "meaning": "赛马骑师，争抢位置",
+      "example": "jockey for position",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "just say the word",
+      "meaning": "只管开口",
+      "example": "If you need help, just say the word.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "keep it together",
+      "meaning": "稳住，别崩溃",
+      "example": "I tried to keep it together.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "keep your eyes peeled",
+      "meaning": "睁大眼睛留意",
+      "example": "Keep your eyes peeled for signs.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "leech",
+      "meaning": "水蛭，吸别人血的人",
+      "example": "He's a leech.",
+      "example_cn": "",
+      "tip": "比喻占便宜的人，贬义"
+    },
+    {
+      "word": "lure",
+      "meaning": "引诱，诱惑",
+      "example": "the lure of victory",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "meander",
+      "meaning": "蜿蜒，漫步",
+      "example": "The river meanders through town.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "mete out",
+      "meaning": "给予，施加惩罚",
+      "example": "mete out justice",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "mind-boggling",
+      "meaning": "令人难以置信的",
+      "example": "a mind-boggling number",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "minion",
+      "meaning": "手下，喽啰",
+      "example": "the villain's minions",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "misfortune",
+      "meaning": "不幸，厄运",
+      "example": "a run of misfortune",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "nay",
+      "meaning": "不，甚至可以说",
+      "example": "difficult, nay, impossible",
+      "example_cn": "",
+      "tip": "古风或修辞"
+    },
+    {
+      "word": "nonetheless",
+      "meaning": "尽管如此",
+      "example": "It was tough. Nonetheless, we finished.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "peerless",
+      "meaning": "无与伦比的",
+      "example": "a peerless rider",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "philistine",
+      "meaning": "不懂艺术或文化的人",
+      "example": "He called me a philistine.",
+      "example_cn": "",
+      "tip": "贬义"
+    },
+    {
+      "word": "plateau",
+      "meaning": "高原，停滞期",
+      "example": "My progress has plateaued.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "plebeian",
+      "meaning": "平民的，粗俗的",
+      "example": "a plebeian background",
+      "example_cn": "",
+      "tip": "历史或贬义"
+    },
+    {
+      "word": "prerogative",
+      "meaning": "特权，自行决定的权利",
+      "example": "That's your prerogative.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "press charges",
+      "meaning": "要求提出刑事指控",
+      "example": "He decided to press charges.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "pull the wool over someone's eyes",
+      "meaning": "蒙骗某人",
+      "example": "You can't pull the wool over my eyes.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "rankle",
+      "meaning": "使人耿耿于怀",
+      "example": "That remark still rankles.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "rattlesnake",
+      "meaning": "响尾蛇",
+      "example": "a rattlesnake's tail",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "receipt",
+      "meaning": "收据，收到",
+      "example": "Can I have a receipt?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "rise and shine",
+      "meaning": "起床啦，起来精神点",
+      "example": "Rise and shine! It's seven.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "rough it",
+      "meaning": "将就，过简陋的生活",
+      "example": "We roughed it in a tent.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "scab",
+      "meaning": "痂",
+      "example": "a scab on my knee",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "sign up for",
+      "meaning": "报名参加",
+      "example": "sign up for a race",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "skulk",
+      "meaning": "鬼鬼祟祟地活动",
+      "example": "skulk in the shadows",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "slither",
+      "meaning": "滑行，蜿蜒爬行",
+      "example": "The snake slithered away.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "solemn",
+      "meaning": "庄严的，严肃的",
+      "example": "a solemn promise",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "solemnity",
+      "meaning": "庄严，严肃",
+      "example": "the solemnity of the occasion",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "splendidly",
+      "meaning": "非常好地",
+      "example": "It went splendidly.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "spook",
+      "meaning": "惊吓，使受惊",
+      "example": "The noise spooked the horse.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "steed",
+      "meaning": "坐骑，骏马",
+      "example": "a trusty steed",
+      "example_cn": "",
+      "tip": "文学用语"
+    },
+    {
+      "word": "stove",
+      "meaning": "炉子，灶",
+      "example": "a camping stove",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "straitjacket",
+      "meaning": "约束衣，束缚",
+      "example": "a bureaucratic straitjacket",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "succour",
+      "meaning": "救助，援助",
+      "example": "give succour to those in need",
+      "example_cn": "",
+      "tip": "英式书面语"
+    },
+    {
+      "word": "swap out",
+      "meaning": "替换",
+      "example": "swap out a faulty part",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "tamper with",
+      "meaning": "擅自摆弄，篡改",
+      "example": "Don't tamper with the controls.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "tetanus",
+      "meaning": "破伤风",
+      "example": "a tetanus jab",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "triumph",
+      "meaning": "胜利，大获成功",
+      "example": "a personal triumph",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "tête-à-tête",
+      "meaning": "两人私下交谈",
+      "example": "a quiet tête-à-tête",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "unfold",
+      "meaning": "展开，逐渐显现",
+      "example": "watch the race unfold",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "unnerved",
+      "meaning": "心慌的，不安的",
+      "example": "I was unnerved by the silence.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "vie",
+      "meaning": "激烈竞争",
+      "example": "vie for first place",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "vow",
+      "meaning": "誓言，发誓",
+      "example": "make a vow",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "wicked",
+      "meaning": "邪恶的，俚语也指很棒的",
+      "example": "That was wicked!",
+      "example_cn": "",
+      "tip": "英式口语可作褒义"
+    },
+    {
+      "word": "wordplay",
+      "meaning": "文字游戏，双关",
+      "example": "clever wordplay",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "wouldn't put it past someone",
+      "meaning": "相信某人干得出这种事",
+      "example": "I wouldn't put it past him.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "wriggle",
+      "meaning": "扭动，扭来扭去",
+      "example": "wriggle out of a tight space",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "yokel",
+      "meaning": "乡巴佬",
+      "example": "a local yokel",
+      "example_cn": "",
+      "tip": "贬义"
+    },
+    {
+      "word": "you know the drill",
+      "meaning": "老规矩，你懂流程的",
+      "example": "You know the drill. Shoes off.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "yup / yep",
+      "meaning": "嗯，对",
+      "example": "Yup, that's mine.",
+      "example_cn": "",
+      "tip": ""
+    }
+  ],
+  "新闻与观点": [
+    {
+      "word": "backfire",
+      "meaning": "事与愿违，适得其反",
+      "example": "The plan backfired.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "ballistic missile",
+      "meaning": "弹道导弹",
+      "example": "a report about ballistic missiles",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "be against",
+      "meaning": "反对",
+      "example": "I'm against the proposal.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "be embroiled in",
+      "meaning": "卷入纠纷或争议",
+      "example": "be embroiled in a dispute",
+      "example_cn": "",
+      "tip": "动词搭配 embroil someone in something"
+    },
+    {
+      "word": "by then",
+      "meaning": "到那时",
+      "example": "I'll be home by then.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "come out victorious",
+      "meaning": "最终获胜",
+      "example": "Our team came out victorious.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "compatriot",
+      "meaning": "同胞",
+      "example": "a fellow runner and compatriot",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "dark moon",
+      "meaning": "暗月，月亮不可见的时期",
+      "example": "the dark moon",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "death",
+      "meaning": "死亡",
+      "example": "the cause of death",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "dictator",
+      "meaning": "独裁者",
+      "example": "a military dictator",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "disinformation",
+      "meaning": "蓄意传播的虚假信息",
+      "example": "The campaign spread disinformation.",
+      "example_cn": "",
+      "tip": "新闻"
+    },
+    {
+      "word": "evaluate",
+      "meaning": "评估，评价",
+      "example": "evaluate the evidence",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "famine",
+      "meaning": "饥荒",
+      "example": "the Great Famine",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "fault",
+      "meaning": "过错，故障",
+      "example": "It wasn't your fault.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "fire",
+      "meaning": "开火，发射，解雇",
+      "example": "The starter fired the pistol.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "fucked up",
+      "meaning": "搞砸了的，糟透的",
+      "example": "I fucked up.",
+      "example_cn": "",
+      "tip": "粗话，委婉说 I messed up."
+    },
+    {
+      "word": "good intent",
+      "meaning": "善意，良好意图",
+      "example": "act with good intentions",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "hedonism",
+      "meaning": "享乐主义",
+      "example": "a discussion of hedonism",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "imbecile",
+      "meaning": "笨蛋，蠢货",
+      "example": "He called me an imbecile.",
+      "example_cn": "",
+      "tip": "侮辱性"
+    },
+    {
+      "word": "impersonate",
+      "meaning": "冒充",
+      "example": "Someone tried to impersonate him.",
+      "example_cn": "",
+      "tip": "身份"
+    },
+    {
+      "word": "light-harvesting",
+      "meaning": "捕获光能的",
+      "example": "a light-harvesting system",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "nationalist",
+      "meaning": "民族主义者，民族主义的",
+      "example": "a nationalist movement",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "patriot",
+      "meaning": "爱国者",
+      "example": "a true patriot",
+      "example_cn": "",
+      "tip": "指人"
+    },
+    {
+      "word": "patriotic",
+      "meaning": "爱国的",
+      "example": "a patriotic song",
+      "example_cn": "",
+      "tip": "形容词"
+    },
+    {
+      "word": "patriotism",
+      "meaning": "爱国主义，爱国情怀",
+      "example": "a sense of patriotism",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "perseverance",
+      "meaning": "毅力，坚持不懈",
+      "example": "It takes perseverance.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "persistence",
+      "meaning": "坚持，持续存在",
+      "example": "Persistence paid off.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "pin to the ground",
+      "meaning": "按倒在地",
+      "example": "He was pinned to the ground.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "PLA",
+      "meaning": "中国人民解放军",
+      "example": "People's Liberation Army",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "PR meltdown",
+      "meaning": "公关危机，公关崩盘",
+      "example": "a public relations meltdown",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "propaganda",
+      "meaning": "宣传；常指带有操纵目的的宣传",
+      "example": "The poster was used as propaganda.",
+      "example_cn": "",
+      "tip": "新闻"
+    },
+    {
+      "word": "protest",
+      "meaning": "抗议",
+      "example": "a peaceful protest",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "rate",
+      "meaning": "评价，打分，速率",
+      "example": "How would you rate the course?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "runway",
+      "meaning": "跑道，时装秀台",
+      "example": "an airport runway",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "sponsored",
+      "meaning": "受资助的",
+      "example": "a sponsored event",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Streisand effect",
+      "meaning": "越试图压制信息反而传得越广的现象",
+      "example": "an example of the Streisand effect",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "strike",
+      "meaning": "打击，袭击，罢工",
+      "example": "a strike on a refinery",
+      "example_cn": "",
+      "tip": "根据新闻语境区分"
+    },
+    {
+      "word": "tie up cash",
+      "meaning": "占用资金",
+      "example": "Cash is tied up in equipment.",
+      "example_cn": "",
+      "tip": "此处原听写 tie out"
+    },
+    {
+      "word": "to what extent",
+      "meaning": "在多大程度上",
+      "example": "To what extent do you agree?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "weather",
+      "meaning": "天气",
+      "example": "a change in the weather",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Westerner",
+      "meaning": "西方人",
+      "example": "unlike many Westerners",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "What do you care?",
+      "meaning": "关你什么事？",
+      "example": "What do you care who wins?",
+      "example_cn": "",
+      "tip": "语气可能不友好"
+    },
+    {
+      "word": "What do you think of…?",
+      "meaning": "你怎么看……？",
+      "example": "What do you think of this plan?",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "what they call",
+      "meaning": "他们所谓的，人们所说的",
+      "example": "That's what they call luck.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "World War III",
+      "meaning": "第三次世界大战",
+      "example": "a novel about World War III",
+      "example_cn": "",
+      "tip": ""
+    }
+  ],
+  "历史与地理": [
+    {
+      "word": "-shire",
+      "meaning": "英国郡名中常见的后缀",
+      "example": "Yorkshire",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "abdicate",
+      "meaning": "退位，放弃责任",
+      "example": "abdicate the throne",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Algeria",
+      "meaning": "阿尔及利亚",
+      "example": "the capital of Algeria",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "ally",
+      "meaning": "盟友，同盟国",
+      "example": "a close ally",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "archipelago",
+      "meaning": "群岛",
+      "example": "the Indonesian archipelago",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Bangladesh",
+      "meaning": "孟加拉国",
+      "example": "a map of Bangladesh",
+      "example_cn": "",
+      "tip": "原听写 Bingo dash，结合地名语境判断"
+    },
+    {
+      "word": "Belarus",
+      "meaning": "白俄罗斯",
+      "example": "a map of Belarus",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Belfast / Northern Ireland",
+      "meaning": "贝尔法斯特／北爱尔兰",
+      "example": "Belfast in Northern Ireland",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Bhutan",
+      "meaning": "不丹",
+      "example": "a trip to Bhutan",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Cambodia / Thailand",
+      "meaning": "柬埔寨／泰国",
+      "example": "the border between Cambodia and Thailand",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Central Asia",
+      "meaning": "中亚",
+      "example": "a map of Central Asia",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Coventry",
+      "meaning": "考文垂",
+      "example": "a train to Coventry",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Elba",
+      "meaning": "厄尔巴岛",
+      "example": "the island of Elba",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "exile",
+      "meaning": "流放，流亡",
+      "example": "escape from exile",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "General Winter",
+      "meaning": "严冬将军，拟人化的严寒",
+      "example": "the metaphor of General Winter",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Indonesia",
+      "meaning": "印度尼西亚",
+      "example": "the islands of Indonesia",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Jordan",
+      "meaning": "约旦",
+      "example": "a trip to Jordan",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Myanmar",
+      "meaning": "缅甸",
+      "example": "a map of Myanmar",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Napoleon",
+      "meaning": "拿破仑",
+      "example": "Who beat Napoleon?",
+      "example_cn": "",
+      "tip": "原听写 Lampolian，结合上下文判断"
+    },
+    {
+      "word": "Nordic country",
+      "meaning": "北欧国家",
+      "example": "a Nordic country",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "North Korea / South Korea",
+      "meaning": "朝鲜／韩国",
+      "example": "the border between North Korea and South Korea",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Norway / Denmark",
+      "meaning": "挪威／丹麦",
+      "example": "Norway and Denmark",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Oceania / Australia",
+      "meaning": "大洋洲／澳大利亚",
+      "example": "Australia is part of Oceania.",
+      "example_cn": "",
+      "tip": "地理区域和国家名要分开"
+    },
+    {
+      "word": "peninsula",
+      "meaning": "半岛",
+      "example": "the Korean Peninsula",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Reading",
+      "meaning": "雷丁，英国地名",
+      "example": "a train to Reading",
+      "example_cn": "",
+      "tip": "地名读音近 RED-ing。reading 也指阅读或仪表读数"
+    },
+    {
+      "word": "regain power",
+      "meaning": "重新掌权",
+      "example": "an attempt to regain power",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Remembrance Sunday",
+      "meaning": "英国阵亡将士纪念日（星期日）",
+      "example": "a Remembrance Sunday service",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Saint Helena",
+      "meaning": "圣赫勒拿岛",
+      "example": "on Saint Helena",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Singapore",
+      "meaning": "新加坡",
+      "example": "a flight to Singapore",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "the Himalayas",
+      "meaning": "喜马拉雅山脉",
+      "example": "trek in the Himalayas",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "the Hundred Days",
+      "meaning": "百日王朝",
+      "example": "Napoleon's Hundred Days",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "the Middle East",
+      "meaning": "中东",
+      "example": "in the Middle East",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Turkey / Türkiye",
+      "meaning": "土耳其",
+      "example": "a map of Türkiye",
+      "example_cn": "",
+      "tip": "小写 turkey 也指火鸡"
+    },
+    {
+      "word": "Uganda",
+      "meaning": "乌干达",
+      "example": "the capital of Uganda",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Ukrainian",
+      "meaning": "乌克兰的，乌克兰人，乌克兰语",
+      "example": "speak Ukrainian",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Valencia Marathon",
+      "meaning": "瓦伦西亚马拉松",
+      "example": "run the Valencia Marathon",
+      "example_cn": "",
+      "tip": ""
+    }
+  ],
+  "工程与软件": [
+    {
+      "word": "agent",
+      "meaning": "代理，智能体",
+      "example": "an AI agent",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "analogue / digital electronics",
+      "meaning": "模拟／数字电子技术",
+      "example": "analogue and digital electronics",
+      "example_cn": "",
+      "tip": "英式 analogue，美式 analog"
+    },
+    {
+      "word": "argument",
+      "meaning": "实参，论点",
+      "example": "pass an argument to a function",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "asymptotically",
+      "meaning": "渐近地",
+      "example": "The voltage approaches zero asymptotically.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "avalanche breakdown",
+      "meaning": "雪崩击穿",
+      "example": "the onset of avalanche breakdown",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "bandwidth",
+      "meaning": "带宽",
+      "example": "calculate the bandwidth",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "beacon",
+      "meaning": "信标，定位信号源",
+      "example": "detect the beacon",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "blast radius",
+      "meaning": "爆炸波及半径，比喻影响范围",
+      "example": "limit the blast radius of a change",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "breakdown voltage",
+      "meaning": "击穿电压",
+      "example": "the reverse breakdown voltage",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "cache",
+      "meaning": "缓存，高速缓存",
+      "example": "clear the cache",
+      "example_cn": "",
+      "tip": "读音同 cash"
+    },
+    {
+      "word": "capabilities work",
+      "meaning": "模型能力研发",
+      "example": "research on model capabilities",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "carry / overflow",
+      "meaning": "进位／溢出",
+      "example": "check for carry and overflow",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Cartesian coordinates",
+      "meaning": "直角坐标",
+      "example": "use Cartesian coordinates",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "clipping / clamping",
+      "meaning": "限幅／箝位",
+      "example": "a diode clamping circuit",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "CLK / clock",
+      "meaning": "时钟信号",
+      "example": "the rising edge of CLK",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "comment",
+      "meaning": "注释，评论",
+      "example": "add a comment",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "component placement",
+      "meaning": "元件摆放",
+      "example": "check component placement",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "compute multiplier",
+      "meaning": "让相同算力产生更高效益的技术或方法",
+      "example": "an algorithm that acts as a compute multiplier",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "continuity test",
+      "meaning": "通断测试",
+      "example": "perform a continuity test",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "CPU",
+      "meaning": "中央处理器",
+      "example": "central processing unit",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "current-limiting resistor",
+      "meaning": "限流电阻",
+      "example": "choose a current-limiting resistor",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "DC sweep",
+      "meaning": "直流扫描",
+      "example": "run a DC sweep",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "decimal places",
+      "meaning": "小数位数",
+      "example": "to two decimal places",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "depletion region",
+      "meaning": "耗尽区",
+      "example": "the width of the depletion region",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "dereference",
+      "meaning": "解引用，按地址访问对象",
+      "example": "dereference a pointer",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "diode",
+      "meaning": "二极管",
+      "example": "an ordinary diode",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "doping concentration",
+      "meaning": "掺杂浓度",
+      "example": "a high doping concentration",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "drain",
+      "meaning": "漏极，排水口，耗尽",
+      "example": "the drain of a MOSFET",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "drift / diffusion",
+      "meaning": "漂移／扩散",
+      "example": "drift and diffusion currents",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "efficiency",
+      "meaning": "效率",
+      "example": "measure the efficiency",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "exclusive",
+      "meaning": "独有的，排他的，不包含的",
+      "example": "exclusive access",
+      "example_cn": "",
+      "tip": "exclusive of VAT 表示不含增值税"
+    },
+    {
+      "word": "fallback",
+      "meaning": "备用方案，回退机制",
+      "example": "a fallback model",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "false positive",
+      "meaning": "误报，假阳性",
+      "example": "reduce false positives",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "feedback",
+      "meaning": "反馈",
+      "example": "a feedback loop",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "flip-flop",
+      "meaning": "触发器",
+      "example": "a D flip-flop",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "floating node",
+      "meaning": "悬空节点",
+      "example": "check for a floating node",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "forward bias",
+      "meaning": "正向偏置",
+      "example": "a forward-biased diode",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "forward voltage drop",
+      "meaning": "正向压降",
+      "example": "the forward voltage drop of a diode",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "frontier model",
+      "meaning": "前沿模型",
+      "example": "evaluate a frontier model",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "function parameter",
+      "meaning": "函数形参",
+      "example": "declare a function parameter",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "GitHub",
+      "meaning": "代码托管与协作平台",
+      "example": "a GitHub repository",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "ground",
+      "meaning": "地，参考电位",
+      "example": "connect the resistor to ground",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "impact ionisation",
+      "meaning": "碰撞电离",
+      "example": "the impact ionisation process",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "inclusive",
+      "meaning": "包容的，包含端点的",
+      "example": "inclusive engineering design",
+      "example_cn": "",
+      "tip": "也可说 Monday to Friday inclusive"
+    },
+    {
+      "word": "instance name",
+      "meaning": "实例名，元件标号",
+      "example": "Set the instance name to R1.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Laplace transform",
+      "meaning": "拉普拉斯变换",
+      "example": "take the Laplace transform",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "latch",
+      "meaning": "锁存器",
+      "example": "an SR latch",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "leakage current",
+      "meaning": "漏电流",
+      "example": "reverse leakage current",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "load current",
+      "meaning": "负载电流",
+      "example": "calculate the load current",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "log",
+      "meaning": "日志，对数",
+      "example": "open the error log",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "modelling / modeling",
+      "meaning": "建模",
+      "example": "mathematical modelling",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "MOSFET",
+      "meaning": "金属氧化物半导体场效应晶体管",
+      "example": "an n-channel MOSFET",
+      "example_cn": "",
+      "tip": "原拼写 MOFSET"
+    },
+    {
+      "word": "MSB",
+      "meaning": "最高有效位",
+      "example": "most significant bit",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "multiple integration",
+      "meaning": "多重积分",
+      "example": "a problem on multiple integration",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "node",
+      "meaning": "节点",
+      "example": "calculate the node voltage",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Norton equivalent",
+      "meaning": "诺顿等效电路",
+      "example": "draw the Norton equivalent",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "NPN / PNP",
+      "meaning": "两种双极型晶体管结构",
+      "example": "an NPN transistor",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "operating point",
+      "meaning": "工作点",
+      "example": "the DC operating point",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "operator precedence",
+      "meaning": "运算符优先级",
+      "example": "check operator precedence",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "peak voltage",
+      "meaning": "峰值电压",
+      "example": "measure the peak voltage",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "phasor",
+      "meaning": "相量",
+      "example": "a phasor diagram",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "pointer",
+      "meaning": "指针",
+      "example": "a pointer to an integer",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "postulate",
+      "meaning": "假设，公设",
+      "example": "postulate a relationship",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "power dissipation",
+      "meaning": "功率耗散",
+      "example": "check the power dissipation",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "pretraining",
+      "meaning": "预训练",
+      "example": "model pretraining",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "prompt",
+      "meaning": "提示词，提示，提示某人",
+      "example": "write a clear prompt",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "pulse width",
+      "meaning": "脉冲宽度",
+      "example": "measure the pulse width",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "quantum tunnelling",
+      "meaning": "量子隧穿",
+      "example": "a model of quantum tunnelling",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "RAM",
+      "meaning": "随机存取存储器",
+      "example": "random-access memory",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "rectifier",
+      "meaning": "整流器",
+      "example": "a bridge rectifier",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "resonant frequency",
+      "meaning": "谐振频率",
+      "example": "measure the resonant frequency",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "return value",
+      "meaning": "返回值",
+      "example": "check the return value",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "reverse bias",
+      "meaning": "反向偏置",
+      "example": "The diode is reverse-biased.",
+      "example_cn": "",
+      "tip": "原写 reversed biased 或 reversed biase，形容词用 reverse-biased"
+    },
+    {
+      "word": "reverse breakdown",
+      "meaning": "反向击穿",
+      "example": "the reverse breakdown region",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "ripple",
+      "meaning": "纹波",
+      "example": "reduce the ripple voltage",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "RMS",
+      "meaning": "均方根值，有效值",
+      "example": "root mean square",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "save as",
+      "meaning": "另存为",
+      "example": "Choose Save As.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "signed magnitude",
+      "meaning": "原码，符号加绝对值表示法",
+      "example": "signed magnitude representation",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "source transformation",
+      "meaning": "电源等效变换",
+      "example": "apply a source transformation",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "spin / turn",
+      "meaning": "原地旋转／转弯，转向",
+      "example": "spin in place and turn left",
+      "example_cn": "",
+      "tip": "机器人函数的实际动作由代码决定"
+    },
+    {
+      "word": "steady state",
+      "meaning": "稳态",
+      "example": "reach steady state",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "stripboard",
+      "meaning": "条形铜箔实验板",
+      "example": "a stripboard layout",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "subtract A from B",
+      "meaning": "从 B 中减去 A",
+      "example": "Subtract 3 from 8 to get 5.",
+      "example_cn": "",
+      "tip": "顺序是 B − A"
+    },
+    {
+      "word": "Thévenin equivalent",
+      "meaning": "戴维南等效电路",
+      "example": "find the Thévenin equivalent",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "time constant",
+      "meaning": "时间常数",
+      "example": "the RC time constant",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "timeout",
+      "meaning": "超时，超时时限",
+      "example": "set a timeout",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "toggle",
+      "meaning": "切换两种状态",
+      "example": "toggle a setting",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "tolerance",
+      "meaning": "容差，允许误差",
+      "example": "within the stated tolerance",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "TPM",
+      "meaning": "每分钟词元数，或可信平台模块",
+      "example": "tokens per minute / Trusted Platform Module",
+      "example_cn": "",
+      "tip": "看语境，AI 接口和电脑硬件含义不同"
+    },
+    {
+      "word": "transient analysis",
+      "meaning": "瞬态分析",
+      "example": "run a transient analysis",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "transistor",
+      "meaning": "晶体管",
+      "example": "a transistor switch",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "two's complement",
+      "meaning": "二进制补码",
+      "example": "an eight-bit two's complement number",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "typo",
+      "meaning": "打字错误",
+      "example": "Sorry, that was a typo.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "ultrasonic sensor",
+      "meaning": "超声波传感器",
+      "example": "read the ultrasonic sensor",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "undo",
+      "meaning": "撤销",
+      "example": "Undo the last change.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "UTC",
+      "meaning": "协调世界时",
+      "example": "Coordinated Universal Time",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "utility",
+      "meaning": "用途，实用性，实用程序",
+      "example": "a software utility",
+      "example_cn": "",
+      "tip": "utilities 也可指水电等公用服务"
+    },
+    {
+      "word": "value",
+      "meaning": "值，元件参数",
+      "example": "Set the value to 1k.",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "voltage divider",
+      "meaning": "分压器，分压电路",
+      "example": "a resistive voltage divider",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "voltage regulator",
+      "meaning": "稳压器",
+      "example": "a voltage regulator circuit",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "waveform",
+      "meaning": "波形",
+      "example": "plot the waveform",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "wiring",
+      "meaning": "接线，布线",
+      "example": "check the wiring",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "worst-case analysis",
+      "meaning": "最坏情况分析",
+      "example": "perform a worst-case analysis",
+      "example_cn": "",
+      "tip": ""
+    },
+    {
+      "word": "Zener diode",
+      "meaning": "齐纳二极管，稳压二极管",
+      "example": "a Zener diode circuit",
+      "example_cn": "",
+      "tip": "原拼写 zenier diode"
+    }
   ]
 }
