@@ -1917,6 +1917,83 @@
       "example": "Grab me a drink while you're at it.",
       "example_cn": "你顺便帮我拿杯喝的。",
       "tip": "请人顺手帮忙常用"
+    },
+    {
+      "word": "repping",
+      "meaning": "代表（= representing）",
+      "example": "He's repping his school at the competition.",
+      "example_cn": "他代表学校参加比赛。",
+      "tip": "rep 也可指代表某个城市、球队"
+    },
+    {
+      "word": "in someone's corner",
+      "meaning": "站在某人这边；支持某人",
+      "example": "It helps to have friends in your corner.",
+      "example_cn": "有朋友支持你会好很多。",
+      "tip": "来自拳击：角落里的教练团队"
+    },
+    {
+      "word": "eat it up",
+      "meaning": "特别享受（关注、夸奖）",
+      "example": "She loves the attention — she eats it up.",
+      "example_cn": "她喜欢被关注，享受得很。",
+      "tip": "剧里是 You eat that stuff up"
+    },
+    {
+      "word": "jock",
+      "meaning": "运动健将（常指爱运动的男生）",
+      "example": "He was a total jock in high school.",
+      "example_cn": "他高中时是个运动狂。",
+      "tip": "美国校园用语，有时带刻板印象"
+    },
+    {
+      "word": "right back at you",
+      "meaning": "你也是（回敬夸奖）",
+      "example": "You look great! — Right back at you!",
+      "example_cn": "你看起来真棒！——你也是！",
+      "tip": "= same to you"
+    },
+    {
+      "word": "aw, shucks",
+      "meaning": "哎呀，过奖了",
+      "example": "You're amazing! — Aw, shucks.",
+      "example_cn": "你太厉害了！——哎呀，过奖了。",
+      "tip": "被夸时害羞的回应"
+    },
+    {
+      "word": "pretty please",
+      "meaning": "求求你啦",
+      "example": "Can I have one more? Pretty please?",
+      "example_cn": "能再给我一个吗？求求你啦？",
+      "tip": "撒娇式请求"
+    },
+    {
+      "word": "I'm your guy",
+      "meaning": "找我就对了",
+      "example": "Need help moving? I'm your guy.",
+      "example_cn": "搬家要帮忙？找我就对了。",
+      "tip": ""
+    },
+    {
+      "word": "hustle",
+      "meaning": "赶紧；加把劲",
+      "example": "We need to hustle or we'll miss the train.",
+      "example_cn": "我们得快点，不然赶不上火车。",
+      "tip": "也指拼命干活"
+    },
+    {
+      "word": "sub for",
+      "meaning": "代替（某人）",
+      "example": "Can you sub for me at practice tomorrow?",
+      "example_cn": "明天训练你能替我吗？",
+      "tip": "sub = substitute，替补"
+    },
+    {
+      "word": "hang tight",
+      "meaning": "稍等；耐心等着",
+      "example": "Hang tight — I'll be there in five minutes.",
+      "example_cn": "等一下，我五分钟到。",
+      "tip": "= hold on"
     }
   ],
   "口语高分词": [
@@ -3570,6 +3647,83 @@
       "meaning": "体育精神",
       "example": "Shaking hands after the game shows good sportsmanship.",
       "example_cn": "赛后握手体现了良好的体育精神。",
+      "tip": ""
+    },
+    {
+      "word": "get caught up in the moment",
+      "meaning": "一时冲动；太投入了",
+      "example": "I got caught up in the moment and bought the tickets.",
+      "example_cn": "我一时冲动就买了票。",
+      "tip": ""
+    },
+    {
+      "word": "drown out",
+      "meaning": "盖过（声音）",
+      "example": "The music drowned out our conversation.",
+      "example_cn": "音乐盖过了我们的谈话声。",
+      "tip": ""
+    },
+    {
+      "word": "snub",
+      "meaning": "冷落；怠慢",
+      "example": "I felt snubbed when she didn't say hello.",
+      "example_cn": "她没跟我打招呼，我觉得被冷落了。",
+      "tip": ""
+    },
+    {
+      "word": "don't let it get you down",
+      "meaning": "别因此泄气",
+      "example": "You failed once — don't let it get you down.",
+      "example_cn": "只失败了一次，别泄气。",
+      "tip": "Part 3 谈挫折可用"
+    },
+    {
+      "word": "emerge victorious",
+      "meaning": "最终获胜",
+      "example": "Our team emerged victorious in the final.",
+      "example_cn": "我们队在决赛中最终获胜。",
+      "tip": "比 win 正式"
+    },
+    {
+      "word": "find your voice",
+      "meaning": "敢于发声；找到自己的表达方式",
+      "example": "Debating helped me find my voice.",
+      "example_cn": "辩论让我敢于表达自己。",
+      "tip": ""
+    },
+    {
+      "word": "be a hit with",
+      "meaning": "深受……欢迎",
+      "example": "The new café is a hit with students.",
+      "example_cn": "这家新咖啡馆很受学生欢迎。",
+      "tip": ""
+    },
+    {
+      "word": "sweltering",
+      "meaning": "闷热难耐的",
+      "example": "It was a sweltering summer day.",
+      "example_cn": "那是个闷热难耐的夏日。",
+      "tip": "比 scorching 更强调闷热"
+    },
+    {
+      "word": "fall behind",
+      "meaning": "落后；跟不上",
+      "example": "If you miss class, you'll fall behind.",
+      "example_cn": "缺课就会跟不上。",
+      "tip": "fall behind with work = 工作积压"
+    },
+    {
+      "word": "simultaneously",
+      "meaning": "同时地",
+      "example": "They crossed the line simultaneously.",
+      "example_cn": "他们同时冲过终点。",
+      "tip": "写作高频"
+    },
+    {
+      "word": "slip away",
+      "meaning": "悄悄溜走",
+      "example": "I slipped away before the speeches started.",
+      "example_cn": "演讲开始前我悄悄溜走了。",
       "tip": ""
     }
   ],
