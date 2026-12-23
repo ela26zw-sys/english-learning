@@ -2043,6 +2043,55 @@
       "example": "I'll finish this today or die trying.",
       "example_cn": "今天拼了命也要把这个做完。",
       "tip": "剧里是 score at least 1 point or die trying"
+    },
+    {
+      "word": "keep it down",
+      "meaning": "小点声",
+      "example": "Keep it down — the baby's asleep.",
+      "example_cn": "小点声，宝宝睡着了。",
+      "tip": ""
+    },
+    {
+      "word": "take a leak",
+      "meaning": "去撒尿（粗俗口语）",
+      "example": "Hang on, I need to take a leak.",
+      "example_cn": "等等，我得去上个厕所。",
+      "tip": "比较粗，客气的说法是 go to the loo / bathroom"
+    },
+    {
+      "word": "call it quits",
+      "meaning": "不干了；就此作罢",
+      "example": "Let's call it quits for today.",
+      "example_cn": "今天就到此为止吧。",
+      "tip": ""
+    },
+    {
+      "word": "just spitballing",
+      "meaning": "随口一说；只是提个点子",
+      "example": "Just spitballing, but what if we went by train?",
+      "example_cn": "随口一说，要不我们坐火车去？",
+      "tip": "spitball ideas = 头脑风暴"
+    },
+    {
+      "word": "don't even play",
+      "meaning": "少来了；别闹",
+      "example": "You're not tired? Don't even play.",
+      "example_cn": "你不累？少来了。",
+      "tip": "美式口语"
+    },
+    {
+      "word": "plop down",
+      "meaning": "一屁股坐下",
+      "example": "I plopped down on the sofa.",
+      "example_cn": "我一屁股坐到沙发上。",
+      "tip": ""
+    },
+    {
+      "word": "hold it, buster",
+      "meaning": "站住，小子",
+      "example": "Hold it, buster! Where do you think you're going?",
+      "example_cn": "站住，小子！你想去哪儿？",
+      "tip": "buster 是对男人不客气的称呼"
     }
   ],
   "口语高分词": [
@@ -3837,6 +3886,62 @@
       "example": "It's time to take the offensive.",
       "example_cn": "是时候主动出击了。",
       "tip": ""
+    },
+    {
+      "word": "bite the bullet",
+      "meaning": "硬着头皮做",
+      "example": "It's time to bite the bullet and book the exam.",
+      "example_cn": "是时候硬着头皮去报名考试了。",
+      "tip": ""
+    },
+    {
+      "word": "hold your ground",
+      "meaning": "坚守立场；不退让",
+      "example": "Hold your ground — don't let them pressure you.",
+      "example_cn": "坚持立场，别被他们施压。",
+      "tip": ""
+    },
+    {
+      "word": "lead someone by the nose",
+      "meaning": "牵着某人鼻子走",
+      "example": "Don't let him lead you by the nose.",
+      "example_cn": "别让他牵着你鼻子走。",
+      "tip": ""
+    },
+    {
+      "word": "all skin and bone",
+      "meaning": "骨瘦如柴",
+      "example": "After the illness, he was all skin and bone.",
+      "example_cn": "病后他瘦得皮包骨。",
+      "tip": ""
+    },
+    {
+      "word": "succumb",
+      "meaning": "屈服；抵挡不住",
+      "example": "I finally succumbed to sleep.",
+      "example_cn": "我终于抵挡不住睡意了。",
+      "tip": "succumb to temptation = 禁不住诱惑"
+    },
+    {
+      "word": "excruciating",
+      "meaning": "极其痛苦的",
+      "example": "The pain was excruciating.",
+      "example_cn": "疼得要命。",
+      "tip": "比 very painful 高级"
+    },
+    {
+      "word": "with every ounce of strength",
+      "meaning": "用尽全力",
+      "example": "He pushed with every ounce of strength he had.",
+      "example_cn": "他用尽了全身力气去推。",
+      "tip": ""
+    },
+    {
+      "word": "valid point",
+      "meaning": "有道理的观点",
+      "example": "That's a valid point.",
+      "example_cn": "这个观点有道理。",
+      "tip": "Part 3 回应考官时可以说"
     }
   ],
   "写作高分词": [
