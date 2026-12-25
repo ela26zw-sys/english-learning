@@ -2204,6 +2204,104 @@
       "example": "What have you been getting up to?",
       "example_cn": "你最近都在忙什么呢？",
       "tip": "英式常问 What are you up to?"
+    },
+    {
+      "word": "obnoxious",
+      "meaning": "令人讨厌的；烦人的",
+      "example": "He was loud and obnoxious all night.",
+      "example_cn": "他整晚又吵又烦人。",
+      "tip": "比 annoying 更强"
+    },
+    {
+      "word": "pin it on",
+      "meaning": "把责任推到……身上",
+      "example": "Don't pin it on me!",
+      "example_cn": "别把这事赖到我头上！",
+      "tip": "剧里是 You're pinning this on me?"
+    },
+    {
+      "word": "hands down",
+      "meaning": "毫无疑问",
+      "example": "This is hands down the best pizza in London.",
+      "example_cn": "这毫无疑问是伦敦最好吃的披萨。",
+      "tip": ""
+    },
+    {
+      "word": "a new do",
+      "meaning": "新发型",
+      "example": "Nice new do! Did you get it cut?",
+      "example_cn": "新发型不错！剪头发了？",
+      "tip": "do = hairdo"
+    },
+    {
+      "word": "ace",
+      "meaning": "考得很好；轻松搞定",
+      "example": "I aced my driving test!",
+      "example_cn": "我驾照考试轻松过了！",
+      "tip": "ace an exam = 考高分"
+    },
+    {
+      "word": "as we speak",
+      "meaning": "就在此刻",
+      "example": "He's on his way as we speak.",
+      "example_cn": "他此刻正在路上。",
+      "tip": ""
+    },
+    {
+      "word": "define …",
+      "meaning": "你说的……是指什么",
+      "example": "Weird? Define weird.",
+      "example_cn": "奇怪？你说的奇怪是指什么？",
+      "tip": "要求对方说清楚"
+    },
+    {
+      "word": "from the get-go",
+      "meaning": "从一开始",
+      "example": "I knew from the get-go it wouldn't work.",
+      "example_cn": "我一开始就知道行不通。",
+      "tip": "= from the start"
+    },
+    {
+      "word": "in my book",
+      "meaning": "在我看来",
+      "example": "In my book, honesty matters most.",
+      "example_cn": "在我看来，诚实最重要。",
+      "tip": ""
+    },
+    {
+      "word": "for the record",
+      "meaning": "郑重声明；说明一下",
+      "example": "For the record, I did try to wake you up.",
+      "example_cn": "说明一下，我确实叫过你。",
+      "tip": ""
+    },
+    {
+      "word": "dead to the world",
+      "meaning": "睡得死死的",
+      "example": "I was dead to the world by ten.",
+      "example_cn": "我十点就睡死了。",
+      "tip": ""
+    },
+    {
+      "word": "fancy running into you here",
+      "meaning": "真巧在这儿碰到你",
+      "example": "Fancy running into you here!",
+      "example_cn": "真巧在这儿碰到你！",
+      "tip": "英式常用：Fancy seeing you here!"
+    },
+    {
+      "word": "bright and early",
+      "meaning": "一大早",
+      "example": "We set off bright and early.",
+      "example_cn": "我们一大早就出发了。",
+      "tip": ""
+    },
+    {
+      "word": "ghost town",
+      "meaning": "空无一人的地方",
+      "example": "The campus is a ghost town at Christmas.",
+      "example_cn": "圣诞节校园空空荡荡。",
+      "tip": ""
     }
   ],
   "口语高分词": [
@@ -4201,6 +4299,62 @@
       "example": "Thank you for your hospitality.",
       "example_cn": "谢谢你的款待。",
       "tip": "Part 2 谈做客、旅行很好用"
+    },
+    {
+      "word": "unruly",
+      "meaning": "难以打理的；不守规矩的",
+      "example": "My hair gets unruly when it's humid.",
+      "example_cn": "天气潮湿时我的头发很难打理。",
+      "tip": "an unruly class = 难管的班"
+    },
+    {
+      "word": "grow out",
+      "meaning": "把头发留长",
+      "example": "I'm growing my hair out.",
+      "example_cn": "我在留长头发。",
+      "tip": ""
+    },
+    {
+      "word": "bring out",
+      "meaning": "激发出；带出",
+      "example": "Travel brings out the best in me.",
+      "example_cn": "旅行能激发出我最好的一面。",
+      "tip": ""
+    },
+    {
+      "word": "stand-in",
+      "meaning": "替身；代替者",
+      "example": "He saw her as a stand-in for her sister.",
+      "example_cn": "他把她当成了她姐姐的替身。",
+      "tip": ""
+    },
+    {
+      "word": "misplaced",
+      "meaning": "用错地方的；发错对象的",
+      "example": "It might be misplaced frustration.",
+      "example_cn": "这可能是情绪发泄错了对象。",
+      "tip": ""
+    },
+    {
+      "word": "sum up",
+      "meaning": "总结；概括",
+      "example": "That about sums it up.",
+      "example_cn": "差不多就是这样。",
+      "tip": "Part 3 收尾：To sum up, …"
+    },
+    {
+      "word": "on account of",
+      "meaning": "因为；由于",
+      "example": "The match was cancelled on account of the rain.",
+      "example_cn": "比赛因为下雨取消了。",
+      "tip": "比 because of 正式"
+    },
+    {
+      "word": "before you know it",
+      "meaning": "转眼之间",
+      "example": "Exams will be here before you know it.",
+      "example_cn": "转眼就要考试了。",
+      "tip": ""
     },
     {
       "word": "boost the mood",
