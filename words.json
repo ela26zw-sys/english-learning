@@ -2092,6 +2092,48 @@
       "example": "Hold it, buster! Where do you think you're going?",
       "example_cn": "站住，小子！你想去哪儿？",
       "tip": "buster 是对男人不客气的称呼"
+    },
+    {
+      "word": "deal",
+      "meaning": "（你）忍着吧；接受现实",
+      "example": "It's cold by the window, so deal.",
+      "example_cn": "窗边冷，你就忍着吧。",
+      "tip": "= deal with it，很不客气"
+    },
+    {
+      "word": "mind your business",
+      "meaning": "少管闲事",
+      "example": "Mind your business — this has nothing to do with you.",
+      "example_cn": "少管闲事，这跟你没关系。",
+      "tip": "= mind your own business"
+    },
+    {
+      "word": "I told you so",
+      "meaning": "我早就说过吧",
+      "example": "See? I told you so!",
+      "example_cn": "看吧？我早就说过！",
+      "tip": "带点得意"
+    },
+    {
+      "word": "pushing it",
+      "meaning": "有点勉强；太过了",
+      "example": "Finishing by Friday might be pushing it.",
+      "example_cn": "周五前做完可能有点勉强。",
+      "tip": ""
+    },
+    {
+      "word": "a fly on the wall",
+      "meaning": "暗中旁观的人",
+      "example": "I'd love to be a fly on the wall in that meeting.",
+      "example_cn": "真想偷偷旁听那场会。",
+      "tip": ""
+    },
+    {
+      "word": "loose cannon",
+      "meaning": "口无遮拦、不受控制的人",
+      "example": "He's a bit of a loose cannon.",
+      "example_cn": "他有点口无遮拦。",
+      "tip": ""
     }
   ],
   "口语高分词": [
@@ -3942,6 +3984,104 @@
       "example": "That's a valid point.",
       "example_cn": "这个观点有道理。",
       "tip": "Part 3 回应考官时可以说"
+    },
+    {
+      "word": "drag on",
+      "meaning": "拖得很久",
+      "example": "The meeting dragged on for hours.",
+      "example_cn": "会议拖了好几个小时。",
+      "tip": ""
+    },
+    {
+      "word": "within earshot",
+      "meaning": "在听得见的范围内",
+      "example": "Don't say that — she's within earshot.",
+      "example_cn": "别说了，她听得见。",
+      "tip": "out of earshot = 听不见"
+    },
+    {
+      "word": "maiden name",
+      "meaning": "（女性）婚前姓氏",
+      "example": "She kept her maiden name after marriage.",
+      "example_cn": "她婚后保留了娘家姓。",
+      "tip": "英国办银行卡常被问 mother's maiden name"
+    },
+    {
+      "word": "a man of few words",
+      "meaning": "沉默寡言的人",
+      "example": "My dad is a man of few words.",
+      "example_cn": "我爸是个话不多的人。",
+      "tip": "Part 2 描述人物好用"
+    },
+    {
+      "word": "brush off",
+      "meaning": "不当回事；敷衍",
+      "example": "He brushed off my concerns.",
+      "example_cn": "他对我的担心不当回事。",
+      "tip": ""
+    },
+    {
+      "word": "get around to",
+      "meaning": "抽出时间做；终于去做",
+      "example": "I haven't got around to calling her yet.",
+      "example_cn": "我还没抽出时间给她打电话。",
+      "tip": "英式 got，美式 gotten"
+    },
+    {
+      "word": "veer off topic",
+      "meaning": "跑题",
+      "example": "Sorry, I'm veering off topic.",
+      "example_cn": "抱歉，我跑题了。",
+      "tip": "口语考试跑题时可用"
+    },
+    {
+      "word": "par for the course",
+      "meaning": "意料之中；常有的事",
+      "example": "Delays are par for the course on this train line.",
+      "example_cn": "这条线路延误是常事。",
+      "tip": "来自高尔夫"
+    },
+    {
+      "word": "circle back",
+      "meaning": "回到（话题）；稍后再谈",
+      "example": "Let's circle back to this next week.",
+      "example_cn": "我们下周再回头讨论这个。",
+      "tip": "职场高频"
+    },
+    {
+      "word": "at the mercy of",
+      "meaning": "任由……摆布",
+      "example": "Farmers are at the mercy of the weather.",
+      "example_cn": "农民只能看天吃饭。",
+      "tip": "写作也可用"
+    },
+    {
+      "word": "interfere with",
+      "meaning": "妨碍；干扰",
+      "example": "Phones can interfere with sleep.",
+      "example_cn": "手机会干扰睡眠。",
+      "tip": "Task 2 谈科技影响常用"
+    },
+    {
+      "word": "outdated",
+      "meaning": "过时的",
+      "example": "Some of these rules are outdated.",
+      "example_cn": "有些规定已经过时了。",
+      "tip": "替代 old-fashioned"
+    },
+    {
+      "word": "reminisce",
+      "meaning": "追忆往事",
+      "example": "I love to reminisce about my school days.",
+      "example_cn": "我喜欢回忆上学时的日子。",
+      "tip": "reminisce about sth"
+    },
+    {
+      "word": "latch onto",
+      "meaning": "抓住不放",
+      "example": "Some people latch onto outdated beliefs.",
+      "example_cn": "有些人抱着过时的观念不放。",
+      "tip": ""
     }
   ],
   "写作高分词": [
