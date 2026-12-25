@@ -2134,6 +2134,76 @@
       "example": "He's a bit of a loose cannon.",
       "example_cn": "他有点口无遮拦。",
       "tip": ""
+    },
+    {
+      "word": "hang up on",
+      "meaning": "挂某人电话",
+      "example": "Don't hang up on me!",
+      "example_cn": "别挂我电话！",
+      "tip": "hang up = 挂电话"
+    },
+    {
+      "word": "crush on",
+      "meaning": "暗恋",
+      "example": "Are you crushing on him?",
+      "example_cn": "你是不是暗恋他？",
+      "tip": "更常说 have a crush on sb"
+    },
+    {
+      "word": "buzz off",
+      "meaning": "走开；别烦我",
+      "example": "Buzz off — I'm busy!",
+      "example_cn": "走开，我忙着呢！",
+      "tip": "比 go away 冲，比 piss off 客气"
+    },
+    {
+      "word": "pop over",
+      "meaning": "过来坐坐；顺便过来",
+      "example": "Pop over for a cup of tea later.",
+      "example_cn": "晚点过来喝杯茶吧。",
+      "tip": "英式常用；sleepover = 在朋友家过夜"
+    },
+    {
+      "word": "anywho",
+      "meaning": "总之（俏皮说法）",
+      "example": "Anywho, let's get started.",
+      "example_cn": "总之，我们开始吧。",
+      "tip": "= anyway 的玩笑说法"
+    },
+    {
+      "word": "kooky",
+      "meaning": "古怪的",
+      "example": "My aunt has some kooky ideas.",
+      "example_cn": "我阿姨有些古怪的想法。",
+      "tip": ""
+    },
+    {
+      "word": "cranky",
+      "meaning": "脾气暴躁的",
+      "example": "He's always cranky in the morning.",
+      "example_cn": "他早上总是脾气不好。",
+      "tip": "= grumpy"
+    },
+    {
+      "word": "challenge accepted",
+      "meaning": "来就来，我接受挑战",
+      "example": "You think I can't do it? Challenge accepted.",
+      "example_cn": "你觉得我做不到？那我接受挑战。",
+      "tip": ""
+    },
+    {
+      "word": "play the … card",
+      "meaning": "打……牌（利用某种身份）",
+      "example": "Don't play the victim card.",
+      "example_cn": "别装受害者博同情。",
+      "tip": "剧里是 play the concerned brother card"
+    },
+    {
+      "word": "get up to",
+      "meaning": "干（小动作、坏事）",
+      "example": "What have you been getting up to?",
+      "example_cn": "你最近都在忙什么呢？",
+      "tip": "英式常问 What are you up to?"
     }
   ],
   "口语高分词": [
@@ -4081,6 +4151,62 @@
       "meaning": "抓住不放",
       "example": "Some people latch onto outdated beliefs.",
       "example_cn": "有些人抱着过时的观念不放。",
+      "tip": ""
+    },
+    {
+      "word": "never fail to",
+      "meaning": "总是；每次都会",
+      "example": "You never fail to catch me off guard.",
+      "example_cn": "你每次都能让我措手不及。",
+      "tip": "比 always 更地道"
+    },
+    {
+      "word": "read into",
+      "meaning": "过度解读",
+      "example": "Don't read too much into it.",
+      "example_cn": "别想太多。",
+      "tip": "read too much into sth"
+    },
+    {
+      "word": "have no business",
+      "meaning": "没资格；不该",
+      "example": "You have no business asking me that.",
+      "example_cn": "你没资格问我这个。",
+      "tip": ""
+    },
+    {
+      "word": "infatuation",
+      "meaning": "迷恋",
+      "example": "It was just a teenage infatuation.",
+      "example_cn": "那只是青春期的一时迷恋。",
+      "tip": "a one-sided infatuation = 单相思"
+    },
+    {
+      "word": "brace yourself",
+      "meaning": "做好心理准备",
+      "example": "Brace yourself — the news isn't good.",
+      "example_cn": "做好心理准备，消息不太好。",
+      "tip": ""
+    },
+    {
+      "word": "impose",
+      "meaning": "打扰；给人添麻烦",
+      "example": "I don't want to impose.",
+      "example_cn": "我不想给你添麻烦。",
+      "tip": "去别人家做客时的客气话"
+    },
+    {
+      "word": "hospitality",
+      "meaning": "热情好客；款待",
+      "example": "Thank you for your hospitality.",
+      "example_cn": "谢谢你的款待。",
+      "tip": "Part 2 谈做客、旅行很好用"
+    },
+    {
+      "word": "boost the mood",
+      "meaning": "提振心情",
+      "example": "A good meal always boosts my mood.",
+      "example_cn": "一顿好饭总能让我心情变好。",
       "tip": ""
     }
   ],
