@@ -2521,6 +2521,48 @@
       "tip": "店员常说"
     },
     {
+      "word": "frames",
+      "meaning": "眼镜框",
+      "example": "I need new frames for my glasses.",
+      "example_cn": "我得换副新眼镜框。",
+      "tip": "镜片是 lenses；眼镜店叫 optician"
+    },
+    {
+      "word": "page-turner",
+      "meaning": "让人停不下来的书",
+      "example": "The novel is a real page-turner.",
+      "example_cn": "这本小说让人一读就停不下来。",
+      "tip": "Part 2 讲书很加分"
+    },
+    {
+      "word": "talk sense",
+      "meaning": "说点正经的；讲点道理",
+      "example": "Stop joking and talk sense.",
+      "example_cn": "别开玩笑了，说点正经的。",
+      "tip": "talk sense into sb = 劝某人理智点"
+    },
+    {
+      "word": "sell out",
+      "meaning": "卖光",
+      "example": "Hurry, they'll sell out soon!",
+      "example_cn": "快点，马上就要卖光了！",
+      "tip": "sold out = 售罄"
+    },
+    {
+      "word": "that's the first I've heard of it",
+      "meaning": "我还是头一回听说",
+      "example": "A party? That's the first I've heard of it.",
+      "example_cn": "有派对？我还是头一回听说。",
+      "tip": ""
+    },
+    {
+      "word": "I think I broke him",
+      "meaning": "我好像把他说懵了",
+      "example": "He just stared at me. I think I broke him.",
+      "example_cn": "他就呆呆地看着我，我好像把他说懵了。",
+      "tip": "break 在口语里可指让人卡壳、宕机"
+    },
+    {
       "word": "leave it to … to",
       "meaning": "也只有……才会",
       "example": "Leave it to my brother to forget his keys again.",
@@ -4747,6 +4789,41 @@
       "example": "I think about the exam every waking moment.",
       "example_cn": "我醒着的每一刻都在想考试。",
       "tip": "剧里是 every waking second"
+    },
+    {
+      "word": "homely",
+      "meaning": "（英式）温馨的；（美式）长得不好看",
+      "example": "The café has a lovely homely feel.",
+      "example_cn": "这家咖啡馆很温馨。",
+      "tip": "英美意思不同！剧里是美式用法"
+    },
+    {
+      "word": "turn down",
+      "meaning": "拒绝（邀请、提议）",
+      "example": "I had to turn down the invitation.",
+      "example_cn": "我不得不拒绝了邀请。",
+      "tip": ""
+    },
+    {
+      "word": "stunning",
+      "meaning": "惊艳的；极美的",
+      "example": "The view was stunning.",
+      "example_cn": "景色美极了。",
+      "tip": "替代 very beautiful"
+    },
+    {
+      "word": "plotline",
+      "meaning": "故事情节",
+      "example": "The plotline was hard to follow.",
+      "example_cn": "情节有点难跟上。",
+      "tip": ""
+    },
+    {
+      "word": "you're welcome to",
+      "meaning": "欢迎你（做某事）",
+      "example": "You're welcome to join us.",
+      "example_cn": "欢迎你加入我们。",
+      "tip": "比 you can 更客气"
     },
     {
       "word": "boost the mood",
