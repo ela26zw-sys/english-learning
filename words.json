@@ -2484,6 +2484,48 @@
       "example": "I'm the best cook here. — Is that a fact?",
       "example_cn": "我是这儿最会做饭的。——是吗？",
       "tip": ""
+    },
+    {
+      "word": "hush",
+      "meaning": "嘘；安静",
+      "example": "Hush! The baby's sleeping.",
+      "example_cn": "嘘！宝宝在睡觉。",
+      "tip": "hush-hush = 秘密的：keep it hush-hush"
+    },
+    {
+      "word": "positive",
+      "meaning": "确定的；肯定的",
+      "example": "Are you sure? — Positive.",
+      "example_cn": "你确定？——非常确定。",
+      "tip": "比 sure 更肯定"
+    },
+    {
+      "word": "MIA",
+      "meaning": "不见人影；失踪",
+      "example": "Where's Tom? He's been MIA all day.",
+      "example_cn": "Tom 呢？他一整天都不见人影。",
+      "tip": "= missing in action，原是军事用语"
+    },
+    {
+      "word": "on the market",
+      "meaning": "（重新）单身了；在出售",
+      "example": "Now she's single, she's back on the market.",
+      "example_cn": "她现在单身了，又可以追了。",
+      "tip": "原指房子、商品在出售"
+    },
+    {
+      "word": "you're in luck",
+      "meaning": "你运气真好",
+      "example": "You're in luck — we have one left.",
+      "example_cn": "你运气真好，还剩一个。",
+      "tip": "店员常说"
+    },
+    {
+      "word": "leave it to … to",
+      "meaning": "也只有……才会",
+      "example": "Leave it to Tom to forget his keys again.",
+      "example_cn": "也只有 Tom 才会又忘带钥匙。",
+      "tip": "带点调侃"
     }
   ],
   "口语高分词": [
@@ -4691,6 +4733,20 @@
       "example": "I'll just come right out and say it: I'm leaving.",
       "example_cn": "我就直说了：我要走了。",
       "tip": ""
+    },
+    {
+      "word": "blizzard",
+      "meaning": "暴风雪",
+      "example": "We got stuck in a blizzard.",
+      "example_cn": "我们被困在暴风雪里了。",
+      "tip": "比 snowstorm 更猛，伴随强风"
+    },
+    {
+      "word": "every waking moment",
+      "meaning": "每时每刻",
+      "example": "I think about the exam every waking moment.",
+      "example_cn": "我醒着的每一刻都在想考试。",
+      "tip": "剧里是 every waking second"
     },
     {
       "word": "boost the mood",
