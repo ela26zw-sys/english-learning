@@ -2407,6 +2407,69 @@
       "example": "This weather is awful. — You said it.",
       "example_cn": "这天气太糟了。——可不是嘛。",
       "tip": ""
+    },
+    {
+      "word": "catch some Z's",
+      "meaning": "睡一觉",
+      "example": "I need to catch some Z's before work.",
+      "example_cn": "上班前我得睡一会儿。",
+      "tip": "剧里是 cop Z's"
+    },
+    {
+      "word": "back it up",
+      "meaning": "往后退",
+      "example": "Whoa, back it up a little!",
+      "example_cn": "喂，往后退一点！",
+      "tip": "也指倒车"
+    },
+    {
+      "word": "gunning for",
+      "meaning": "一心想要；冲着……来",
+      "example": "She's gunning for the top job.",
+      "example_cn": "她一心想拿下那个最高职位。",
+      "tip": "be gunning for sb = 跟某人过不去"
+    },
+    {
+      "word": "cover for",
+      "meaning": "替……打掩护；顶班",
+      "example": "Can you cover for me if the boss asks?",
+      "example_cn": "老板问起来你能帮我打掩护吗？",
+      "tip": ""
+    },
+    {
+      "word": "out of left field",
+      "meaning": "出乎意料；莫名其妙",
+      "example": "That question came out of left field.",
+      "example_cn": "那个问题来得太突然了。",
+      "tip": "来自棒球"
+    },
+    {
+      "word": "negatory",
+      "meaning": "不行（俏皮说法）",
+      "example": "Can I borrow your car? — Negatory.",
+      "example_cn": "能借你的车吗？——不行。",
+      "tip": "模仿对讲机用语"
+    },
+    {
+      "word": "toasty",
+      "meaning": "暖和的",
+      "example": "It's nice and toasty by the fire.",
+      "example_cn": "火炉边暖暖和和的。",
+      "tip": ""
+    },
+    {
+      "word": "ditch",
+      "meaning": "扔掉；甩掉",
+      "example": "I ditched my coat because it was so warm.",
+      "example_cn": "太暖和了，我把外套脱了。",
+      "tip": "ditch class = 逃课"
+    },
+    {
+      "word": "shoo",
+      "meaning": "去去（赶人走）",
+      "example": "Shoo! Go and play outside.",
+      "example_cn": "去去，出去玩。",
+      "tip": ""
     }
   ],
   "口语高分词": [
@@ -4551,6 +4614,48 @@
       "example": "It's too early to draw a conclusion.",
       "example_cn": "现在下结论还太早。",
       "tip": "Task 1 结尾常用"
+    },
+    {
+      "word": "seize the day",
+      "meaning": "抓住今天；及时行乐",
+      "example": "Stop waiting and seize the day!",
+      "example_cn": "别再等了，抓住今天！",
+      "tip": "拉丁语 carpe diem"
+    },
+    {
+      "word": "a wake-up call",
+      "meaning": "警钟",
+      "example": "Failing that test was a wake-up call.",
+      "example_cn": "那次考试没过给我敲响了警钟。",
+      "tip": "Part 2 讲转折点很好用"
+    },
+    {
+      "word": "ambush",
+      "meaning": "伏击；突袭",
+      "example": "I felt ambushed by all their questions.",
+      "example_cn": "他们一连串的问题让我措手不及。",
+      "tip": ""
+    },
+    {
+      "word": "sate my curiosity",
+      "meaning": "满足我的好奇心",
+      "example": "Just tell me — sate my curiosity.",
+      "example_cn": "告诉我吧，满足一下我的好奇心。",
+      "tip": "更常说 satisfy my curiosity"
+    },
+    {
+      "word": "a bit of a hike",
+      "meaning": "有点远（得走一段）",
+      "example": "The station is a bit of a hike from here.",
+      "example_cn": "车站离这儿有点远。",
+      "tip": "英式口语常用"
+    },
+    {
+      "word": "like a moth to a flame",
+      "meaning": "像飞蛾扑火般被吸引",
+      "example": "Tourists flock to it like a moth to a flame.",
+      "example_cn": "游客像飞蛾扑火一样涌向那里。",
+      "tip": ""
     },
     {
       "word": "boost the mood",
