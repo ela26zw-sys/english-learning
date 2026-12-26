@@ -2337,6 +2337,76 @@
       "example": "The kids are having a sleepover.",
       "example_cn": "孩子们在朋友家过夜。",
       "tip": ""
+    },
+    {
+      "word": "scoot over",
+      "meaning": "挪一挪（腾位置）",
+      "example": "Can you scoot over a bit?",
+      "example_cn": "你能挪一挪吗？",
+      "tip": "也说 scooch over"
+    },
+    {
+      "word": "dingus",
+      "meaning": "笨蛋（无恶意）",
+      "example": "Put your shirt back on, you dingus!",
+      "example_cn": "把衣服穿回去，你个笨蛋！",
+      "tip": ""
+    },
+    {
+      "word": "use your words",
+      "meaning": "有话就说出来",
+      "example": "Don't just sigh — use your words.",
+      "example_cn": "别光叹气，有话直说。",
+      "tip": "原是大人对小孩说的话"
+    },
+    {
+      "word": "bada bing, bada boom",
+      "meaning": "一下就搞定",
+      "example": "Add water, stir — bada bing, bada boom!",
+      "example_cn": "加水，搅拌，搞定！",
+      "tip": ""
+    },
+    {
+      "word": "whoopsie",
+      "meaning": "哎呀（小失误）",
+      "example": "Whoopsie, I dropped it.",
+      "example_cn": "哎呀，掉了。",
+      "tip": "= oops"
+    },
+    {
+      "word": "leave you be",
+      "meaning": "不打扰你了",
+      "example": "I'll leave you be.",
+      "example_cn": "那我不打扰你了。",
+      "tip": ""
+    },
+    {
+      "word": "pay … no mind",
+      "meaning": "别在意……",
+      "example": "Don't pay me any mind.",
+      "example_cn": "别管我。",
+      "tip": "pay sb no mind = 不理会某人"
+    },
+    {
+      "word": "save your breath",
+      "meaning": "别白费口舌了",
+      "example": "Save your breath — I've made up my mind.",
+      "example_cn": "别白费口舌了，我已经决定了。",
+      "tip": ""
+    },
+    {
+      "word": "hear someone out",
+      "meaning": "听某人把话说完",
+      "example": "Please, just hear me out.",
+      "example_cn": "求你了，听我把话说完。",
+      "tip": ""
+    },
+    {
+      "word": "you said it",
+      "meaning": "你说得太对了",
+      "example": "This weather is awful. — You said it.",
+      "example_cn": "这天气太糟了。——可不是嘛。",
+      "tip": ""
     }
   ],
   "口语高分词": [
@@ -4425,6 +4495,62 @@
       "example": "Stop being so wishy-washy and just pick one!",
       "example_cn": "别磨磨唧唧的，赶紧选一个！",
       "tip": "口语考试最忌讳 wishy-washy 的回答"
+    },
+    {
+      "word": "cramped",
+      "meaning": "狭窄的；拥挤的",
+      "example": "My first flat in London was really cramped.",
+      "example_cn": "我在伦敦的第一套公寓特别挤。",
+      "tip": "Part 2 描述住处必备"
+    },
+    {
+      "word": "remorseful",
+      "meaning": "懊悔的",
+      "example": "He felt remorseful about lying.",
+      "example_cn": "他对撒谎感到懊悔。",
+      "tip": ""
+    },
+    {
+      "word": "wall to wall",
+      "meaning": "满满当当",
+      "example": "The room was wall to wall with books.",
+      "example_cn": "房间里堆满了书。",
+      "tip": ""
+    },
+    {
+      "word": "soggy",
+      "meaning": "湿透的；湿软的",
+      "example": "My shoes were soggy after the rain.",
+      "example_cn": "下完雨我的鞋湿透了。",
+      "tip": "soggy chips = 软塌塌的薯条"
+    },
+    {
+      "word": "be swayed",
+      "meaning": "被说动；动摇",
+      "example": "I won't be swayed by advertising.",
+      "example_cn": "我不会被广告左右。",
+      "tip": ""
+    },
+    {
+      "word": "the utmost respect",
+      "meaning": "最大的尊重",
+      "example": "I have the utmost respect for my teachers.",
+      "example_cn": "我对老师怀有最大的敬意。",
+      "tip": "写作、口语都显正式"
+    },
+    {
+      "word": "it never occurred to me",
+      "meaning": "我从没想到",
+      "example": "It never occurred to me to ask for help.",
+      "example_cn": "我从没想过要求助。",
+      "tip": ""
+    },
+    {
+      "word": "draw a conclusion",
+      "meaning": "得出结论",
+      "example": "It's too early to draw a conclusion.",
+      "example_cn": "现在下结论还太早。",
+      "tip": "Task 1 结尾常用"
     },
     {
       "word": "boost the mood",
