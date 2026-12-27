@@ -2563,6 +2563,104 @@
       "tip": "break 在口语里可指让人卡壳、宕机"
     },
     {
+      "word": "in La La Land",
+      "meaning": "心不在焉；做白日梦",
+      "example": "Sorry, I was in La La Land for a second.",
+      "example_cn": "抱歉，我刚走神了。",
+      "tip": "也指想法不切实际"
+    },
+    {
+      "word": "a hot minute",
+      "meaning": "好一阵子；一小会儿",
+      "example": "I haven't seen her in a hot minute.",
+      "example_cn": "我好久没见她了。",
+      "tip": "美式俚语，看语境可长可短"
+    },
+    {
+      "word": "punching bag",
+      "meaning": "出气筒",
+      "example": "I'm not your punching bag!",
+      "example_cn": "我不是你的出气筒！",
+      "tip": ""
+    },
+    {
+      "word": "that's what's up",
+      "meaning": "这就对了；太棒了",
+      "example": "You passed? That's what's up!",
+      "example_cn": "你过了？太棒了！",
+      "tip": ""
+    },
+    {
+      "word": "when nature calls",
+      "meaning": "想上厕所时",
+      "example": "I'll go when nature calls.",
+      "example_cn": "想上厕所时我就去。",
+      "tip": "委婉说法"
+    },
+    {
+      "word": "say what",
+      "meaning": "啥？（表示惊讶）",
+      "example": "He quit his job? Say what?",
+      "example_cn": "他辞职了？啥？",
+      "tip": ""
+    },
+    {
+      "word": "no harm done",
+      "meaning": "没关系；没造成损失",
+      "example": "Sorry I bumped you! — No harm done.",
+      "example_cn": "抱歉撞到你了！——没事。",
+      "tip": ""
+    },
+    {
+      "word": "super duper",
+      "meaning": "超级（孩子气的加强）",
+      "example": "It's super duper cold today.",
+      "example_cn": "今天超级超级冷。",
+      "tip": ""
+    },
+    {
+      "word": "crabby",
+      "meaning": "脾气坏的",
+      "example": "Don't get crabby with me!",
+      "example_cn": "别冲我发脾气！",
+      "tip": "= cranky / grumpy"
+    },
+    {
+      "word": "hit the hay",
+      "meaning": "上床睡觉",
+      "example": "I'm exhausted — time to hit the hay.",
+      "example_cn": "累死了，该睡了。",
+      "tip": "也说 hit the sack"
+    },
+    {
+      "word": "not a chance",
+      "meaning": "门儿都没有",
+      "example": "Lend you my phone? Not a chance.",
+      "example_cn": "借你手机？门儿都没有。",
+      "tip": ""
+    },
+    {
+      "word": "peace",
+      "meaning": "回见（道别）",
+      "example": "Gotta go. Peace!",
+      "example_cn": "我得走了，回见！",
+      "tip": "= peace out"
+    },
+    {
+      "word": "nosy",
+      "meaning": "爱打听的；多管闲事的",
+      "example": "My neighbour is so nosy.",
+      "example_cn": "我邻居特别爱打听别人的事。",
+      "tip": "nosy neighbour 是常见搭配"
+    },
+    {
+      "word": "sounds about right",
+      "meaning": "听起来差不多就是这样",
+      "example": "It took two hours? Sounds about right.",
+      "example_cn": "花了两个小时？差不多吧。",
+      "tip": ""
+    },
+    {
       "word": "leave it to … to",
       "meaning": "也只有……才会",
       "example": "Leave it to my brother to forget his keys again.",
@@ -4824,6 +4922,34 @@
       "example": "You're welcome to join us.",
       "example_cn": "欢迎你加入我们。",
       "tip": "比 you can 更客气"
+    },
+    {
+      "word": "hold it in",
+      "meaning": "憋着；忍住",
+      "example": "Don't hold it in — just tell me how you feel.",
+      "example_cn": "别憋着，告诉我你的感受吧。",
+      "tip": "也可指憋尿、憋情绪"
+    },
+    {
+      "word": "keep your chin up",
+      "meaning": "打起精神；别灰心",
+      "example": "Keep your chin up — things will get better.",
+      "example_cn": "别灰心，一切都会好起来的。",
+      "tip": "安慰人很地道"
+    },
+    {
+      "word": "to some extent",
+      "meaning": "在某种程度上",
+      "example": "I agree with that to some extent.",
+      "example_cn": "我在某种程度上同意这个观点。",
+      "tip": "Part 3、写作必备"
+    },
+    {
+      "word": "relate to",
+      "meaning": "理解；产生共鸣",
+      "example": "I can really relate to that.",
+      "example_cn": "我特别有同感。",
+      "tip": "relatable = 让人有共鸣的"
     },
     {
       "word": "boost the mood",
