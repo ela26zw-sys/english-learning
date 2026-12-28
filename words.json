@@ -2752,6 +2752,111 @@
       "tip": "剧里 dishing your cheese = 说土味情话"
     },
     {
+      "word": "stall",
+      "meaning": "拖住（某人）；拖延时间",
+      "example": "Can you stall him for five minutes?",
+      "example_cn": "你能拖住他五分钟吗？",
+      "tip": ""
+    },
+    {
+      "word": "cook up",
+      "meaning": "策划；编造",
+      "example": "What plan have you cooked up this time?",
+      "example_cn": "你这次又策划了什么计划？",
+      "tip": "cook up an excuse = 编借口"
+    },
+    {
+      "word": "much obliged",
+      "meaning": "多谢（客气、老派）",
+      "example": "Thanks for the lift. Much obliged.",
+      "example_cn": "谢谢你送我，多谢了。",
+      "tip": "有点老派的礼貌说法"
+    },
+    {
+      "word": "back me up",
+      "meaning": "帮我说句话；支持我",
+      "example": "Back me up here — I'm right, aren't I?",
+      "example_cn": "帮我说句话，我说得对吧？",
+      "tip": ""
+    },
+    {
+      "word": "you'll be golden",
+      "meaning": "那就没问题了",
+      "example": "Set two alarms and you'll be golden.",
+      "example_cn": "定两个闹钟就没问题了。",
+      "tip": ""
+    },
+    {
+      "word": "cut it",
+      "meaning": "够用；行得通",
+      "example": "One alarm just doesn't cut it.",
+      "example_cn": "一个闹钟根本不够用。",
+      "tip": "常用否定：doesn't cut it"
+    },
+    {
+      "word": "I don't do mornings",
+      "meaning": "我早上起不来",
+      "example": "Don't call before ten — I don't do mornings.",
+      "example_cn": "十点前别打电话，我早上起不来。",
+      "tip": ""
+    },
+    {
+      "word": "I owe you one",
+      "meaning": "我欠你一个人情",
+      "example": "Thanks for covering for me — I owe you one.",
+      "example_cn": "谢谢你帮我顶班，欠你个人情。",
+      "tip": ""
+    },
+    {
+      "word": "up and at 'em",
+      "meaning": "起床干活啦",
+      "example": "Come on, up and at 'em!",
+      "example_cn": "快点，起床啦！",
+      "tip": "剧里写成 up and at him"
+    },
+    {
+      "word": "give me a shout",
+      "meaning": "有事叫我；联系我",
+      "example": "If you need anything, give me a shout.",
+      "example_cn": "有什么需要就叫我。",
+      "tip": "英式超常用；剧里听成 give me a shot"
+    },
+    {
+      "word": "I'm all ears",
+      "meaning": "我洗耳恭听",
+      "example": "Go on, I'm all ears.",
+      "example_cn": "说吧，我洗耳恭听。",
+      "tip": ""
+    },
+    {
+      "word": "down in the dumps",
+      "meaning": "情绪低落",
+      "example": "Why are you so down in the dumps?",
+      "example_cn": "你怎么这么闷闷不乐？",
+      "tip": ""
+    },
+    {
+      "word": "goofball",
+      "meaning": "活宝；搞笑的家伙",
+      "example": "My brother is such a goofball.",
+      "example_cn": "我弟真是个活宝。",
+      "tip": ""
+    },
+    {
+      "word": "pest",
+      "meaning": "讨厌鬼",
+      "example": "Stop being such a pest!",
+      "example_cn": "别这么烦人！",
+      "tip": ""
+    },
+    {
+      "word": "cool deal",
+      "meaning": "好嘞；不错",
+      "example": "You'll pick me up at six? Cool deal.",
+      "example_cn": "你六点来接我？好嘞。",
+      "tip": "美式随意说法"
+    },
+    {
       "word": "nosy",
       "meaning": "爱打听的；多管闲事的",
       "example": "My neighbour is so nosy.",
@@ -5167,6 +5272,90 @@
       "example": "Be honest — I won't be offended.",
       "example_cn": "说实话吧，我不会介意的。",
       "tip": ""
+    },
+    {
+      "word": "to be on the safe side",
+      "meaning": "为保险起见",
+      "example": "Take an umbrella, just to be on the safe side.",
+      "example_cn": "带把伞吧，以防万一。",
+      "tip": ""
+    },
+    {
+      "word": "a vicious cycle",
+      "meaning": "恶性循环",
+      "example": "Stress and poor sleep can become a vicious cycle.",
+      "example_cn": "压力和失眠可能形成恶性循环。",
+      "tip": "Task 2 高频"
+    },
+    {
+      "word": "beyond repair",
+      "meaning": "无法修复",
+      "example": "My phone is broken beyond repair.",
+      "example_cn": "我的手机坏到修不好了。",
+      "tip": ""
+    },
+    {
+      "word": "bleary-eyed",
+      "meaning": "睡眼惺忪的",
+      "example": "She came down to breakfast bleary-eyed.",
+      "example_cn": "她睡眼惺忪地下来吃早饭。",
+      "tip": ""
+    },
+    {
+      "word": "I digress",
+      "meaning": "扯远了",
+      "example": "But I digress — back to the question.",
+      "example_cn": "不过我扯远了，回到问题上。",
+      "tip": "口语考试跑题时可用"
+    },
+    {
+      "word": "the damage is done",
+      "meaning": "木已成舟",
+      "example": "I've already said it, so the damage is done.",
+      "example_cn": "我已经说出口了，木已成舟。",
+      "tip": ""
+    },
+    {
+      "word": "laugh until my sides hurt",
+      "meaning": "笑到肚子疼",
+      "example": "The film made me laugh until my sides hurt.",
+      "example_cn": "那部电影让我笑到肚子疼。",
+      "tip": "Part 2 讲喜剧好用"
+    },
+    {
+      "word": "quench my thirst",
+      "meaning": "解渴",
+      "example": "Nothing quenches my thirst like cold water.",
+      "example_cn": "没有什么比冷水更解渴。",
+      "tip": ""
+    },
+    {
+      "word": "courteous",
+      "meaning": "有礼貌的；客气的",
+      "example": "He's always courteous to strangers.",
+      "example_cn": "他对陌生人总是很有礼貌。",
+      "tip": "比 polite 更正式"
+    },
+    {
+      "word": "misinterpret",
+      "meaning": "误解",
+      "example": "Please don't misinterpret what I said.",
+      "example_cn": "请别误解我的话。",
+      "tip": ""
+    },
+    {
+      "word": "that's news to me",
+      "meaning": "这我还是第一次听说",
+      "example": "We have a test today? That's news to me.",
+      "example_cn": "今天有测验？我还是第一次听说。",
+      "tip": ""
+    },
+    {
+      "word": "pace yourself",
+      "meaning": "悠着点；别一开始太猛",
+      "example": "It's a long race, so pace yourself.",
+      "example_cn": "比赛很长，别一开始就太猛。",
+      "tip": "跑步时很实用"
     },
     {
       "word": "boost the mood",
