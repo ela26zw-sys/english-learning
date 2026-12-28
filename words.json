@@ -2647,6 +2647,55 @@
       "tip": "= peace out"
     },
     {
+      "word": "well, duh",
+      "meaning": "废话，这还用说",
+      "example": "Is it cold? Well, duh!",
+      "example_cn": "冷吗？废话！",
+      "tip": "like, duh 同义"
+    },
+    {
+      "word": "tight with",
+      "meaning": "和……很铁",
+      "example": "She's really tight with her flatmates.",
+      "example_cn": "她和室友关系很铁。",
+      "tip": ""
+    },
+    {
+      "word": "vent",
+      "meaning": "发泄；吐槽",
+      "example": "You can vent to me anytime.",
+      "example_cn": "你随时可以找我吐槽。",
+      "tip": "vent your frustration = 发泄不满"
+    },
+    {
+      "word": "mission accomplished",
+      "meaning": "任务完成！",
+      "example": "Bought all the presents — mission accomplished!",
+      "example_cn": "礼物全买齐了，任务完成！",
+      "tip": ""
+    },
+    {
+      "word": "a bite",
+      "meaning": "（有人）上钩；有回应",
+      "example": "We put up the ad, but no bites yet.",
+      "example_cn": "广告贴出去了，但还没人回应。",
+      "tip": "来自钓鱼"
+    },
+    {
+      "word": "stand aside",
+      "meaning": "让开；靠边",
+      "example": "Stand aside, let me try.",
+      "example_cn": "让开，我来试试。",
+      "tip": ""
+    },
+    {
+      "word": "stag beetle",
+      "meaning": "锹甲；鹿角虫",
+      "example": "My little brother loves stag beetles.",
+      "example_cn": "我弟弟特别喜欢锹甲。",
+      "tip": "stag = 雄鹿；英式 stag do = 男士婚前派对"
+    },
+    {
       "word": "nosy",
       "meaning": "爱打听的；多管闲事的",
       "example": "My neighbour is so nosy.",
@@ -4950,6 +4999,69 @@
       "example": "I can really relate to that.",
       "example_cn": "我特别有同感。",
       "tip": "relatable = 让人有共鸣的"
+    },
+    {
+      "word": "go about it",
+      "meaning": "着手做；处理",
+      "example": "I want to help, but I don't know how to go about it.",
+      "example_cn": "我想帮忙，但不知道从何下手。",
+      "tip": "Part 2/3 很好用"
+    },
+    {
+      "word": "feel obligated",
+      "meaning": "觉得有义务；觉得不得不",
+      "example": "Please don't feel obligated to come.",
+      "example_cn": "你不来也完全没关系。",
+      "tip": ""
+    },
+    {
+      "word": "in a nutshell",
+      "meaning": "简而言之",
+      "example": "In a nutshell, it was a disaster.",
+      "example_cn": "简而言之，那就是一场灾难。",
+      "tip": "Part 3 总结常用"
+    },
+    {
+      "word": "power through",
+      "meaning": "咬牙坚持下去",
+      "example": "I was tired, but I powered through.",
+      "example_cn": "我很累，但还是咬牙坚持了下来。",
+      "tip": ""
+    },
+    {
+      "word": "pour your heart out",
+      "meaning": "倾诉心声",
+      "example": "She poured her heart out to me.",
+      "example_cn": "她向我倾诉了心事。",
+      "tip": ""
+    },
+    {
+      "word": "better than nothing",
+      "meaning": "总比没有好",
+      "example": "It's only five pounds, but it's better than nothing.",
+      "example_cn": "只有五镑，但总比没有好。",
+      "tip": ""
+    },
+    {
+      "word": "eye-catching",
+      "meaning": "引人注目的",
+      "example": "The poster is really eye-catching.",
+      "example_cn": "这张海报特别吸引眼球。",
+      "tip": "Task 1 / 广告话题可用"
+    },
+    {
+      "word": "secluded",
+      "meaning": "僻静的；隐蔽的",
+      "example": "We found a secluded beach.",
+      "example_cn": "我们找到了一个僻静的海滩。",
+      "tip": "Part 2 描述地点好用"
+    },
+    {
+      "word": "off limits",
+      "meaning": "禁止进入的；不许碰的",
+      "example": "This area is off limits to students.",
+      "example_cn": "这个区域学生禁止进入。",
+      "tip": ""
     },
     {
       "word": "boost the mood",
