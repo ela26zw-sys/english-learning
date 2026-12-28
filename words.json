@@ -2990,6 +2990,48 @@
       "tip": ""
     },
     {
+      "word": "left and right",
+      "meaning": "接二连三；到处",
+      "example": "He keeps losing buttons left and right.",
+      "example_cn": "他接二连三地掉扣子。",
+      "tip": ""
+    },
+    {
+      "word": "I'll pass",
+      "meaning": "我就不了",
+      "example": "Want some? — Thanks, I'll pass.",
+      "example_cn": "要来点吗？——谢谢，我就不了。",
+      "tip": "礼貌拒绝"
+    },
+    {
+      "word": "cop-out",
+      "meaning": "逃避的借口",
+      "example": "Saying you're busy is a cop-out.",
+      "example_cn": "说你忙只是个借口。",
+      "tip": "cop out = 逃避"
+    },
+    {
+      "word": "chum",
+      "meaning": "老朋友；伙计",
+      "example": "Don't call me chum!",
+      "example_cn": "别叫我伙计！",
+      "tip": "有点老派"
+    },
+    {
+      "word": "I want in",
+      "meaning": "算我一个",
+      "example": "You're planning a trip? I want in!",
+      "example_cn": "你们在计划旅行？算我一个！",
+      "tip": "= count me in"
+    },
+    {
+      "word": "read someone's palm",
+      "meaning": "看手相",
+      "example": "She offered to read my palm.",
+      "example_cn": "她说要给我看手相。",
+      "tip": "剧里字幕把 palm 听成了 poem"
+    },
+    {
       "word": "nosy",
       "meaning": "爱打听的；多管闲事的",
       "example": "My neighbour is so nosy.",
@@ -5622,6 +5664,62 @@
       "example": "Not applying would be a wasted opportunity.",
       "example_cn": "不去申请就白白浪费了机会。",
       "tip": ""
+    },
+    {
+      "word": "craftsmanship",
+      "meaning": "手艺；工艺",
+      "example": "The craftsmanship is amazing.",
+      "example_cn": "这手艺太厉害了。",
+      "tip": ""
+    },
+    {
+      "word": "handy",
+      "meaning": "随手可得的；方便的",
+      "example": "Do you have a pen handy?",
+      "example_cn": "你手边有笔吗？",
+      "tip": "come in handy = 派上用场"
+    },
+    {
+      "word": "first-rate",
+      "meaning": "一流的",
+      "example": "The service was first-rate.",
+      "example_cn": "服务一流。",
+      "tip": "= top-notch"
+    },
+    {
+      "word": "treat you to",
+      "meaning": "请你（吃喝）",
+      "example": "Let me treat you to lunch.",
+      "example_cn": "我请你吃午饭吧。",
+      "tip": "My treat! = 我请客！"
+    },
+    {
+      "word": "show my gratitude",
+      "meaning": "表达感激",
+      "example": "I bought her flowers to show my gratitude.",
+      "example_cn": "我买了花向她表达感谢。",
+      "tip": ""
+    },
+    {
+      "word": "colossal",
+      "meaning": "巨大的",
+      "example": "That cake is colossal!",
+      "example_cn": "那蛋糕也太大了！",
+      "tip": "比 huge 更夸张"
+    },
+    {
+      "word": "unprecedented",
+      "meaning": "前所未有的",
+      "example": "The pandemic caused unprecedented disruption.",
+      "example_cn": "疫情造成了前所未有的混乱。",
+      "tip": "Task 2 高分词"
+    },
+    {
+      "word": "a stone's throw",
+      "meaning": "离得很近",
+      "example": "My flat is a stone's throw from the station.",
+      "example_cn": "我的公寓离车站很近。",
+      "tip": "Part 2 描述地点好用"
     },
     {
       "word": "boost the mood",
