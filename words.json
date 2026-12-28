@@ -3032,6 +3032,83 @@
       "tip": "剧里字幕把 palm 听成了 poem"
     },
     {
+      "word": "rave about",
+      "meaning": "大夸特夸",
+      "example": "She keeps raving about that new café.",
+      "example_cn": "她一直在夸那家新咖啡馆。",
+      "tip": "rave reviews = 好评如潮"
+    },
+    {
+      "word": "are you keeping up",
+      "meaning": "跟得上吗",
+      "example": "Are you keeping up, or should I slow down?",
+      "example_cn": "你跟得上吗？要不要我说慢点？",
+      "tip": ""
+    },
+    {
+      "word": "rope someone into",
+      "meaning": "硬拉某人做某事",
+      "example": "My friend roped me into helping her move.",
+      "example_cn": "朋友硬拉我帮她搬家。",
+      "tip": ""
+    },
+    {
+      "word": "you bet",
+      "meaning": "当然；没问题",
+      "example": "Can you keep it cold? — You bet.",
+      "example_cn": "能帮我冷藏吗？——当然。",
+      "tip": ""
+    },
+    {
+      "word": "conk out",
+      "meaning": "昏睡过去；（机器）坏掉",
+      "example": "I conked out on the sofa.",
+      "example_cn": "我在沙发上睡死过去了。",
+      "tip": "也指车、机器突然坏了"
+    },
+    {
+      "word": "chop chop",
+      "meaning": "快点快点",
+      "example": "Chop chop, we're late!",
+      "example_cn": "快点快点，我们迟到了！",
+      "tip": ""
+    },
+    {
+      "word": "quit dawdling",
+      "meaning": "别磨蹭了",
+      "example": "Quit dawdling and get your coat!",
+      "example_cn": "别磨蹭了，拿外套！",
+      "tip": "dawdle = 磨蹭"
+    },
+    {
+      "word": "out like a light",
+      "meaning": "一下就睡着了",
+      "example": "I was out like a light by ten.",
+      "example_cn": "我十点就倒头睡着了。",
+      "tip": ""
+    },
+    {
+      "word": "uncalled for",
+      "meaning": "没必要的；过分的",
+      "example": "That comment was totally uncalled for.",
+      "example_cn": "那句话完全没必要说。",
+      "tip": ""
+    },
+    {
+      "word": "leave me out of it",
+      "meaning": "别把我扯进去",
+      "example": "You two can argue — leave me out of it.",
+      "example_cn": "你俩吵吧，别把我扯进去。",
+      "tip": ""
+    },
+    {
+      "word": "compliments of",
+      "meaning": "由……赠送",
+      "example": "The dessert is compliments of the chef.",
+      "example_cn": "甜点是主厨赠送的。",
+      "tip": "complimentary = 免费赠送的"
+    },
+    {
       "word": "nosy",
       "meaning": "爱打听的；多管闲事的",
       "example": "My neighbour is so nosy.",
@@ -5720,6 +5797,62 @@
       "example": "My flat is a stone's throw from the station.",
       "example_cn": "我的公寓离车站很近。",
       "tip": "Part 2 描述地点好用"
+    },
+    {
+      "word": "small talk",
+      "meaning": "闲聊；客套话",
+      "example": "I'm not great at small talk.",
+      "example_cn": "我不太擅长闲聊。",
+      "tip": "Part 1 很常见的话题"
+    },
+    {
+      "word": "bright-eyed",
+      "meaning": "神采奕奕的",
+      "example": "She arrived bright-eyed and eager to learn.",
+      "example_cn": "她神采奕奕地来了，满心想学东西。",
+      "tip": "bright-eyed and bushy-tailed = 精神抖擞"
+    },
+    {
+      "word": "tolerate",
+      "meaning": "容忍",
+      "example": "I can't tolerate rudeness.",
+      "example_cn": "我无法容忍无礼。",
+      "tip": ""
+    },
+    {
+      "word": "let sleeping dogs lie",
+      "meaning": "别惹麻烦；别旧事重提",
+      "example": "It's best to let sleeping dogs lie.",
+      "example_cn": "最好别再去惹事了。",
+      "tip": "剧里改成 let sleeping demons lie"
+    },
+    {
+      "word": "as much to blame",
+      "meaning": "同样有责任",
+      "example": "You're as much to blame as I am.",
+      "example_cn": "你和我一样有责任。",
+      "tip": ""
+    },
+    {
+      "word": "a change of heart",
+      "meaning": "改变主意；回心转意",
+      "example": "He had a change of heart and agreed to help.",
+      "example_cn": "他改变了主意，同意帮忙。",
+      "tip": ""
+    },
+    {
+      "word": "elaborate",
+      "meaning": "详细说明",
+      "example": "Could you elaborate on that?",
+      "example_cn": "你能详细说说吗？",
+      "tip": "Part 3 考官常问 Can you elaborate?"
+    },
+    {
+      "word": "absurd",
+      "meaning": "荒谬的",
+      "example": "That idea is absurd.",
+      "example_cn": "那个想法很荒谬。",
+      "tip": ""
     },
     {
       "word": "boost the mood",
