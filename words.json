@@ -2696,6 +2696,62 @@
       "tip": "stag = 雄鹿；英式 stag do = 男士婚前派对"
     },
     {
+      "word": "let me stop you right there",
+      "meaning": "打住，先停一下",
+      "example": "Let me stop you right there — that's not true.",
+      "example_cn": "打住，那不是真的。",
+      "tip": "打断别人时用"
+    },
+    {
+      "word": "slim to none",
+      "meaning": "几乎为零",
+      "example": "His chances of winning are slim to none.",
+      "example_cn": "他获胜的机会几乎为零。",
+      "tip": "slim chance = 机会很小"
+    },
+    {
+      "word": "what's it to you",
+      "meaning": "关你什么事",
+      "example": "Why do you care? What's it to you?",
+      "example_cn": "你管那么多干嘛？关你什么事？",
+      "tip": ""
+    },
+    {
+      "word": "take a hike",
+      "meaning": "走开",
+      "example": "Nobody wants you here, so take a hike.",
+      "example_cn": "没人欢迎你，走开吧。",
+      "tip": "比 get lost 稍委婉"
+    },
+    {
+      "word": "up for grabs",
+      "meaning": "谁都可以争取",
+      "example": "The last ticket is up for grabs.",
+      "example_cn": "最后一张票谁抢到算谁的。",
+      "tip": ""
+    },
+    {
+      "word": "I'm out of here",
+      "meaning": "我走了",
+      "example": "This party is boring. I'm out of here.",
+      "example_cn": "这派对太无聊了，我走了。",
+      "tip": "口语常说 I'm outta here"
+    },
+    {
+      "word": "hot stuff",
+      "meaning": "帅哥；美女（调侃）",
+      "example": "Looking good, hot stuff!",
+      "example_cn": "看起来不错啊，帅哥！",
+      "tip": "开玩笑的称呼"
+    },
+    {
+      "word": "cheesy",
+      "meaning": "俗套的；土味的",
+      "example": "That pickup line is so cheesy.",
+      "example_cn": "那句搭讪的话太土了。",
+      "tip": "剧里 dishing your cheese = 说土味情话"
+    },
+    {
       "word": "nosy",
       "meaning": "爱打听的；多管闲事的",
       "example": "My neighbour is so nosy.",
@@ -5061,6 +5117,55 @@
       "meaning": "禁止进入的；不许碰的",
       "example": "This area is off limits to students.",
       "example_cn": "这个区域学生禁止进入。",
+      "tip": ""
+    },
+    {
+      "word": "nonchalantly",
+      "meaning": "若无其事地",
+      "example": "She nonchalantly walked past.",
+      "example_cn": "她若无其事地走了过去。",
+      "tip": "形容词 nonchalant"
+    },
+    {
+      "word": "make the first move",
+      "meaning": "主动迈出第一步",
+      "example": "I was too shy to make the first move.",
+      "example_cn": "我太害羞了，不敢主动。",
+      "tip": ""
+    },
+    {
+      "word": "go out the window",
+      "meaning": "化为泡影；被抛到脑后",
+      "example": "All my plans went out the window.",
+      "example_cn": "我所有的计划都泡汤了。",
+      "tip": "剧里是 went right out the window"
+    },
+    {
+      "word": "on a regular basis",
+      "meaning": "经常地；定期地",
+      "example": "I go running on a regular basis.",
+      "example_cn": "我经常跑步。",
+      "tip": "比 often 正式，Part 1 好用"
+    },
+    {
+      "word": "by all means",
+      "meaning": "当然可以；请便",
+      "example": "Can I sit here? — By all means.",
+      "example_cn": "我能坐这儿吗？——当然可以。",
+      "tip": "礼貌的同意"
+    },
+    {
+      "word": "good things come to those who wait",
+      "meaning": "耐心等待会有好结果",
+      "example": "Be patient — good things come to those who wait.",
+      "example_cn": "耐心点，好事多磨。",
+      "tip": ""
+    },
+    {
+      "word": "I won't be offended",
+      "meaning": "我不会介意的",
+      "example": "Be honest — I won't be offended.",
+      "example_cn": "说实话吧，我不会介意的。",
       "tip": ""
     },
     {
