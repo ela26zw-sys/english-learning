@@ -2857,6 +2857,104 @@
       "tip": "美式随意说法"
     },
     {
+      "word": "snag",
+      "meaning": "迅速拿到；抢到",
+      "example": "I'll snag us some seats.",
+      "example_cn": "我去给我们抢几个座位。",
+      "tip": "snag a bargain = 淘到便宜货"
+    },
+    {
+      "word": "totes",
+      "meaning": "完全（= totally）",
+      "example": "That's totes amazing!",
+      "example_cn": "那简直太棒了！",
+      "tip": "很随意的年轻人用语"
+    },
+    {
+      "word": "trade ya",
+      "meaning": "跟你换",
+      "example": "I'll trade ya my apple for your crisps.",
+      "example_cn": "我拿苹果换你的薯片。",
+      "tip": "ya = you"
+    },
+    {
+      "word": "sucky",
+      "meaning": "很烂的；差劲的",
+      "example": "That was a sucky day.",
+      "example_cn": "那天真糟糕。",
+      "tip": ""
+    },
+    {
+      "word": "10-4",
+      "meaning": "收到",
+      "example": "Meet at six? — 10-4.",
+      "example_cn": "六点见？——收到。",
+      "tip": "对讲机用语，读 ten-four"
+    },
+    {
+      "word": "dopey",
+      "meaning": "傻乎乎的",
+      "example": "He had a big dopey grin on his face.",
+      "example_cn": "他脸上挂着傻乎乎的笑。",
+      "tip": ""
+    },
+    {
+      "word": "holy cow",
+      "meaning": "我的天哪",
+      "example": "Holy cow, look at that queue!",
+      "example_cn": "我的天，看那队排的！",
+      "tip": "比 holy crap 文明"
+    },
+    {
+      "word": "laugh off",
+      "meaning": "一笑置之",
+      "example": "She laughed off the criticism.",
+      "example_cn": "她对批评一笑置之。",
+      "tip": ""
+    },
+    {
+      "word": "stuffy",
+      "meaning": "拘谨古板的；闷的",
+      "example": "Don't be so stuffy — relax!",
+      "example_cn": "别这么拘谨，放松点！",
+      "tip": "a stuffy room = 不通风的房间"
+    },
+    {
+      "word": "I kid you not",
+      "meaning": "我没开玩笑",
+      "example": "I kid you not, it was 40 degrees.",
+      "example_cn": "我没开玩笑，当时 40 度。",
+      "tip": ""
+    },
+    {
+      "word": "airhead",
+      "meaning": "迷糊的人；没脑子的人",
+      "example": "Sometimes I'm a bit of an airhead.",
+      "example_cn": "我有时候有点迷糊。",
+      "tip": "有点不客气"
+    },
+    {
+      "word": "keep it rated G",
+      "meaning": "注意尺度",
+      "example": "Hey, keep it rated G!",
+      "example_cn": "喂，注意尺度！",
+      "tip": "G = 美国电影分级里的全年龄"
+    },
+    {
+      "word": "peas in a pod",
+      "meaning": "一模一样；形影不离",
+      "example": "Those two are like two peas in a pod.",
+      "example_cn": "那两个人像一个模子里刻出来的。",
+      "tip": ""
+    },
+    {
+      "word": "say it ain't so",
+      "meaning": "不会吧！",
+      "example": "You're leaving? Say it ain't so!",
+      "example_cn": "你要走了？不会吧！",
+      "tip": ""
+    },
+    {
       "word": "nosy",
       "meaning": "爱打听的；多管闲事的",
       "example": "My neighbour is so nosy.",
@@ -5356,6 +5454,104 @@
       "example": "It's a long race, so pace yourself.",
       "example_cn": "比赛很长，别一开始就太猛。",
       "tip": "跑步时很实用"
+    },
+    {
+      "word": "in your stead",
+      "meaning": "代替你",
+      "example": "I'll go in your stead.",
+      "example_cn": "我替你去。",
+      "tip": "正式说法，= instead of you"
+    },
+    {
+      "word": "straightforward",
+      "meaning": "直率的；简单明了的",
+      "example": "He's a very straightforward person.",
+      "example_cn": "他是个很直率的人。",
+      "tip": "形容事情：简单的"
+    },
+    {
+      "word": "make up with",
+      "meaning": "和……和好",
+      "example": "Did you make up with your sister?",
+      "example_cn": "你和你姐和好了吗？",
+      "tip": ""
+    },
+    {
+      "word": "blunt",
+      "meaning": "说话直接的",
+      "example": "To be blunt, the plan won't work.",
+      "example_cn": "说句直白的，这计划行不通。",
+      "tip": ""
+    },
+    {
+      "word": "a bold claim",
+      "meaning": "大胆的说法",
+      "example": "That's a bold claim — can you prove it?",
+      "example_cn": "这说法挺大胆的，你能证明吗？",
+      "tip": "Part 3 回应观点好用"
+    },
+    {
+      "word": "demeanour",
+      "meaning": "举止；神态",
+      "example": "She has a calm demeanour.",
+      "example_cn": "她举止沉稳。",
+      "tip": "美式拼写 demeanor"
+    },
+    {
+      "word": "glare daggers at",
+      "meaning": "狠狠瞪着",
+      "example": "She glared daggers at me.",
+      "example_cn": "她狠狠地瞪着我。",
+      "tip": "look daggers at sb 同义"
+    },
+    {
+      "word": "won't get you anywhere",
+      "meaning": "没用；不会有结果",
+      "example": "Shouting won't get you anywhere.",
+      "example_cn": "大喊大叫没用。",
+      "tip": ""
+    },
+    {
+      "word": "take someone by surprise",
+      "meaning": "让某人吃惊",
+      "example": "The news took me by surprise.",
+      "example_cn": "这消息让我很吃惊。",
+      "tip": ""
+    },
+    {
+      "word": "know … inside and out",
+      "meaning": "对……了如指掌",
+      "example": "She knows London inside and out.",
+      "example_cn": "她对伦敦了如指掌。",
+      "tip": ""
+    },
+    {
+      "word": "bridge the gap",
+      "meaning": "弥合差距",
+      "example": "We need to bridge the gap between rich and poor.",
+      "example_cn": "我们需要弥合贫富差距。",
+      "tip": "Task 2 高频"
+    },
+    {
+      "word": "take someone's side",
+      "meaning": "站在某人一边",
+      "example": "Why do you always take his side?",
+      "example_cn": "你为什么总站在他那边？",
+      "tip": ""
+    },
+    {
+      "word": "discretion",
+      "meaning": "谨慎；保密",
+      "example": "I'd appreciate your discretion.",
+      "example_cn": "请你保密，谢谢。",
+      "tip": "at your discretion = 由你决定"
+    },
+    {
+      "word": "walk in someone's shoes",
+      "meaning": "设身处地",
+      "example": "Try to walk in her shoes for a day.",
+      "example_cn": "试着站在她的角度想一想。",
+      "tip": ""
     },
     {
       "word": "boost the mood",
