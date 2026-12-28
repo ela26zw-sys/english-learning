@@ -3109,6 +3109,55 @@
       "tip": "complimentary = 免费赠送的"
     },
     {
+      "word": "gush",
+      "meaning": "滔滔不绝地夸",
+      "example": "She gushed about her new job.",
+      "example_cn": "她滔滔不绝地夸她的新工作。",
+      "tip": ""
+    },
+    {
+      "word": "buff",
+      "meaning": "……迷；发烧友",
+      "example": "He's a real horror buff.",
+      "example_cn": "他是个恐怖片迷。",
+      "tip": "film buff = 电影迷"
+    },
+    {
+      "word": "yours truly",
+      "meaning": "鄙人；本人（俏皮）",
+      "example": "Dinner was cooked by yours truly.",
+      "example_cn": "晚饭是本人亲手做的。",
+      "tip": "原是信件结尾的敬语"
+    },
+    {
+      "word": "good call",
+      "meaning": "好主意；明智的决定",
+      "example": "Bringing an umbrella was a good call.",
+      "example_cn": "带伞真是明智之举。",
+      "tip": "= good idea"
+    },
+    {
+      "word": "does not compute",
+      "meaning": "搞不懂；说不通",
+      "example": "Him? Cooking? Does not compute.",
+      "example_cn": "他？做饭？完全说不通。",
+      "tip": "模仿机器人说话"
+    },
+    {
+      "word": "get a whiff of",
+      "meaning": "闻到一点；察觉到",
+      "example": "I got a whiff of coffee.",
+      "example_cn": "我闻到了一股咖啡味。",
+      "tip": "也可指察觉到风声"
+    },
+    {
+      "word": "go ballistic",
+      "meaning": "暴跳如雷",
+      "example": "My mum went ballistic when she saw the mess.",
+      "example_cn": "我妈看到一团糟时气炸了。",
+      "tip": "英式也说 go mental"
+    },
+    {
       "word": "nosy",
       "meaning": "爱打听的；多管闲事的",
       "example": "My neighbour is so nosy.",
@@ -5853,6 +5902,62 @@
       "example": "That idea is absurd.",
       "example_cn": "那个想法很荒谬。",
       "tip": ""
+    },
+    {
+      "word": "phenomenal",
+      "meaning": "非凡的；了不起的",
+      "example": "The concert was phenomenal.",
+      "example_cn": "那场音乐会太精彩了。",
+      "tip": "替代 amazing"
+    },
+    {
+      "word": "a good read",
+      "meaning": "一本好看的书",
+      "example": "It's a really good read.",
+      "example_cn": "这本书真的很好看。",
+      "tip": "read 作名词"
+    },
+    {
+      "word": "be partial to",
+      "meaning": "偏爱",
+      "example": "I'm partial to a cup of tea in the afternoon.",
+      "example_cn": "我偏爱下午喝杯茶。",
+      "tip": "很英式的说法"
+    },
+    {
+      "word": "reign supreme",
+      "meaning": "称霸；独占鳌头",
+      "example": "In my opinion, Japanese horror reigns supreme.",
+      "example_cn": "在我看来，日本恐怖片称霸天下。",
+      "tip": ""
+    },
+    {
+      "word": "wear your heart on your sleeve",
+      "meaning": "喜怒形于色",
+      "example": "He wears his heart on his sleeve.",
+      "example_cn": "他什么情绪都写在脸上。",
+      "tip": "Part 2 描述性格好用"
+    },
+    {
+      "word": "like father, like son",
+      "meaning": "有其父必有其子",
+      "example": "He loves cooking too — like father, like son.",
+      "example_cn": "他也爱做饭，真是有其父必有其子。",
+      "tip": ""
+    },
+    {
+      "word": "irk",
+      "meaning": "使恼火",
+      "example": "His tone irked me a bit.",
+      "example_cn": "他的语气让我有点恼火。",
+      "tip": "形容词 irksome"
+    },
+    {
+      "word": "to your face",
+      "meaning": "当面",
+      "example": "If I have a problem, I'll tell you to your face.",
+      "example_cn": "我有意见会当面跟你说。",
+      "tip": "behind your back = 背地里"
     },
     {
       "word": "boost the mood",
