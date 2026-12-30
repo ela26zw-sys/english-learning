@@ -4177,6 +4177,198 @@
  },
  {
   "category": "美剧口语",
+  "word": "Special delivery!",
+  "meaning": "专程送达！（递礼物时说）",
+  "example": "Good! Both of you are here! Special delivery!",
+  "example_cn": "太好了，你们俩都在！专程送达！",
+  "tip": "送礼物时俏皮的开场"
+ },
+ {
+  "category": "美剧口语",
+  "word": "like a storm blew through",
+  "meaning": "像一阵风刮过（形容人来去匆匆）",
+  "example": "It's like a storm blew through here.",
+  "example_cn": "就像刚刮过一阵风。",
+  "tip": "形容人风风火火"
+ },
+ {
+  "category": "美剧口语",
+  "word": "nice to a fault",
+  "meaning": "好过头了",
+  "example": "He's nice to a fault, so he'll probably say it's awesome.",
+  "example_cn": "他人好过头了，大概会说很好吃。",
+  "tip": "generous to a fault 同理"
+ },
+ {
+  "category": "美剧口语",
+  "word": "gag",
+  "meaning": "作呕，想吐",
+  "example": "He'll probably say it's awesome even if he wants to gag.",
+  "example_cn": "就算他想吐，大概也会说很好吃。",
+  "tip": "gag 也有“段子、笑话”的意思"
+ },
+ {
+  "category": "美剧口语",
+  "word": "dig in",
+  "meaning": "开吃",
+  "example": "You don't mind if I go ahead and dig in, do you?",
+  "example_cn": "你不介意我先开吃吧？",
+  "tip": "请人吃饭说 Dig in!"
+ },
+ {
+  "category": "美剧口语",
+  "word": "hold my breath",
+  "meaning": "屏住呼吸，紧张地等",
+  "example": "I was kind of holding my breath for a hot minute there.",
+  "example_cn": "刚才我有好一会儿都提心吊胆的。",
+  "tip": "I'm not holding my breath = 我不抱希望"
+ },
+ {
+  "category": "美剧口语",
+  "word": "Fancy schmancy",
+  "meaning": "好高级哦（调侃）",
+  "example": "Fancy schmancy! This is great!",
+  "example_cn": "好高级！太棒了！",
+  "tip": "schm- 重复是美式调侃用法"
+ },
+ {
+  "category": "美剧口语",
+  "word": "diss",
+  "meaning": "贬低，说…坏话",
+  "example": "Don't diss your own gift.",
+  "example_cn": "别贬低你自己的礼物。",
+  "tip": "disrespect 的缩写，俚语"
+ },
+ {
+  "category": "美剧口语",
+  "word": "fret about",
+  "meaning": "为…发愁",
+  "example": "I was too focused on taste to fret about presentation.",
+  "example_cn": "我太专注味道，都没顾上外观。",
+  "tip": "Don't fret! = 别着急"
+ },
+ {
+  "category": "美剧口语",
+  "word": "chow down",
+  "meaning": "大吃特吃",
+  "example": "He's really chowing down.",
+  "example_cn": "他吃得真香。",
+  "tip": "chow = 吃的（俚语）"
+ },
+ {
+  "category": "美剧口语",
+  "word": "inhale",
+  "meaning": "狼吞虎咽（吃得飞快）",
+  "example": "Here, try one before I inhale them.",
+  "example_cn": "来，趁我还没一口吞光之前尝一个。",
+  "tip": "原意是吸入"
+ },
+ {
+  "category": "美剧口语",
+  "word": "by a long shot",
+  "meaning": "远远地，大大地",
+  "example": "Beats the practice batch. By a long shot.",
+  "example_cn": "比练习那批强多了。",
+  "tip": "not by a long shot = 差得远"
+ },
+ {
+  "category": "美剧口语",
+  "word": "Do you even have to ask?",
+  "meaning": "还用问吗？",
+  "example": "You're gonna eat it, right? Do you even have to ask?",
+  "example_cn": "你会吃的吧？——这还用问？",
+  "tip": "表示当然"
+ },
+ {
+  "category": "美剧口语",
+  "word": "hard to top",
+  "meaning": "很难超越",
+  "example": "This is gonna be hard to top.",
+  "example_cn": "这很难超越了。",
+  "tip": "top = 超过"
+ },
+ {
+  "category": "美剧口语",
+  "word": "Depends. Who's asking?",
+  "meaning": "看情况，谁问的？",
+  "example": "Are you a first year? Depends. Who's asking?",
+  "example_cn": "你是一年级的？——看是谁问了。",
+  "tip": "带点痞气的回答"
+ },
+ {
+  "category": "美剧口语",
+  "word": "press my luck",
+  "meaning": "冒险，得寸进尺",
+  "example": "I pressed my luck a time or two.",
+  "example_cn": "我冒过一两次险。",
+  "tip": "= push my luck"
+ },
+ {
+  "category": "美剧口语",
+  "word": "That one stung",
+  "meaning": "那一下真扎心",
+  "example": "That one stung.",
+  "example_cn": "那句话真扎心。",
+  "tip": "sting = 刺痛"
+ },
+ {
+  "category": "美剧口语",
+  "word": "lend a hand",
+  "meaning": "帮忙",
+  "example": "Could you lend a hand?",
+  "example_cn": "你能帮个忙吗？",
+  "tip": "比 help 更口语"
+ },
+ {
+  "category": "美剧口语",
+  "word": "grunt work",
+  "meaning": "杂活，苦力活",
+  "example": "The stuff I do is mostly grunt work.",
+  "example_cn": "我做的主要是些杂活。",
+  "tip": "英式也说 donkey work"
+ },
+ {
+  "category": "美剧口语",
+  "word": "tied up",
+  "meaning": "忙得脱不开身",
+  "example": "The rest of the council is tied up with other things.",
+  "example_cn": "学生会其他人都在忙别的事。",
+  "tip": "I'm tied up at the moment = 我现在走不开"
+ },
+ {
+  "category": "美剧口语",
+  "word": "time crunch",
+  "meaning": "时间紧迫",
+  "example": "Do you realize we're in a time crunch?",
+  "example_cn": "你知道我们时间很紧吗？",
+  "tip": "be pressed for time 同义"
+ },
+ {
+  "category": "美剧口语",
+  "word": "lug",
+  "meaning": "费力地拖、搬",
+  "example": "You made a girl lug a ton of boxes here.",
+  "example_cn": "你让个女生搬这么多箱子过来。",
+  "tip": "lug 带出 luggage 的感觉"
+ },
+ {
+  "category": "美剧口语",
+  "word": "Can't even spare a thank you",
+  "meaning": "连声谢谢都舍不得说？",
+  "example": "Can't even spare a thank you, Mr. President.",
+  "example_cn": "会长，连声谢谢都舍不得说吗？",
+  "tip": "spare = 抽出、给予"
+ },
+ {
+  "category": "美剧口语",
+  "word": "step forward",
+  "meaning": "站出来",
+  "example": "If what I just said rings a bell, then please step forward.",
+  "example_cn": "如果我说的你有印象，就请站出来。",
+  "tip": "也指主动承担"
+ },
+ {
+  "category": "美剧口语",
   "word": "nosy",
   "meaning": "爱打听的；多管闲事的",
   "example": "My neighbour is so nosy.",
@@ -7494,6 +7686,54 @@
   "example": "He's so outgoing and energetic.",
   "example_cn": "他那么外向、有活力。",
   "tip": "Part 1 描述性格必备"
+ },
+ {
+  "category": "口语高分词",
+  "word": "presentation",
+  "meaning": "（食物、礼物的）外观呈现",
+  "example": "I was too focused on taste to fret about presentation.",
+  "example_cn": "我太专注味道，都没顾上外观。",
+  "tip": "谈中餐时可说 Presentation matters in Chinese cuisine."
+ },
+ {
+  "category": "口语高分词",
+  "word": "inferior to",
+  "meaning": "不如，比…差",
+  "example": "As I'm sure you know, it's inferior to your baking.",
+  "example_cn": "你肯定知道，它比不上你做的烘焙。",
+  "tip": "反义 superior to；注意不用 than"
+ },
+ {
+  "category": "口语高分词",
+  "word": "impede",
+  "meaning": "阻碍",
+  "example": "Any delays on your end impede the entire council.",
+  "example_cn": "你这边一拖延就会拖累整个学生会。",
+  "tip": "写作替换 hinder / hold back"
+ },
+ {
+  "category": "口语高分词",
+  "word": "completes the gesture",
+  "meaning": "让心意更完整",
+  "example": "Making gifts with care is one thing, but wrapping them with care completes the gesture.",
+  "example_cn": "用心做礼物是一回事，用心包装才让心意完整。",
+  "tip": "gesture = 表示心意的举动"
+ },
+ {
+  "category": "口语高分词",
+  "word": "delinquent",
+  "meaning": "不良少年；违法的",
+  "example": "I wasn't a delinquent, and I definitely wasn't stupid.",
+  "example_cn": "我不是不良少年，也绝对不笨。",
+  "tip": "juvenile delinquency = 青少年犯罪"
+ },
+ {
+  "category": "口语高分词",
+  "word": "upperclassman",
+  "meaning": "高年级学生",
+  "example": "I'm not an upperclassman.",
+  "example_cn": "我又不是高年级的。",
+  "tip": "英式更常说 older student / senior"
  },
  {
   "category": "口语高分词",
