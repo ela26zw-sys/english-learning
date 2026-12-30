@@ -4489,6 +4489,102 @@
  },
  {
   "category": "美剧口语",
+  "word": "That's what they all say",
+  "meaning": "大家都这么说（表示不信）",
+  "example": "That's what they all say until they get beat.",
+  "example_cn": "大家都这么说，直到被打败。",
+  "tip": "被人吹牛时的经典回击"
+ },
+ {
+  "category": "美剧口语",
+  "word": "from all four corners of the globe",
+  "meaning": "来自世界各地",
+  "example": "Over 2,000 of the world's best athletes from all four corners of the globe.",
+  "example_cn": "2000 多名世界顶尖运动员来自世界各地。",
+  "tip": "= from all over the world"
+ },
+ {
+  "category": "美剧口语",
+  "word": "star-studded lineup",
+  "meaning": "群星云集的阵容",
+  "example": "It is a star-studded lineup.",
+  "example_cn": "这是一个群星云集的阵容。",
+  "tip": "star-studded cast（电影）"
+ },
+ {
+  "category": "美剧口语",
+  "word": "You got this",
+  "meaning": "你能行的",
+  "example": "Believe in yourself. You got this.",
+  "example_cn": "相信自己，你能行。",
+  "tip": "英式常说 You've got this"
+ },
+ {
+  "category": "美剧口语",
+  "word": "pour heart and soul into",
+  "meaning": "全身心投入",
+  "example": "8 athletes are about to pour heart and soul into a bid for global glory.",
+  "example_cn": "8 名运动员即将全力以赴争夺世界荣耀。",
+  "tip": "put my heart and soul into…"
+ },
+ {
+  "category": "美剧口语",
+  "word": "Let's roll",
+  "meaning": "走吧，开始吧",
+  "example": "All right, let's roll.",
+  "example_cn": "好，出发。",
+  "tip": "出发、开工时说"
+ },
+ {
+  "category": "美剧口语",
+  "word": "run in circles for a living",
+  "meaning": "以绕圈跑为生（自嘲职业）",
+  "example": "I run in circles for a living.",
+  "example_cn": "我靠绕圈跑谋生。",
+  "tip": "do something for a living = 以…为生"
+ },
+ {
+  "category": "美剧口语",
+  "word": "The moment isn't bigger than me",
+  "meaning": "我压得住大场面",
+  "example": "I'm a true believer that the moment isn't bigger than me.",
+  "example_cn": "我坚信大场面压不住我。",
+  "tip": "下一句：The moment was made for me."
+ },
+ {
+  "category": "美剧口语",
+  "word": "cutthroat",
+  "meaning": "竞争残酷的",
+  "example": "It's very cutthroat.",
+  "example_cn": "竞争非常残酷。",
+  "tip": "cutthroat competition 写作可用"
+ },
+ {
+  "category": "美剧口语",
+  "word": "fight tooth and nail",
+  "meaning": "拼尽全力争夺",
+  "example": "You were literally lining up, fighting tooth and nail for like a millisecond of a difference.",
+  "example_cn": "你真的是在为几毫秒的差距拼尽全力。",
+  "tip": "中文像“拼死拼活”"
+ },
+ {
+  "category": "美剧口语",
+  "word": "race sharp",
+  "meaning": "保持比赛状态",
+  "example": "You're using the Diamond League to get race sharp.",
+  "example_cn": "你用钻石联赛来保持比赛状态。",
+  "tip": "跑步术语，sharp = 状态好"
+ },
+ {
+  "category": "美剧口语",
+  "word": "take the crown",
+  "meaning": "夺冠，登顶",
+  "example": "He has to take the crown from the best there ever was.",
+  "example_cn": "他得从史上最强者手里夺走王冠。",
+  "tip": "the best there ever was = 史上最强"
+ },
+ {
+  "category": "美剧口语",
   "word": "nosy",
   "meaning": "爱打听的；多管闲事的",
   "example": "My neighbour is so nosy.",
@@ -7942,6 +8038,86 @@
   "example": "I never had siblings.",
   "example_cn": "我从来没有兄弟姐妹。",
   "tip": "Part 1：Do you have any siblings?"
+ },
+ {
+  "category": "口语高分词",
+  "word": "mindset",
+  "meaning": "心态，思维方式",
+  "example": "You have to have the mindset of a god.",
+  "example_cn": "你得有神一样的心态。",
+  "tip": "a growth mindset = 成长型思维"
+ },
+ {
+  "category": "口语高分词",
+  "word": "legacy",
+  "meaning": "（留下的）成就，遗产",
+  "example": "Your legacy, your contract, everything.",
+  "example_cn": "你的成就、你的合同、一切。",
+  "tip": "leave a legacy = 留下传世成就"
+ },
+ {
+  "category": "口语高分词",
+  "word": "witness",
+  "meaning": "见证",
+  "example": "It's time to witness the wonder together.",
+  "example_cn": "是时候一起见证奇迹了。",
+  "tip": "witness history = 见证历史"
+ },
+ {
+  "category": "口语高分词",
+  "word": "be gripped by",
+  "meaning": "被深深吸引",
+  "example": "Thousands in the stadium are going to be gripped by an epic contest.",
+  "example_cn": "场内数千人将被一场史诗般的较量吸引。",
+  "tip": "a gripping book = 扣人心弦的书"
+ },
+ {
+  "category": "口语高分词",
+  "word": "epic",
+  "meaning": "史诗般的，宏大的",
+  "example": "An epic contest to come.",
+  "example_cn": "即将到来的史诗级较量。",
+  "tip": "口语也表示“超棒的”"
+ },
+ {
+  "category": "口语高分词",
+  "word": "pinnacle",
+  "meaning": "顶峰，巅峰",
+  "example": "The pinnacle is the Olympics.",
+  "example_cn": "奥运会是巅峰。",
+  "tip": "at the pinnacle of her career"
+ },
+ {
+  "category": "口语高分词",
+  "word": "spectacle",
+  "meaning": "盛大场面，奇观",
+  "example": "It's the largest sporting spectacle in the world.",
+  "example_cn": "这是世界上最大的体育盛事。",
+  "tip": "注意和 spectacles（眼镜）区分"
+ },
+ {
+  "category": "口语高分词",
+  "word": "calibre",
+  "meaning": "水平，质量",
+  "example": "The calibre of the races is high.",
+  "example_cn": "比赛水平很高。",
+  "tip": "英式拼写 calibre，美式 caliber"
+ },
+ {
+  "category": "口语高分词",
+  "word": "unattainable",
+  "meaning": "无法实现的",
+  "example": "Everybody thinks that it's unattainable.",
+  "example_cn": "大家都觉得那不可能实现。",
+  "tip": "反义 attainable"
+ },
+ {
+  "category": "口语高分词",
+  "word": "break the world record",
+  "meaning": "打破世界纪录",
+  "example": "The other one is actually to break the world record.",
+  "example_cn": "另一个目标是打破世界纪录。",
+  "tip": "set / hold / break a record"
  },
  {
   "category": "口语高分词",
