@@ -3777,6 +3777,214 @@
  },
  {
   "category": "美剧口语",
+  "word": "take it out on",
+  "meaning": "拿某人撒气",
+  "example": "I constantly get irritated, and then I take it out on you.",
+  "example_cn": "我老是烦躁，然后就拿你撒气。",
+  "tip": "Don't take it out on me! = 别冲我发火！"
+ },
+ {
+  "category": "美剧口语",
+  "word": "cry a river",
+  "meaning": "哭成泪人",
+  "example": "Aw, you're really crying a river.",
+  "example_cn": "哎，你真是哭成泪人了。",
+  "tip": "也可以讽刺别人小题大做"
+ },
+ {
+  "category": "美剧口语",
+  "word": "a good cry",
+  "meaning": "痛快地哭一场",
+  "example": "Proof that even monsters need a good cry.",
+  "example_cn": "证明连怪物也需要痛快哭一场。",
+  "tip": "I just need a good cry. 英美都常用"
+ },
+ {
+  "category": "美剧口语",
+  "word": "by a mile",
+  "meaning": "远远地，差得远",
+  "example": "But you're still dumber by a mile!",
+  "example_cn": "但你还是笨得多！",
+  "tip": "win by a mile = 轻松大胜"
+ },
+ {
+  "category": "美剧口语",
+  "word": "fall hard for someone",
+  "meaning": "深深爱上某人",
+  "example": "There is one thing you haven't realized, and that's how very hard I've fallen for you.",
+  "example_cn": "有一件事你还没意识到，那就是我有多爱你。",
+  "tip": "fall for 的加强版"
+ },
+ {
+  "category": "美剧口语",
+  "word": "My bad",
+  "meaning": "我的错（口语）",
+  "example": "My bad. Sorry I like you.",
+  "example_cn": "我的错，对不起我喜欢你。",
+  "tip": "很随意，正式场合用 That's my fault"
+ },
+ {
+  "category": "美剧口语",
+  "word": "kick to the gut",
+  "meaning": "沉重打击，扎心",
+  "example": "That sure looked like a direct kick to the gut to me.",
+  "example_cn": "在我看来那绝对是一记重击。",
+  "tip": "英式也说 a kick in the teeth"
+ },
+ {
+  "category": "美剧口语",
+  "word": "That look is a choice",
+  "meaning": "这造型挺有想法啊（委婉吐槽）",
+  "example": "So, that look is a choice.",
+  "example_cn": "嗯，你这造型挺有想法。",
+  "tip": "…is a choice 是委婉地说“不太好看”"
+ },
+ {
+  "category": "美剧口语",
+  "word": "spice it up",
+  "meaning": "换换花样，增加新意",
+  "example": "Sometimes it's nice to spice it up.",
+  "example_cn": "有时候换换花样也不错。",
+  "tip": "spice things up 更常见"
+ },
+ {
+  "category": "美剧口语",
+  "word": "jack someone's style",
+  "meaning": "抄袭某人的风格",
+  "example": "Is that a hoodie? Trying to jack my style?",
+  "example_cn": "那是卫衣？想抄我的风格？",
+  "tip": "jack = 偷，俚语"
+ },
+ {
+  "category": "美剧口语",
+  "word": "add some flair",
+  "meaning": "增添亮点",
+  "example": "Why not add some flair to show it off, yeah?",
+  "example_cn": "干嘛不加点亮点显摆一下？",
+  "tip": "flair 也指天赋：a flair for languages"
+ },
+ {
+  "category": "美剧口语",
+  "word": "flaunt",
+  "meaning": "炫耀，招摇",
+  "example": "He's violating the dress code, and you want him to flaunt it?",
+  "example_cn": "他违反着装规定，你还想让他炫耀？",
+  "tip": "比 show off 更书面"
+ },
+ {
+  "category": "美剧口语",
+  "word": "That's lit!",
+  "meaning": "太酷了！（俚语）",
+  "example": "Oh, that's lit!",
+  "example_cn": "哦，太酷了！",
+  "tip": "年轻人用，考试慎用"
+ },
+ {
+  "category": "美剧口语",
+  "word": "take a hit",
+  "meaning": "受影响，受打击",
+  "example": "My stats probably take a hit while I'm wearing a hoodie.",
+  "example_cn": "我穿卫衣的话属性大概会下降。",
+  "tip": "The economy took a hit. 写作也能用"
+ },
+ {
+  "category": "美剧口语",
+  "word": "channel someone",
+  "meaning": "模仿某人（的气质）",
+  "example": "Seems I gotta channel Yuta, I guess, to rock this look.",
+  "example_cn": "看来我得学学优太，才能驾驭这造型。",
+  "tip": "channel your inner…"
+ },
+ {
+  "category": "美剧口语",
+  "word": "rock a look",
+  "meaning": "驾驭某种造型",
+  "example": "Seems I gotta channel Yuta, I guess, to rock this look.",
+  "example_cn": "看来我得学学优太，才能驾驭这造型。",
+  "tip": "You're rocking that jacket! = 这外套你穿真好看"
+ },
+ {
+  "category": "美剧口语",
+  "word": "tell someone off",
+  "meaning": "训斥某人",
+  "example": "Did you tell off Yuta for his hoodie?",
+  "example_cn": "你因为卫衣训过优太吗？",
+  "tip": "英式很常用 get told off = 挨骂"
+ },
+ {
+  "category": "美剧口语",
+  "word": "play favourites",
+  "meaning": "偏心",
+  "example": "Don't play faves.",
+  "example_cn": "别偏心。",
+  "tip": "faves = favourites 的口语缩写"
+ },
+ {
+  "category": "美剧口语",
+  "word": "waste my breath",
+  "meaning": "白费口舌",
+  "example": "He's a lost cause. I don't waste my breath on him.",
+  "example_cn": "他无可救药了，我不在他身上白费口舌。",
+  "tip": "Don't waste your breath. = 别白费口舌"
+ },
+ {
+  "category": "美剧口语",
+  "word": "Hold up",
+  "meaning": "等一下",
+  "example": "Hold up, Miyamura. Your hood's rumpled.",
+  "example_cn": "等一下，宫村，你的帽子皱了。",
+  "tip": "= Hang on / Wait a sec"
+ },
+ {
+  "category": "美剧口语",
+  "word": "rumpled",
+  "meaning": "皱巴巴的",
+  "example": "Your hood's rumpled.",
+  "example_cn": "你的帽子皱了。",
+  "tip": "rumpled clothes / bed"
+ },
+ {
+  "category": "美剧口语",
+  "word": "pick up (a smell)",
+  "meaning": "察觉，闻到",
+  "example": "I was surprised when I couldn't pick it up from that white hoodie.",
+  "example_cn": "我很惊讶在那件白卫衣上闻不到它。",
+  "tip": "pick up a signal/accent 也能用"
+ },
+ {
+  "category": "美剧口语",
+  "word": "That makes one of us",
+  "meaning": "只有你这么觉得（我可不）",
+  "example": "Because it was obvious to me. Well, that makes one of us.",
+  "example_cn": "因为对我来说很明显。——嗯，对我可不明显。",
+  "tip": "幽默地表示不同意"
+ },
+ {
+  "category": "美剧口语",
+  "word": "leave it at that",
+  "meaning": "就此打住",
+  "example": "Just gonna leave it at that?",
+  "example_cn": "就这么算了？",
+  "tip": "Let's leave it at that. = 就到这吧"
+ },
+ {
+  "category": "美剧口语",
+  "word": "bound to",
+  "meaning": "肯定会，必定",
+  "example": "Bound to beat something blue or white, yeah?",
+  "example_cn": "肯定比蓝色白色好，对吧？",
+  "tip": "It's bound to rain. 英式常用"
+ },
+ {
+  "category": "美剧口语",
+  "word": "You in there?",
+  "meaning": "你在听吗？（喂，回神）",
+  "example": "Are you even listening? Hello? You in there?",
+  "example_cn": "你到底在听吗？喂？还在吗？",
+  "tip": "Earth to…! 也是这个意思"
+ },
+ {
+  "category": "美剧口语",
   "word": "nosy",
   "meaning": "爱打听的；多管闲事的",
   "example": "My neighbour is so nosy.",
@@ -7038,6 +7246,22 @@
   "example": "Even somebody you share a past with can always choose to leave.",
   "example_cn": "就算是有共同过去的人，也随时可能离开。",
   "tip": "谈友情、家人时用"
+ },
+ {
+  "category": "口语高分词",
+  "word": "self-aware",
+  "meaning": "有自知之明的",
+  "example": "You're surprisingly self-aware.",
+  "example_cn": "你还挺有自知之明的。",
+  "tip": "self-awareness 谈性格、成长时用"
+ },
+ {
+  "category": "口语高分词",
+  "word": "dress code",
+  "meaning": "着装规定",
+  "example": "Well, it is against the dress code.",
+  "example_cn": "嗯，这违反着装规定。",
+  "tip": "Part 1 谈衣服、工作都能用"
  },
  {
   "category": "口语高分词",
