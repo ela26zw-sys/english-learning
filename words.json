@@ -5441,6 +5441,102 @@
  },
  {
   "category": "美剧口语",
+  "word": "in the shape of his life",
+  "meaning": "处于人生最佳状态",
+  "example": "Zharnel Hughes, the British champion, in the shape of his life.",
+  "example_cn": "英国冠军 Zharnel Hughes 正处于人生最佳状态。",
+  "tip": "in the form of his life 同义"
+ },
+ {
+  "category": "美剧口语",
+  "word": "the call room",
+  "meaning": "（比赛）检录处",
+  "example": "In the call room, you can feel the different egos inside there.",
+  "example_cn": "在检录处，你能感受到里面各种强烈的自我。",
+  "tip": "田径术语"
+ },
+ {
+  "category": "美剧口语",
+  "word": "back-to-back",
+  "meaning": "连续的",
+  "example": "He's back-to-back 200-meter champion.",
+  "example_cn": "他是 200 米两连冠。",
+  "tip": "back-to-back meetings = 连轴转的会"
+ },
+ {
+  "category": "美剧口语",
+  "word": "best believe",
+  "meaning": "你最好相信",
+  "example": "When it comes to lining up on that starting line, best believe I'm very lethal.",
+  "example_cn": "一站上起跑线，你最好相信我非常致命。",
+  "tip": "美式口语 = you'd better believe"
+ },
+ {
+  "category": "美剧口语",
+  "word": "spiky mood",
+  "meaning": "（英式）心情带刺，火药味浓",
+  "example": "He was in quite a spiky mood in the press conference.",
+  "example_cn": "他在发布会上火药味挺浓的。",
+  "tip": "spiky 原意“多刺的”"
+ },
+ {
+  "category": "美剧口语",
+  "word": "stretch away",
+  "meaning": "拉开差距",
+  "example": "But it's Lyles who's stretching away.",
+  "example_cn": "但是 Lyles 正在拉开差距。",
+  "tip": "解说常用"
+ },
+ {
+  "category": "美剧口语",
+  "word": "a warning shot",
+  "meaning": "警告，下马威",
+  "example": "Today was more of a warning shot to everybody else.",
+  "example_cn": "今天更像是给其他人的一个下马威。",
+  "tip": "fire a warning shot = 鸣枪示警"
+ },
+ {
+  "category": "美剧口语",
+  "word": "on home soil",
+  "meaning": "在本土，在主场",
+  "example": "It will be a memorable one to do it on home soil.",
+  "example_cn": "在主场做到会很难忘。",
+  "tip": "on foreign soil = 在异国"
+ },
+ {
+  "category": "美剧口语",
+  "word": "Heavy is the head that wears the crown",
+  "meaning": "欲戴王冠，必承其重",
+  "example": "Heavy is the head that wears the crown.",
+  "example_cn": "欲戴王冠，必承其重。",
+  "tip": "源自莎士比亚《亨利四世》：Uneasy lies the head…"
+ },
+ {
+  "category": "美剧口语",
+  "word": "the underdog",
+  "meaning": "不被看好的一方",
+  "example": "It's easier to win when you're the underdog because the expectation is not there.",
+  "example_cn": "当你不被看好时更容易赢，因为没有期待。",
+  "tip": "root for the underdog = 支持弱者"
+ },
+ {
+  "category": "美剧口语",
+  "word": "Do or die",
+  "meaning": "不成功便成仁",
+  "example": "The moment is now. Do or die.",
+  "example_cn": "就是现在，不成功便成仁。",
+  "tip": "a do-or-die match = 生死战"
+ },
+ {
+  "category": "美剧口语",
+  "word": "no do-over",
+  "meaning": "没有重来的机会",
+  "example": "Nothing is guaranteed. You don't get no do-over.",
+  "example_cn": "什么都不确定，没有重来的机会。",
+  "tip": "美式；英式说 there's no second chance"
+ },
+ {
+  "category": "美剧口语",
   "word": "firing on all cylinders",
   "meaning": "状态全开，全力运转",
   "example": "When he is healthy and when he is firing on all cylinders, he is the best in the world.",
@@ -9614,6 +9710,70 @@
   "example": "Publicising tomorrow's London edition of the Diamond League.",
   "example_cn": "为明天的伦敦站钻石联赛做宣传。",
   "tip": "美式拼写 publicize"
+ },
+ {
+  "category": "口语高分词",
+  "word": "navigate",
+  "meaning": "应对，设法通过",
+  "example": "Can he navigate his way through to victory?",
+  "example_cn": "他能设法拿下胜利吗？",
+  "tip": "navigate a difficult situation = 应对困难"
+ },
+ {
+  "category": "口语高分词",
+  "word": "lethal",
+  "meaning": "致命的",
+  "example": "Best believe I'm very lethal.",
+  "example_cn": "你最好相信我非常致命。",
+  "tip": "比喻“极其厉害的”"
+ },
+ {
+  "category": "口语高分词",
+  "word": "composed",
+  "meaning": "镇定的",
+  "example": "Be composed, be composed. That's all I kept telling myself.",
+  "example_cn": "保持镇定，保持镇定，我一直这样告诉自己。",
+  "tip": "keep your composure = 保持冷静"
+ },
+ {
+  "category": "口语高分词",
+  "word": "adrenaline",
+  "meaning": "肾上腺素",
+  "example": "When it's the biggest stage, my adrenaline is out of control.",
+  "example_cn": "在最大的舞台上，我的肾上腺素会飙升。",
+  "tip": "adrenaline rush = 肾上腺素飙升的快感"
+ },
+ {
+  "category": "口语高分词",
+  "word": "trajectory",
+  "meaning": "发展轨迹",
+  "example": "I just want to stay on that same trajectory and keep climbing to the top.",
+  "example_cn": "我只想保持这个势头，继续向巅峰攀登。",
+  "tip": "career trajectory = 职业发展轨迹"
+ },
+ {
+  "category": "口语高分词",
+  "word": "embody",
+  "meaning": "体现，象征",
+  "example": "That ambition is another feeling that I embody.",
+  "example_cn": "那种雄心也是我身上的一种特质。",
+  "tip": "embody the spirit of… = 体现…精神"
+ },
+ {
+  "category": "口语高分词",
+  "word": "memorable",
+  "meaning": "难忘的",
+  "example": "It will be a memorable one.",
+  "example_cn": "那会是难忘的一次。",
+  "tip": "Part 2 必备：a memorable experience"
+ },
+ {
+  "category": "口语高分词",
+  "word": "egos",
+  "meaning": "自我，自尊心",
+  "example": "You can feel the different egos inside there.",
+  "example_cn": "你能感受到那里各种强烈的自我。",
+  "tip": "a big ego = 很自负"
  },
  {
   "category": "口语高分词",
