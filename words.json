@@ -4913,6 +4913,70 @@
  },
  {
   "category": "美剧口语",
+  "word": "Oh my word!",
+  "meaning": "天哪！（英式）",
+  "example": "Oh my word! There's nothing between it.",
+  "example_cn": "天哪！难分高下。",
+  "tip": "英式老派感叹，比 Oh my God 温和"
+ },
+ {
+  "category": "美剧口语",
+  "word": "nothing between them / it",
+  "meaning": "难分高下，不相上下",
+  "example": "There's nothing between it.",
+  "example_cn": "根本分不出高下。",
+  "tip": "解说常用"
+ },
+ {
+  "category": "美剧口语",
+  "word": "bring their best game",
+  "meaning": "拿出最佳状态",
+  "example": "Both countries always come with their best game.",
+  "example_cn": "两个国家每次都拿出最佳状态。",
+  "tip": "也说 bring their A game"
+ },
+ {
+  "category": "美剧口语",
+  "word": "bragging rights",
+  "meaning": "吹嘘的资本",
+  "example": "It's bragging rights.",
+  "example_cn": "比的就是吹嘘的资本。",
+  "tip": "赢了就有 bragging rights"
+ },
+ {
+  "category": "美剧口语",
+  "word": "You got me?",
+  "meaning": "懂我意思吗？",
+  "example": "We want to get that turnover real quick. You got me?",
+  "example_cn": "我们要步频快起来，懂吗？",
+  "tip": "= Got it? / You with me?"
+ },
+ {
+  "category": "美剧口语",
+  "word": "get back in the zone",
+  "meaning": "重新找回状态",
+  "example": "You just got to get back in that zone, okay?",
+  "example_cn": "你得重新找回状态，好吗？",
+  "tip": "in the zone = 状态极佳、全神贯注"
+ },
+ {
+  "category": "美剧口语",
+  "word": "go 1, 2, 3",
+  "meaning": "包揽前三",
+  "example": "I've watched the Jamaicans go 1, 2, 3.",
+  "example_cn": "我看着牙买加人包揽前三。",
+  "tip": "也说 a clean sweep / sweep the podium"
+ },
+ {
+  "category": "美剧口语",
+  "word": "turnover",
+  "meaning": "（跑步）步频",
+  "example": "We want to get that turnover real quick.",
+  "example_cn": "我们要让步频快起来。",
+  "tip": "跑步术语，= cadence"
+ },
+ {
+  "category": "美剧口语",
   "word": "firing on all cylinders",
   "meaning": "状态全开，全力运转",
   "example": "When he is healthy and when he is firing on all cylinders, he is the best in the world.",
@@ -8710,6 +8774,62 @@
   "example": "I just always knew I was like just meant to be.",
   "example_cn": "我一直知道我注定如此。",
   "tip": "It was meant to be. = 命中注定"
+ },
+ {
+  "category": "口语高分词",
+  "word": "successive",
+  "meaning": "连续的",
+  "example": "Felix is going to win her 3rd successive world title.",
+  "example_cn": "Felix 将要第三次连续夺得世界冠军。",
+  "tip": "字幕写成 Phoenix，应为 Felix；= consecutive"
+ },
+ {
+  "category": "口语高分词",
+  "word": "defend the title",
+  "meaning": "卫冕",
+  "example": "Shelly-Ann Fraser-Pryce of Jamaica. She defends the title.",
+  "example_cn": "牙买加的 Fraser-Pryce 卫冕成功。",
+  "tip": "retain the title = 卫冕成功"
+ },
+ {
+  "category": "口语高分词",
+  "word": "disheartening",
+  "meaning": "令人沮丧的",
+  "example": "To have the Jamaicans be so dominant in the event that I coach is disheartening.",
+  "example_cn": "看到牙买加人在我执教的项目上这么强势，真让人沮丧。",
+  "tip": "= discouraging"
+ },
+ {
+  "category": "口语高分词",
+  "word": "rival (verb)",
+  "meaning": "与…匹敌",
+  "example": "Now I have the team that can rival those Jamaicans.",
+  "example_cn": "现在我有了能和牙买加人匹敌的队伍。",
+  "tip": "名词 rival = 对手"
+ },
+ {
+  "category": "口语高分词",
+  "word": "vicious",
+  "meaning": "残酷的，凶狠的",
+  "example": "The vicious part is that you're going to have to actually take what you want.",
+  "example_cn": "残酷的是，你得自己去把想要的抢过来。",
+  "tip": "a vicious circle = 恶性循环"
+ },
+ {
+  "category": "口语高分词",
+  "word": "go back a long time",
+  "meaning": "由来已久",
+  "example": "This rivalry goes back a very long time.",
+  "example_cn": "这种竞争由来已久。",
+  "tip": "We go back a long way. = 我们是老相识"
+ },
+ {
+  "category": "口语高分词",
+  "word": "big favourites",
+  "meaning": "大热门",
+  "example": "The 2 big favourites here.",
+  "example_cn": "这里的两大热门。",
+  "tip": "美式拼写 favorites；be the favourite to win"
  },
  {
   "category": "口语高分词",
