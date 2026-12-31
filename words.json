@@ -5041,6 +5041,102 @@
  },
  {
   "category": "美剧口语",
+  "word": "top of the food chain",
+  "meaning": "处于食物链顶端，最强者",
+  "example": "Yeah, the predator. Top of the food chain.",
+  "example_cn": "对，捕食者，食物链顶端。",
+  "tip": "比喻行业里最强的人"
+ },
+ {
+  "category": "美剧口语",
+  "word": "You can quote me on that",
+  "meaning": "我说的，你可以引用",
+  "example": "He's the best. You can quote me on that.",
+  "example_cn": "他是最好的，这话你可以原样引用。",
+  "tip": "表示非常确定"
+ },
+ {
+  "category": "美剧口语",
+  "word": "in pretty good shape",
+  "meaning": "状态不错",
+  "example": "You guys are in pretty good shape.",
+  "example_cn": "你们状态都挺好。",
+  "tip": "get in shape = 健身塑形"
+ },
+ {
+  "category": "美剧口语",
+  "word": "crank things up",
+  "meaning": "加大力度",
+  "example": "We're about to crank things up, real hard.",
+  "example_cn": "我们马上要大幅加大强度了。",
+  "tip": "crank up the volume = 把音量调大"
+ },
+ {
+  "category": "美剧口语",
+  "word": "Give me everything you got",
+  "meaning": "拿出你的全部",
+  "example": "Give me everything you got.",
+  "example_cn": "拿出你的全部本事。",
+  "tip": "= give it everything you've got"
+ },
+ {
+  "category": "美剧口语",
+  "word": "in town",
+  "meaning": "来到某地",
+  "example": "The world's best athletes are in town for the next stop.",
+  "example_cn": "世界顶尖运动员来到这里参加下一站比赛。",
+  "tip": "Are you in town this weekend? = 你周末在吗？"
+ },
+ {
+  "category": "美剧口语",
+  "word": "keep me grounded",
+  "meaning": "让我脚踏实地",
+  "example": "They keep me grounded.",
+  "example_cn": "他们让我保持脚踏实地。",
+  "tip": "down-to-earth = 脚踏实地的"
+ },
+ {
+  "category": "美剧口语",
+  "word": "not to be played with",
+  "meaning": "不好惹",
+  "example": "That girl's got a very big personality, not to be played with.",
+  "example_cn": "那姑娘个性很强，可不好惹。",
+  "tip": "= not to be messed with"
+ },
+ {
+  "category": "美剧口语",
+  "word": "get in someone's head",
+  "meaning": "扰乱某人心态",
+  "example": "Somebody else is being loud and trying to get in your head.",
+  "example_cn": "另一个人大声嚷嚷，想扰乱你的心态。",
+  "tip": "Don't let him get in your head."
+ },
+ {
+  "category": "美剧口语",
+  "word": "throw someone off their game",
+  "meaning": "打乱某人的节奏",
+  "example": "They think that maybe that's going to throw one person off of their game.",
+  "example_cn": "他们觉得这样也许能打乱某个人的节奏。",
+  "tip": "off one's game = 状态失常"
+ },
+ {
+  "category": "美剧口语",
+  "word": "Let's be all in",
+  "meaning": "全力投入",
+  "example": "Let's be all in. All in.",
+  "example_cn": "全力以赴！",
+  "tip": "all in 原是扑克“全押”"
+ },
+ {
+  "category": "美剧口语",
+  "word": "One time for the birthday girl",
+  "meaning": "为寿星欢呼一下！",
+  "example": "One time for the birthday girl.",
+  "example_cn": "为寿星欢呼一下！",
+  "tip": "美式口语，类似 Give it up for…"
+ },
+ {
+  "category": "美剧口语",
   "word": "firing on all cylinders",
   "meaning": "状态全开，全力运转",
   "example": "When he is healthy and when he is firing on all cylinders, he is the best in the world.",
@@ -8926,6 +9022,86 @@
   "example": "I think she's just conserving energy.",
   "example_cn": "我觉得她只是在保存体力。",
   "tip": "写作谈环保也可用：conserve energy / water"
+ },
+ {
+  "category": "口语高分词",
+  "word": "bring out the best in",
+  "meaning": "激发出某人最好的一面",
+  "example": "The talent that she has puts it into my mind to bring out the best in myself.",
+  "example_cn": "她的天赋激励我发挥出最好的自己。",
+  "tip": "Competition brings out the best in people."
+ },
+ {
+  "category": "口语高分词",
+  "word": "adamant",
+  "meaning": "坚决的，坚定不移的",
+  "example": "He was adamant about just, you're going to work hard, regardless of your talent.",
+  "example_cn": "他坚持：不管你多有天赋，都得努力。",
+  "tip": "be adamant that… = 坚持认为"
+ },
+ {
+  "category": "口语高分词",
+  "word": "complement each other",
+  "meaning": "互补",
+  "example": "We complement each other very well.",
+  "example_cn": "我们互补得很好。",
+  "tip": "注意 complement（互补）≠ compliment（称赞）"
+ },
+ {
+  "category": "口语高分词",
+  "word": "dictate",
+  "meaning": "决定，支配",
+  "example": "These next 2 months are going to dictate how this year is going to go.",
+  "example_cn": "接下来两个月将决定今年的走向。",
+  "tip": "写作替换 determine"
+ },
+ {
+  "category": "口语高分词",
+  "word": "topple",
+  "meaning": "推翻，击败",
+  "example": "They think they have something to topple.",
+  "example_cn": "他们觉得有对手要扳倒。",
+  "tip": "topple a government / the champion"
+ },
+ {
+  "category": "口语高分词",
+  "word": "a huge psychological advantage",
+  "meaning": "巨大的心理优势",
+  "example": "It is a huge psychological advantage.",
+  "example_cn": "这是巨大的心理优势。",
+  "tip": "gain a psychological edge"
+ },
+ {
+  "category": "口语高分词",
+  "word": "overwhelm",
+  "meaning": "使不堪重负，压垮",
+  "example": "I have allowed it to overwhelm me.",
+  "example_cn": "我曾让它把我压垮。",
+  "tip": "feel overwhelmed = 感到不知所措"
+ },
+ {
+  "category": "口语高分词",
+  "word": "my own biggest critic",
+  "meaning": "对自己最苛刻的人",
+  "example": "Being my biggest critic is something that I have actually learned to use as motivation.",
+  "example_cn": "我学会了把对自己的苛刻变成动力。",
+  "tip": "Part 2 谈性格好用"
+ },
+ {
+  "category": "口语高分词",
+  "word": "90% mental",
+  "meaning": "九成靠心理",
+  "example": "The sport is 90% mental.",
+  "example_cn": "这项运动九成靠心理。",
+  "tip": "Running is 90% mental."
+ },
+ {
+  "category": "口语高分词",
+  "word": "persona",
+  "meaning": "（公众）形象，人设",
+  "example": "Having a persona in this sport, it helps.",
+  "example_cn": "在这项运动里有个人设是有帮助的。",
+  "tip": "public persona = 公众形象"
  },
  {
   "category": "口语高分词",
