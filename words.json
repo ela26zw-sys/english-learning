@@ -4977,6 +4977,70 @@
  },
  {
   "category": "美剧口语",
+  "word": "come from behind",
+  "meaning": "后来居上，反超",
+  "example": "She will have to come from behind.",
+  "example_cn": "她得后来居上。",
+  "tip": "a come-from-behind win = 逆转取胜"
+ },
+ {
+  "category": "美剧口语",
+  "word": "That absolutely means something",
+  "meaning": "那可是意义非凡",
+  "example": "If you're Jamaican champion, that absolutely means something.",
+  "example_cn": "如果你是牙买加冠军，那可是意义非凡。",
+  "tip": "It means a lot to me. = 对我意义重大"
+ },
+ {
+  "category": "美剧口语",
+  "word": "all glammed up",
+  "meaning": "精心打扮，盛装",
+  "example": "She's zooming in this morning, all glammed up.",
+  "example_cn": "她今早上线视频，打扮得光彩照人。",
+  "tip": "glam = glamorous；zoom in 这里指上 Zoom 视频"
+ },
+ {
+  "category": "美剧口语",
+  "word": "has been spoiled",
+  "meaning": "被惯坏了",
+  "example": "Because my country has been spoiled.",
+  "example_cn": "因为我的国家被惯坏了。",
+  "tip": "英式拼写 spoilt"
+ },
+ {
+  "category": "美剧口语",
+  "word": "get nicked",
+  "meaning": "（英式）被抢先、被超",
+  "example": "If Jackson won't hurry up, she's going to get nicked on the outside.",
+  "example_cn": "Jackson 再不加速，就要在外道被人超了。",
+  "tip": "英式 nick 还表示“偷”和“逮捕”"
+ },
+ {
+  "category": "美剧口语",
+  "word": "play it dangerously",
+  "meaning": "冒险，玩火",
+  "example": "Shericka Jackson was playing that rather dangerously.",
+  "example_cn": "Shericka Jackson 这把玩得有点悬。",
+  "tip": "play it safe = 稳妥行事（反义）"
+ },
+ {
+  "category": "美剧口语",
+  "word": "run through the tape",
+  "meaning": "冲过终点不减速",
+  "example": "Run through the tape.",
+  "example_cn": "冲过终点线，别减速。",
+  "tip": "tape = 终点线；也比喻“坚持到最后”"
+ },
+ {
+  "category": "美剧口语",
+  "word": "a clean sweep",
+  "meaning": "全部包揽",
+  "example": "The Jamaicans cannot now do a clean sweep.",
+  "example_cn": "牙买加人现在没法包揽了。",
+  "tip": "sweep the podium = 包揽领奖台"
+ },
+ {
+  "category": "美剧口语",
   "word": "firing on all cylinders",
   "meaning": "状态全开，全力运转",
   "example": "When he is healthy and when he is firing on all cylinders, he is the best in the world.",
@@ -8830,6 +8894,38 @@
   "example": "The 2 big favourites here.",
   "example_cn": "这里的两大热门。",
   "tip": "美式拼写 favorites；be the favourite to win"
+ },
+ {
+  "category": "口语高分词",
+  "word": "in the public eye",
+  "meaning": "受公众关注",
+  "example": "Being in the public eye for me, you're nervous.",
+  "example_cn": "对我来说，处在公众视野中会紧张。",
+  "tip": "名人话题必备"
+ },
+ {
+  "category": "口语高分词",
+  "word": "carry the burden of expectation",
+  "meaning": "承受期望的重担",
+  "example": "Her shoulders really are carrying the burden of Jamaican expectation.",
+  "example_cn": "她肩上承受着整个牙买加的期望。",
+  "tip": "Part 3 谈压力：the burden of parents' expectations"
+ },
+ {
+  "category": "口语高分词",
+  "word": "set the bar high",
+  "meaning": "设立高标准",
+  "example": "If you're coming after someone that has set the bar high, there's a lot more pressure.",
+  "example_cn": "如果你追随一个标准很高的前辈，压力会大得多。",
+  "tip": "raise the bar = 提高标准"
+ },
+ {
+  "category": "口语高分词",
+  "word": "conserve / conserving energy",
+  "meaning": "保存体力，节约能源",
+  "example": "I think she's just conserving energy.",
+  "example_cn": "我觉得她只是在保存体力。",
+  "tip": "写作谈环保也可用：conserve energy / water"
  },
  {
   "category": "口语高分词",
