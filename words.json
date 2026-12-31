@@ -5137,6 +5137,94 @@
  },
  {
   "category": "美剧口语",
+  "word": "dig deep",
+  "meaning": "咬牙坚持，拿出最后的力气",
+  "example": "Richardson trying to dig deep.",
+  "example_cn": "Richardson 在咬牙坚持。",
+  "tip": "跑步最后阶段常用"
+ },
+ {
+  "category": "美剧口语",
+  "word": "in full stride",
+  "meaning": "全速奔跑中，正处于最佳状态",
+  "example": "Sha'Carri Richardson in full stride.",
+  "example_cn": "Sha'Carri Richardson 全速冲刺。",
+  "tip": "hit your stride = 进入状态"
+ },
+ {
+  "category": "美剧口语",
+  "word": "take the win",
+  "meaning": "拿下胜利",
+  "example": "She will take the win.",
+  "example_cn": "她将拿下胜利。",
+  "tip": "解说常用"
+ },
+ {
+  "category": "美剧口语",
+  "word": "It just made me hungrier",
+  "meaning": "这让我更渴望成功",
+  "example": "There's no turning back now. It just made me hungrier.",
+  "example_cn": "现在没有回头路了，这只让我更渴望。",
+  "tip": "hungry = 渴望成功的"
+ },
+ {
+  "category": "美剧口语",
+  "word": "unleash my greatness",
+  "meaning": "释放我的潜能",
+  "example": "I am excited on unleashing my greatness.",
+  "example_cn": "我很期待释放我的潜能。",
+  "tip": "unleash = 释放、发泄"
+ },
+ {
+  "category": "美剧口语",
+  "word": "a long haul",
+  "meaning": "漫长艰苦的过程",
+  "example": "I know it's a long haul, man.",
+  "example_cn": "我知道这是场持久战。",
+  "tip": "in it for the long haul = 打算长期坚持"
+ },
+ {
+  "category": "美剧口语",
+  "word": "fly over / go over my head",
+  "meaning": "左耳进右耳出；听不懂",
+  "example": "Most of the things he says, they fly over.",
+  "example_cn": "他说的大部分话我都当耳旁风。",
+  "tip": "原话 fly over，常说 go over my head"
+ },
+ {
+  "category": "美剧口语",
+  "word": "bounce back",
+  "meaning": "重新振作，迅速恢复",
+  "example": "You have to know how to bounce back from a bad race.",
+  "example_cn": "你得知道如何从一场糟糕的比赛中恢复过来。",
+  "tip": "Part 2 讲挫折必备"
+ },
+ {
+  "category": "美剧口语",
+  "word": "bring your A game",
+  "meaning": "拿出最佳状态",
+  "example": "I like when athletes bring their A game.",
+  "example_cn": "我喜欢运动员拿出最佳状态。",
+  "tip": "字幕写作 in game，应为 A game；B game = 次一档的状态"
+ },
+ {
+  "category": "美剧口语",
+  "word": "We don't play that game",
+  "meaning": "我们不玩那一套",
+  "example": "Nah, we don't play that game.",
+  "example_cn": "不，我们不玩那一套。",
+  "tip": "表示不接受某种做法"
+ },
+ {
+  "category": "美剧口语",
+  "word": "stir it up",
+  "meaning": "搅局，挑事",
+  "example": "She always stir it up.",
+  "example_cn": "她总是爱搅局。",
+  "tip": "stir up trouble = 惹是生非"
+ },
+ {
+  "category": "美剧口语",
   "word": "firing on all cylinders",
   "meaning": "状态全开，全力运转",
   "example": "When he is healthy and when he is firing on all cylinders, he is the best in the world.",
@@ -9102,6 +9190,62 @@
   "example": "Having a persona in this sport, it helps.",
   "example_cn": "在这项运动里有个人设是有帮助的。",
   "tip": "public persona = 公众形象"
+ },
+ {
+  "category": "口语高分词",
+  "word": "a sprint clash",
+  "meaning": "短跑对决",
+  "example": "One of the big sprint clashes of the summer.",
+  "example_cn": "今夏最重要的短跑对决之一。",
+  "tip": "clash 也指“冲突”"
+ },
+ {
+  "category": "口语高分词",
+  "word": "matchup",
+  "meaning": "对阵，对决",
+  "example": "The matchup that everybody's going to be watching here is 5 and 6.",
+  "example_cn": "大家都会关注的对决是 5 道和 6 道。",
+  "tip": "美式；英式更常说 contest"
+ },
+ {
+  "category": "口语高分词",
+  "word": "vindication",
+  "meaning": "证明自己是对的",
+  "example": "Winning that race was a vindication.",
+  "example_cn": "赢下那场比赛证明了我是对的。",
+  "tip": "feel vindicated = 感觉被证明正确"
+ },
+ {
+  "category": "口语高分词",
+  "word": "execute properly",
+  "meaning": "正确地执行",
+  "example": "A race that you think you could have executed properly.",
+  "example_cn": "一场你本可以跑得更好的比赛。",
+  "tip": "execute a plan / strategy"
+ },
+ {
+  "category": "口语高分词",
+  "word": "make adjustments",
+  "meaning": "做出调整",
+  "example": "Do we need to make adjustments?",
+  "example_cn": "我们需要做调整吗？",
+  "tip": "make some adjustments to my routine"
+ },
+ {
+  "category": "口语高分词",
+  "word": "The stakes just changed",
+  "meaning": "形势变了，赌注不同了",
+  "example": "The stakes just changed for Sha'Carri.",
+  "example_cn": "对 Sha'Carri 来说，局面不一样了。",
+  "tip": "raise the stakes = 加大赌注"
+ },
+ {
+  "category": "口语高分词",
+  "word": "room to improve",
+  "meaning": "进步空间",
+  "example": "Room to improve.",
+  "example_cn": "还有进步空间。",
+  "tip": "更常说 room for improvement"
  },
  {
   "category": "口语高分词",
