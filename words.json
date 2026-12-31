@@ -5281,6 +5281,94 @@
  },
  {
   "category": "美剧口语",
+  "word": "Oh my days",
+  "meaning": "我的天！（英式）",
+  "example": "Oh my days, the fastest man on the planet. I have to shake your hand.",
+  "example_cn": "我的天，地球上最快的人！我得跟你握个手。",
+  "tip": "伦敦年轻人常说，Sheffield 也能听到"
+ },
+ {
+  "category": "美剧口语",
+  "word": "smash it",
+  "meaning": "干得漂亮，大获成功（英式）",
+  "example": "Noah, bro, you're going to smash it.",
+  "example_cn": "Noah 兄弟，你一定会大杀四方。",
+  "tip": "考试前朋友会说 You'll smash it!"
+ },
+ {
+  "category": "美剧口语",
+  "word": "Have a good one",
+  "meaning": "祝你愉快（告别语）",
+  "example": "Have a good one. All right, thank you.",
+  "example_cn": "祝你愉快。好的，谢谢。",
+  "tip": "英美都常用，比 Have a nice day 更随意"
+ },
+ {
+  "category": "美剧口语",
+  "word": "starstruck",
+  "meaning": "见到偶像激动得不知所措",
+  "example": "I was starstruck because this is a guy I've been looking up to.",
+  "example_cn": "我激动得不知所措，因为这是我一直仰慕的人。",
+  "tip": "a starstruck fan"
+ },
+ {
+  "category": "美剧口语",
+  "word": "pinch myself",
+  "meaning": "掐自己一下（不敢相信是真的）",
+  "example": "I had to pinch myself a couple of times because it was like a dream for me.",
+  "example_cn": "我掐了自己好几下，因为那就像一场梦。",
+  "tip": "I keep pinching myself. = 简直不敢相信"
+ },
+ {
+  "category": "美剧口语",
+  "word": "run for my life",
+  "meaning": "拼命跑",
+  "example": "I turned on all the turbos I could possibly turn on. And I just ran for my life.",
+  "example_cn": "我把所有马力都开足了，拼命地跑。",
+  "tip": "原指逃命"
+ },
+ {
+  "category": "美剧口语",
+  "word": "my circle",
+  "meaning": "我的圈子（亲友）",
+  "example": "My circle is so important.",
+  "example_cn": "我身边的人非常重要。",
+  "tip": "inner circle = 核心圈子"
+ },
+ {
+  "category": "美剧口语",
+  "word": "emotional support",
+  "meaning": "情感支持",
+  "example": "You came to be emotional support.",
+  "example_cn": "你是来提供情感支持的。",
+  "tip": "Part 2 讲家人好用"
+ },
+ {
+  "category": "美剧口语",
+  "word": "false start",
+  "meaning": "抢跑",
+  "example": "If you false start, you're out.",
+  "example_cn": "抢跑就出局。",
+  "tip": "也比喻“开局失败”"
+ },
+ {
+  "category": "美剧口语",
+  "word": "jittery",
+  "meaning": "紧张不安的，神经过敏的",
+  "example": "Especially if you have a tendency to be jittery.",
+  "example_cn": "尤其是如果你容易紧张。",
+  "tip": "the jitters = 紧张感"
+ },
+ {
+  "category": "美剧口语",
+  "word": "plastic Brit",
+  "meaning": "（贬）“塑料英国人”",
+  "example": "Plastic Brit, Zharnel Hughes.",
+  "example_cn": "“塑料英国人” Zharnel Hughes。",
+  "tip": "媒体用来贬低入籍或在海外出生的英国运动员"
+ },
+ {
+  "category": "美剧口语",
   "word": "firing on all cylinders",
   "meaning": "状态全开，全力运转",
   "example": "When he is healthy and when he is firing on all cylinders, he is the best in the world.",
@@ -9382,6 +9470,54 @@
   "example": "Noah has a considerably better 200 meters than he does.",
   "example_cn": "Noah 的 200 米比他强很多。",
   "tip": "写作替换 much / significantly"
+ },
+ {
+  "category": "口语高分词",
+  "word": "look up to",
+  "meaning": "仰慕，尊敬",
+  "example": "This is a guy I've been looking up to.",
+  "example_cn": "这是我一直仰慕的人。",
+  "tip": "字幕写作 looking up at，应为 looking up to"
+ },
+ {
+  "category": "口语高分词",
+  "word": "prominent",
+  "meaning": "重要的，著名的",
+  "example": "Track and field is a much more prominent sport.",
+  "example_cn": "田径是一项受关注度高得多的运动。",
+  "tip": "a prominent figure = 知名人物"
+ },
+ {
+  "category": "口语高分词",
+  "word": "sporting immortality",
+  "meaning": "体育界的不朽地位",
+  "example": "Which man will seize his chance for sporting immortality?",
+  "example_cn": "谁能抓住机会名垂体坛？",
+  "tip": "immortal = 不朽的"
+ },
+ {
+  "category": "口语高分词",
+  "word": "come crumbling down",
+  "meaning": "彻底崩塌",
+  "example": "Felt as if I failed, and everything came crumbling down.",
+  "example_cn": "感觉自己失败了，一切都崩塌了。",
+  "tip": "crumble = 碎裂"
+ },
+ {
+  "category": "口语高分词",
+  "word": "elevate oneself",
+  "meaning": "提升自己",
+  "example": "He has made it his mission to elevate himself as an athlete.",
+  "example_cn": "他把提升自己作为运动员的水平当作使命。",
+  "tip": "elevate = raise（更正式）"
+ },
+ {
+  "category": "口语高分词",
+  "word": "similarities between",
+  "meaning": "…之间的相似之处",
+  "example": "There are so many similarities between him and Bolt.",
+  "example_cn": "他和博尔特之间有很多相似之处。",
+  "tip": "写作比较题必备，反义 differences between"
  },
  {
   "category": "口语高分词",
