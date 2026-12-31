@@ -5225,6 +5225,62 @@
  },
  {
   "category": "美剧口语",
+  "word": "lead the charge",
+  "meaning": "打头阵，带头",
+  "example": "Leading the charge is sprint sensation Noah Lyles.",
+  "example_cn": "打头阵的是短跑红人 Noah Lyles。",
+  "tip": "lead the charge for change = 带头推动变革"
+ },
+ {
+  "category": "美剧口语",
+  "word": "sprint sensation",
+  "meaning": "轰动一时的短跑明星",
+  "example": "Leading the charge is sprint sensation Noah Lyles.",
+  "example_cn": "打头阵的是短跑红人 Noah Lyles。",
+  "tip": "sensation = 轰动的人或事；sensational = 轰动的"
+ },
+ {
+  "category": "美剧口语",
+  "word": "punch your ticket",
+  "meaning": "拿到参赛资格",
+  "example": "Noah, you punch your ticket here in the 100.",
+  "example_cn": "Noah，你拿到了 100 米的参赛资格。",
+  "tip": "字幕写成 punch your way；原意是检票打孔"
+ },
+ {
+  "category": "美剧口语",
+  "word": "Gosh darn",
+  "meaning": "该死，天哪（委婉）",
+  "example": "Gosh darn, this is probably the hardest team I've ever had to make.",
+  "example_cn": "天哪，这大概是我入选过最难进的队伍了。",
+  "tip": "= God damn 的委婉说法"
+ },
+ {
+  "category": "美剧口语",
+  "word": "show out",
+  "meaning": "大显身手，出风头",
+  "example": "When it's time to show out, I'll be ready.",
+  "example_cn": "到了大显身手的时候，我会准备好的。",
+  "tip": "美式俚语；show off 偏贬义"
+ },
+ {
+  "category": "美剧口语",
+  "word": "No excuses",
+  "meaning": "没有借口",
+  "example": "Nobody has won on me in the 200s. So no excuses.",
+  "example_cn": "200 米没人赢过我，所以没有借口。",
+  "tip": "英式常说 No excuses, then!"
+ },
+ {
+  "category": "美剧口语",
+  "word": "back in the days",
+  "meaning": "在过去，当年",
+  "example": "Back in the days, you had to carry your own starting blocks.",
+  "example_cn": "当年，你得自己扛起跑器。",
+  "tip": "标准说法是 back in the day"
+ },
+ {
+  "category": "美剧口语",
   "word": "firing on all cylinders",
   "meaning": "状态全开，全力运转",
   "example": "When he is healthy and when he is firing on all cylinders, he is the best in the world.",
@@ -9246,6 +9302,86 @@
   "example": "Room to improve.",
   "example_cn": "还有进步空间。",
   "tip": "更常说 room for improvement"
+ },
+ {
+  "category": "口语高分词",
+  "word": "transcend",
+  "meaning": "超越（界限）",
+  "example": "I want to transcend the sport.",
+  "example_cn": "我想超越这项运动本身。",
+  "tip": "transcend cultural boundaries = 跨越文化界限"
+ },
+ {
+  "category": "口语高分词",
+  "word": "emulate",
+  "meaning": "效仿，与…匹敌",
+  "example": "I need a record that emulates that.",
+  "example_cn": "我需要一个配得上这一点的战绩。",
+  "tip": "emulate your role model = 效仿偶像"
+ },
+ {
+  "category": "口语高分词",
+  "word": "little margin for error",
+  "meaning": "容错空间很小",
+  "example": "I have very little margin for mistakes.",
+  "example_cn": "我几乎没有犯错的余地。",
+  "tip": "常说 margin for error；by a narrow margin = 以微弱优势"
+ },
+ {
+  "category": "口语高分词",
+  "word": "be comfortable with being uncomfortable",
+  "meaning": "习惯不舒适，走出舒适区",
+  "example": "You have to be comfortable with being uncomfortable.",
+  "example_cn": "你得习惯不舒适的感觉。",
+  "tip": "step out of your comfort zone 同义"
+ },
+ {
+  "category": "口语高分词",
+  "word": "momentum",
+  "meaning": "势头，动力",
+  "example": "He has to win the 200 in London and take that momentum into the World Championships.",
+  "example_cn": "他得在伦敦赢下 200 米，把势头带进世锦赛。",
+  "tip": "gain / lose momentum"
+ },
+ {
+  "category": "口语高分词",
+  "word": "by far",
+  "meaning": "远远地，显然",
+  "example": "He is having, by far, the best year of his career.",
+  "example_cn": "这显然是他职业生涯最好的一年。",
+  "tip": "by far the best = 迄今最好"
+ },
+ {
+  "category": "口语高分词",
+  "word": "in contention for",
+  "meaning": "有望争夺",
+  "example": "It's been a while since we've been able to say British male sprinter in contention for gold.",
+  "example_cn": "很久没有英国男子短跑选手有望争金了。",
+  "tip": "out of contention = 失去争夺机会"
+ },
+ {
+  "category": "口语高分词",
+  "word": "a revelation",
+  "meaning": "令人大开眼界的事，惊喜",
+  "example": "To see Zharnel take down Linford Christie's record was a revelation.",
+  "example_cn": "看到 Zharnel 打破 Linford Christie 的纪录，令人眼前一亮。",
+  "tip": "名词，不是“启示录”"
+ },
+ {
+  "category": "口语高分词",
+  "word": "train like a contender",
+  "meaning": "以挑战者的心态训练",
+  "example": "Never train like a champion, always like a contender.",
+  "example_cn": "别像冠军那样训练，永远像挑战者那样。",
+  "tip": "contender = 竞争者、挑战者"
+ },
+ {
+  "category": "口语高分词",
+  "word": "considerably",
+  "meaning": "相当大地，显著地",
+  "example": "Noah has a considerably better 200 meters than he does.",
+  "example_cn": "Noah 的 200 米比他强很多。",
+  "tip": "写作替换 much / significantly"
  },
  {
   "category": "口语高分词",
