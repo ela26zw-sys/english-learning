@@ -5617,6 +5617,70 @@
  },
  {
   "category": "美剧口语",
+  "word": "I had no other choice",
+  "meaning": "我别无选择",
+  "example": "When I decided to leave where I was at, I had no other choice.",
+  "example_cn": "我决定离开的时候，我别无选择。",
+  "tip": "= I had no choice"
+ },
+ {
+  "category": "美剧口语",
+  "word": "get to the next level",
+  "meaning": "更上一层楼",
+  "example": "I had to make decisions for myself to get to the next level.",
+  "example_cn": "为了更上一层楼，我得为自己做决定。",
+  "tip": "take it to the next level = 提升到新高度"
+ },
+ {
+  "category": "美剧口语",
+  "word": "What a statement",
+  "meaning": "真是有力的宣言（用成绩说话）",
+  "example": "Thompson-Herah, what a statement.",
+  "example_cn": "Thompson-Herah，这成绩真是有力的宣言。",
+  "tip": "make a statement = 表明态度、引人注目"
+ },
+ {
+  "category": "美剧口语",
+  "word": "outgrow",
+  "meaning": "（成长后）不再适合",
+  "example": "I've outgrown the environment.",
+  "example_cn": "我已经不适合那个环境了。",
+  "tip": "outgrow your clothes = 长大穿不下衣服"
+ },
+ {
+  "category": "美剧口语",
+  "word": "one-on-one attention",
+  "meaning": "一对一的关注",
+  "example": "There was expectation of one-on-one attention over other athletes.",
+  "example_cn": "她期待得到比其他运动员更多的一对一关注。",
+  "tip": "one-on-one tutoring = 一对一辅导"
+ },
+ {
+  "category": "美剧口语",
+  "word": "risk involved",
+  "meaning": "有风险",
+  "example": "But then there is risk involved in that.",
+  "example_cn": "但这其中是有风险的。",
+  "tip": "the risks involved = 其中的风险"
+ },
+ {
+  "category": "美剧口语",
+  "word": "Sometimes I have to be selfish",
+  "meaning": "有时我得自私一点",
+  "example": "Sometimes I have to be selfish.",
+  "example_cn": "有时我必须自私一点。",
+  "tip": "selfish 不一定是贬义，也可指为自己着想"
+ },
+ {
+  "category": "美剧口语",
+  "word": "It carries some weight",
+  "meaning": "有分量，有影响力",
+  "example": "When you're a sprinter representing MVP, it carries some weight.",
+  "example_cn": "当你代表 MVP 跑步时，这是有分量的。",
+  "tip": "Her opinion carries a lot of weight."
+ },
+ {
+  "category": "美剧口语",
   "word": "firing on all cylinders",
   "meaning": "状态全开，全力运转",
   "example": "When he is healthy and when he is firing on all cylinders, he is the best in the world.",
@@ -9886,6 +9950,70 @@
   "example": "You can have these incredible performances in your late 30s.",
   "example_cn": "三十大几也能有惊人表现。",
   "tip": "原话 latter 30s 不标准，应为 late 30s"
+ },
+ {
+  "category": "口语高分词",
+  "word": "a split from",
+  "meaning": "与…分道扬镳",
+  "example": "Thompson-Herah's split from veteran coach Stephen Francis came via a press release.",
+  "example_cn": "Thompson-Herah 与资深教练 Stephen Francis 分道扬镳的消息通过新闻稿宣布。",
+  "tip": "split up = 分手"
+ },
+ {
+  "category": "口语高分词",
+  "word": "trade secrets",
+  "meaning": "商业机密，独门秘诀",
+  "example": "I am not going to go into revealing my trade secrets.",
+  "example_cn": "我不会透露我的独门秘诀。",
+  "tip": "keep trade secrets"
+ },
+ {
+  "category": "口语高分词",
+  "word": "underrated",
+  "meaning": "被低估的",
+  "example": "I think coaches are underrated.",
+  "example_cn": "我觉得教练被低估了。",
+  "tip": "反义 overrated = 被高估的"
+ },
+ {
+  "category": "口语高分词",
+  "word": "the main ingredient",
+  "meaning": "关键要素",
+  "example": "The main ingredient for somebody of her calibre is to stay healthy.",
+  "example_cn": "对她这种级别的运动员来说，关键是保持健康。",
+  "tip": "the secret ingredient = 秘诀"
+ },
+ {
+  "category": "口语高分词",
+  "word": "continuous improvement",
+  "meaning": "持续改进",
+  "example": "So continuous improvement type of thing.",
+  "example_cn": "就是持续改进那种。",
+  "tip": "工程和管理常用（Kaizen）"
+ },
+ {
+  "category": "口语高分词",
+  "word": "an adjustment period",
+  "meaning": "适应期",
+  "example": "When you change coaches, there's an adjustment period.",
+  "example_cn": "换教练时会有一个适应期。",
+  "tip": "Part 2 讲留学：there was an adjustment period"
+ },
+ {
+  "category": "口语高分词",
+  "word": "heritage",
+  "meaning": "传统，遗产",
+  "example": "There's a heritage and legacy there that is really important.",
+  "example_cn": "那里有非常重要的传统和底蕴。",
+  "tip": "cultural heritage = 文化遗产"
+ },
+ {
+  "category": "口语高分词",
+  "word": "grateful for the experience",
+  "meaning": "感恩这段经历",
+  "example": "You're grateful for the experience.",
+  "example_cn": "你感恩这段经历。",
+  "tip": "be grateful for something"
  },
  {
   "category": "口语高分词",
