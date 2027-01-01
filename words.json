@@ -5681,6 +5681,102 @@
  },
  {
   "category": "美剧口语",
+  "word": "pull away",
+  "meaning": "拉开差距，甩开对手",
+  "example": "Shericka Jackson pushing, driving, pulling away.",
+  "example_cn": "Shericka Jackson 发力、加速、甩开对手。",
+  "tip": "也指车辆驶离"
+ },
+ {
+  "category": "美剧口语",
+  "word": "prove a point",
+  "meaning": "证明自己的观点或实力",
+  "example": "I wanted to prove a point that I am among the world beaters.",
+  "example_cn": "我想证明我是世界顶尖选手之一。",
+  "tip": "I've got a point to prove."
+ },
+ {
+  "category": "美剧口语",
+  "word": "world beaters",
+  "meaning": "世界顶尖的人",
+  "example": "I am among the world beaters.",
+  "example_cn": "我是世界顶尖选手之一。",
+  "tip": "world-beating = 世界一流的"
+ },
+ {
+  "category": "美剧口语",
+  "word": "make up (the) numbers",
+  "meaning": "凑数",
+  "example": "I'm not there to make up numbers.",
+  "example_cn": "我去那里可不是为了凑数。",
+  "tip": "英式常用，标准说法带 the"
+ },
+ {
+  "category": "美剧口语",
+  "word": "a huge confidence boost",
+  "meaning": "极大地增强信心",
+  "example": "For Shericka, it's a huge confidence boost.",
+  "example_cn": "这对 Shericka 来说极大地增强了信心。",
+  "tip": "give someone a boost"
+ },
+ {
+  "category": "美剧口语",
+  "word": "what you're in for",
+  "meaning": "你将面临什么",
+  "example": "That gives you some indication of what you're in for.",
+  "example_cn": "这能让你大概知道将要面对什么。",
+  "tip": "You don't know what you're in for!"
+ },
+ {
+  "category": "美剧口语",
+  "word": "Golly",
+  "meaning": "天哪！（老派、温和）",
+  "example": "Golly.",
+  "example_cn": "天哪。",
+  "tip": "Golly gosh! 英式老派说法"
+ },
+ {
+  "category": "美剧口语",
+  "word": "make it count",
+  "meaning": "抓住机会，不白费",
+  "example": "I have to make it count.",
+  "example_cn": "我必须抓住这次机会。",
+  "tip": "You only get one shot, so make it count."
+ },
+ {
+  "category": "美剧口语",
+  "word": "trials",
+  "meaning": "选拔赛",
+  "example": "You want to place top 3 at trials in order to make your team.",
+  "example_cn": "你得在选拔赛进前三才能入选国家队。",
+  "tip": "美国田径的全国锦标赛兼世锦赛选拔赛"
+ },
+ {
+  "category": "美剧口语",
+  "word": "countdown",
+  "meaning": "倒计时",
+  "example": "You got a countdown. Let's go to the women's 200-meter.",
+  "example_cn": "倒计时开始，我们来看女子 200 米。",
+  "tip": "the countdown to Christmas = 圣诞倒计时"
+ },
+ {
+  "category": "美剧口语",
+  "word": "reclaim my title",
+  "meaning": "夺回我的头衔",
+  "example": "I'm just happy to come and reclaim my title as a 200 queen.",
+  "example_cn": "我很高兴能回来夺回 200 米女王的头衔。",
+  "tip": "reclaim = 收回、夺回"
+ },
+ {
+  "category": "美剧口语",
+  "word": "I can't get enough of",
+  "meaning": "我对…怎么都不够，超爱",
+  "example": "I can't get enough of this lifestyle.",
+  "example_cn": "我太爱这种生活方式了。",
+  "tip": "I can't get enough of this song!"
+ },
+ {
+  "category": "美剧口语",
   "word": "firing on all cylinders",
   "meaning": "状态全开，全力运转",
   "example": "When he is healthy and when he is firing on all cylinders, he is the best in the world.",
@@ -10014,6 +10110,38 @@
   "example": "You're grateful for the experience.",
   "example_cn": "你感恩这段经历。",
   "tip": "be grateful for something"
+ },
+ {
+  "category": "口语高分词",
+  "word": "visualise",
+  "meaning": "在脑中想象，形象化",
+  "example": "I want to visualise what I'm going to do.",
+  "example_cn": "我想在脑中预演一下我要做的事。",
+  "tip": "美式 visualize；运动心理学常用"
+ },
+ {
+  "category": "口语高分词",
+  "word": "in spectacular form",
+  "meaning": "状态极佳",
+  "example": "Shericka Jackson in spectacular form.",
+  "example_cn": "Shericka Jackson 状态极佳。",
+  "tip": "in good / poor form = 状态好 / 差"
+ },
+ {
+  "category": "口语高分词",
+  "word": "tenacity",
+  "meaning": "坚韧，顽强",
+  "example": "Gabby has that kind of tenacity.",
+  "example_cn": "Gabby 有那种坚韧劲。",
+  "tip": "tenacious = 坚韧的"
+ },
+ {
+  "category": "口语高分词",
+  "word": "a killer instinct",
+  "meaning": "杀手本能，求胜欲",
+  "example": "At her core, there is a killer instinct.",
+  "example_cn": "她骨子里有一种杀手般的求胜欲。",
+  "tip": "体育和商业都常用"
  },
  {
   "category": "口语高分词",
