@@ -5897,6 +5897,94 @@
  },
  {
   "category": "美剧口语",
+  "word": "play up",
+  "meaning": "渲染，大肆宣传",
+  "example": "So much to play up over 9 days of coverage.",
+  "example_cn": "9 天的转播有太多可以渲染的。",
+  "tip": "play up = 夸大；play down = 淡化"
+ },
+ {
+  "category": "美剧口语",
+  "word": "block it out",
+  "meaning": "屏蔽掉，不去理会",
+  "example": "Some block it out.",
+  "example_cn": "有些人会把它屏蔽掉。",
+  "tip": "block out the noise = 屏蔽干扰"
+ },
+ {
+  "category": "美剧口语",
+  "word": "feed off of it",
+  "meaning": "从中汲取能量",
+  "example": "Some people feed off of it.",
+  "example_cn": "有些人能从中汲取能量。",
+  "tip": "feed off the crowd = 从观众那获得能量"
+ },
+ {
+  "category": "美剧口语",
+  "word": "ruffle feathers",
+  "meaning": "惹恼别人",
+  "example": "When Noah starts to talk, does it ruffle feathers?",
+  "example_cn": "Noah 一开口，会不会惹恼别人？",
+  "tip": "ruffle someone's feathers"
+ },
+ {
+  "category": "美剧口语",
+  "word": "make some noise",
+  "meaning": "闹出动静，引起关注",
+  "example": "What makes him think that he can come into the 100 and actually make some noise?",
+  "example_cn": "他凭什么觉得自己能来 100 米搞出点名堂？",
+  "tip": "演唱会上也指“大声欢呼”"
+ },
+ {
+  "category": "美剧口语",
+  "word": "24/7",
+  "meaning": "全天候，一直",
+  "example": "This is who you see me 24/7.",
+  "example_cn": "我一天 24 小时都是你看到的样子。",
+  "tip": "读作 twenty-four seven"
+ },
+ {
+  "category": "美剧口语",
+  "word": "go about my business",
+  "meaning": "做自己的事",
+  "example": "I run track and go about my business.",
+  "example_cn": "我就跑我的步，做我自己的事。",
+  "tip": "go about your day = 照常过日子"
+ },
+ {
+  "category": "美剧口语",
+  "word": "cheese to the camera",
+  "meaning": "对着镜头傻笑",
+  "example": "I ain't come here to cheese to the camera.",
+  "example_cn": "我不是来对着镜头傻笑的。",
+  "tip": "来自拍照说 cheese"
+ },
+ {
+  "category": "美剧口语",
+  "word": "not gonna lie",
+  "meaning": "说实话",
+  "example": "Pretty fast time, not gonna lie.",
+  "example_cn": "成绩挺快的，说实话。",
+  "tip": "网络缩写 NGL"
+ },
+ {
+  "category": "美剧口语",
+  "word": "the GOAT",
+  "meaning": "史上最强（Greatest Of All Time）",
+  "example": "But how many goats? Just one, and that's me.",
+  "example_cn": "那有几只山羊？就一只，就是我。",
+  "tip": "双关：goat 山羊 / GOAT 史上最强"
+ },
+ {
+  "category": "美剧口语",
+  "word": "my ticket to see the world",
+  "meaning": "让我看世界的门票",
+  "example": "He told me track was going to be my ticket to see the world.",
+  "example_cn": "他说田径会是我看世界的门票。",
+  "tip": "a ticket to success = 成功的途径"
+ },
+ {
+  "category": "美剧口语",
   "word": "firing on all cylinders",
   "meaning": "状态全开，全力运转",
   "example": "When he is healthy and when he is firing on all cylinders, he is the best in the world.",
@@ -10294,6 +10382,46 @@
   "example": "Welcome to the Hungarian capital, the dazzling Budapest.",
   "example_cn": "欢迎来到耀眼的匈牙利首都布达佩斯。",
   "tip": "a dazzling performance = 精彩绝伦的表演"
+ },
+ {
+  "category": "口语高分词",
+  "word": "the limelight",
+  "meaning": "聚光灯，公众关注",
+  "example": "The limelight. It's a lot to deal with.",
+  "example_cn": "聚光灯下的生活，很难应付。",
+  "tip": "in the limelight = 备受关注"
+ },
+ {
+  "category": "口语高分词",
+  "word": "define who you are",
+  "meaning": "定义你是谁",
+  "example": "Never allow outsiders to define who you are.",
+  "example_cn": "永远别让外人定义你是谁。",
+  "tip": "Part 2 / 3 谈自我认同很好用"
+ },
+ {
+  "category": "口语高分词",
+  "word": "perform under pressure",
+  "meaning": "在压力下发挥",
+  "example": "Can you perform under that extreme amount of pressure?",
+  "example_cn": "你能在那么大的压力下发挥出来吗？",
+  "tip": "work well under pressure 求职常用"
+ },
+ {
+  "category": "口语高分词",
+  "word": "dethrone",
+  "meaning": "把…拉下王座，击败卫冕者",
+  "example": "There are a number of people aiming to dethrone you.",
+  "example_cn": "有很多人想把你拉下王座。",
+  "tip": "de- = 去掉，throne = 王座"
+ },
+ {
+  "category": "口语高分词",
+  "word": "astronomical",
+  "meaning": "天文数字般的，极高的",
+  "example": "The amount of hate was astronomical.",
+  "example_cn": "恶意多得惊人。",
+  "tip": "astronomical prices = 天价"
  },
  {
   "category": "口语高分词",
