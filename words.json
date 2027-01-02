@@ -6073,6 +6073,94 @@
  },
  {
   "category": "美剧口语",
+  "word": "mentally shaken",
+  "meaning": "心里受到冲击，动摇",
+  "example": "If I don't compete well, I usually be like mentally shaken.",
+  "example_cn": "如果比得不好，我通常心态会受影响。",
+  "tip": "be shaken up = 受惊吓"
+ },
+ {
+  "category": "美剧口语",
+  "word": "put on mental blockers",
+  "meaning": "给自己设心理屏障",
+  "example": "I started to put on mental blockers.",
+  "example_cn": "我开始给自己设心理屏障。",
+  "tip": "mental block = 思维卡壳（不同意思）"
+ },
+ {
+  "category": "美剧口语",
+  "word": "block out the noise",
+  "meaning": "屏蔽外界杂音",
+  "example": "Staying dedicated and focused, blocking out the noise.",
+  "example_cn": "保持专注投入，屏蔽外界杂音。",
+  "tip": "noise 这里指外界议论"
+ },
+ {
+  "category": "美剧口语",
+  "word": "eat you alive",
+  "meaning": "把你生吞活剥",
+  "example": "The media will eat you alive.",
+  "example_cn": "媒体会把你生吞活剥。",
+  "tip": "比喻被批评得体无完肤"
+ },
+ {
+  "category": "美剧口语",
+  "word": "You get what you give",
+  "meaning": "你付出什么就收获什么",
+  "example": "You get what you get, and you get what you give.",
+  "example_cn": "你得到什么就是什么，付出什么就收获什么。",
+  "tip": "= What goes around comes around"
+ },
+ {
+  "category": "美剧口语",
+  "word": "still going at it",
+  "meaning": "还在拼",
+  "example": "To see she's still going at it, it's amazing.",
+  "example_cn": "看到她还在拼，太了不起了。",
+  "tip": "go at it = 全力以赴（也指吵架）"
+ },
+ {
+  "category": "美剧口语",
+  "word": "hand over the crown",
+  "meaning": "让出王冠",
+  "example": "I've never seen the king or the queen just hand over the crown.",
+  "example_cn": "我从没见过国王或女王会轻易让出王冠。",
+  "tip": "hand over = 移交"
+ },
+ {
+  "category": "美剧口语",
+  "word": "That's money",
+  "meaning": "太棒了！稳了！",
+  "example": "Hey, that's money, okay?",
+  "example_cn": "嘿，这就对了！",
+  "tip": "美式俚语，表示完美"
+ },
+ {
+  "category": "美剧口语",
+  "word": "sandwiched in between",
+  "meaning": "夹在…中间",
+  "example": "She is sandwiched in between Shericka Jackson and Marie-Josée Ta Lou.",
+  "example_cn": "她被夹在 Shericka Jackson 和 Marie-Josée Ta Lou 中间。",
+  "tip": "英式也常用于交通座位"
+ },
+ {
+  "category": "美剧口语",
+  "word": "chase her down",
+  "meaning": "追上她",
+  "example": "She knows she's got to chase her down.",
+  "example_cn": "她知道必须追上她。",
+  "tip": "chase down = 追上、追查"
+ },
+ {
+  "category": "美剧口语",
+  "word": "respond to the gun",
+  "meaning": "对发令枪的反应",
+  "example": "She did not respond well to the gun.",
+  "example_cn": "她对发令枪反应不好。",
+  "tip": "reaction time = 反应时间"
+ },
+ {
+  "category": "美剧口语",
   "word": "firing on all cylinders",
   "meaning": "状态全开，全力运转",
   "example": "When he is healthy and when he is firing on all cylinders, he is the best in the world.",
@@ -10534,6 +10622,62 @@
   "example": "You can easily get sidetracked.",
   "example_cn": "你很容易分心。",
   "tip": "Part 1 谈学习习惯：I get sidetracked by my phone."
+ },
+ {
+  "category": "口语高分词",
+  "word": "torchbearer",
+  "meaning": "火炬手，领军人物",
+  "example": "She can be that torchbearer for the Jamaicans in the 100 meters.",
+  "example_cn": "她能成为牙买加女子 100 米的领军人物。",
+  "tip": "carry the torch = 传承使命"
+ },
+ {
+  "category": "口语高分词",
+  "word": "vulnerable",
+  "meaning": "脆弱的，易受伤的",
+  "example": "She's vulnerable.",
+  "example_cn": "她很危险。",
+  "tip": "vulnerable groups = 弱势群体（写作常用）"
+ },
+ {
+  "category": "口语高分词",
+  "word": "mercurial",
+  "meaning": "变化莫测的，灵动的",
+  "example": "The mercurial Jamaican coming into her running.",
+  "example_cn": "这位灵动的牙买加选手开始发力了。",
+  "tip": "形容情绪多变或才华灵动"
+ },
+ {
+  "category": "口语高分词",
+  "word": "brutal",
+  "meaning": "残酷的",
+  "example": "She is in a brutal second semi-final.",
+  "example_cn": "她在一个残酷的第二组半决赛。",
+  "tip": "brutally honest = 极其直白"
+ },
+ {
+  "category": "口语高分词",
+  "word": "draw from",
+  "meaning": "从…汲取",
+  "example": "You have to draw from something that is not physical.",
+  "example_cn": "你得从身体以外的东西中汲取力量。",
+  "tip": "draw from experience = 借鉴经验"
+ },
+ {
+  "category": "口语高分词",
+  "word": "consistent",
+  "meaning": "稳定的，一贯的",
+  "example": "What differences allowed you to be so consistent this year?",
+  "example_cn": "今年是什么让你如此稳定？",
+  "tip": "consistency = 稳定性"
+ },
+ {
+  "category": "口语高分词",
+  "word": "defending champion",
+  "meaning": "卫冕冠军",
+  "example": "She's defending world champion as well.",
+  "example_cn": "她也是卫冕世界冠军。",
+  "tip": "reigning = 现任；defending = 这次要卫冕"
  },
  {
   "category": "口语高分词",
